@@ -1,0 +1,22 @@
+Ticker: SMCI
+Source: SMCI_2026-11-03.txt
+Generated: 2026-11-28 21:38 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Super Micro Computer, Inc. (SMCI)**
+
+**1. Demand & Activity**
+Demand is **robust** and accelerating, characterized by record-breaking growth in AI infrastructure. Net sales grew from $5.0 billion in Q1'26 to $19.9 billion in Q1'27, with a positive outlook for continued expansion into the second quarter ("transformation into a Total AI and IT Datacenter Solution provider continues to accelerate, delivering record revenue"). Activity is scaling from "single-container PODs" to "gigawatt-scale datacenters."
+
+**2. Labor & Wages**
+The provided text contains no specific mentions of hiring difficulties, turnover, or wage adjustments.
+
+**3. Pricing Power & Inflation**
+Pricing power appears **softening** or under pressure. While revenue is growing, gross margins declined from 17.5% in Q4'26 to 12.7% in Q1'27. The company explicitly notes a risk that "average sales prices for our server solutions could decline if customers do not continue to purchase our latest generation products." Additionally, the company cited potential headwinds from "increased tariffs."
+
+**4. Supply Chain & Inventory**
+Inventory levels are **moderate to high**, increasing from $12.9 billion (June 30, 2026) to $15.1 billion (September 30, 2026). The company is actively scaling its footprint to meet demand through "expanding global production capacity" to ensure infrastructure is "faster to deploy."
+
+**5. Capital Spending (Capex)**
+Capex is **stable** but focused on capacity expansion. The company reported $47 million in capital expenditures and investments for the quarter ("capital expenditures and investments of $47 million"), primarily aimed at "expanding global production capacity" to support the AI rollout.

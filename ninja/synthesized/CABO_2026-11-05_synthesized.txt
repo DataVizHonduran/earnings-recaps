@@ -1,0 +1,22 @@
+Ticker: CABO
+Source: CABO_2026-11-05.txt
+Generated: 2026-11-28 21:37 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Cable One, Inc. (CABO)**
+
+**1. Demand & Activity: Softening**
+Overall demand is declining, characterized by a moderate decrease in subscribers across all primary segments. Residential data revenues fell 10.3% year-over-year, and business data revenues decreased 6.7% ("decrease in residential data subscribers," "decrease in business data subscribers"). However, management notes a recent modest improvement in momentum, citing the "best residential data subscriber results in seven quarters and highest connect activity in three years."
+
+**2. Labor & Wages: Not Reported**
+The provided text contains no mentions of hiring, turnover, or wage trends.
+
+**3. Pricing Power & Inflation: Softening**
+Pricing power appears weak, with a decline in average revenue per unit (ARPU) across both residential and business sectors ("decline in residential data average revenue per unit (ARPU)," "decline in business services ARPU"). A "rate adjustment" was noted in residential video, but it was insufficient to offset the decline in subscriber volume.
+
+**4. Supply Chain & Inventory: Not Reported**
+There are no mentions of lead times or inventory levels.
+
+**5. Capital Spending (Capex): Moderate Increase**
+Capital expenditures saw a slight increase to $77.9 million from $71.8 million year-over-year ("Capital expenditures for the third quarter of 2026 totaled $77.9 million compared to $71.8 million"). Spending was driven largely by customer premise equipment and upgrade rebuilds, while spending on line extensions saw a significant decrease.
