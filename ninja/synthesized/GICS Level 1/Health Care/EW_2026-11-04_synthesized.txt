@@ -1,0 +1,22 @@
+Ticker: EW
+Source: EW_2026-11-04.txt
+Generated: 2026-11-28 21:37 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Edwards Lifesciences (EW)**
+
+**1. Demand & Activity**
+Demand is **robust** and broad-based, leading to an upward revision of full-year sales guidance. TMTT activity is seeing **strong** growth, with global mitral and tricuspid procedure volumes increasing "in the double digits" ("TMTT sales grew 44.0%"). TAVR demand is **stable to growing**, with "encouraging signs of procedure growth" exiting Q3 and "strong adoption" in Japan and Europe ("TAVR sales grew 8.0%"). Surgical demand remains **modest** but positive, driven by the RESILIA portfolio ("Surgical... sales... increased 2.5%").
+
+**2. Labor & Wages**
+The transcript contains no specific mentions of hiring difficulties, turnover, or wage pressures. The company notes "continued investment in resources to support patient access and care" within its SG&A expenses ("$561 million, or 32.7% of sales").
+
+**3. Pricing Power & Inflation**
+Pricing is **stable** globally ("Average selling prices were stable globally"). The company is seeing **moderate** margin improvement, as the costs associated with scaling new therapies were "more than offset by manufacturing efficiencies and foreign exchange" ("gross profit margin was 78.5%"). There are no mentions of persistent raw material or freight inflation.
+
+**4. Supply Chain & Inventory**
+There are no mentions of lead time constraints or inventory imbalances (bloated or lean). The company describes a "measured rollout" of new technologies, such as the PASCAL Ace and ECLIPTIS, suggesting a controlled distribution strategy ("a measured rollout of the technology is underway").
+
+**5. Capital Spending (Capex)**
+While specific dollar amounts for facilities are not listed, the company maintains a **robust** commitment to technology and capacity through R&D and "long-term investments in category-creating innovation" ("R&D expense as a percentage of sales to be approximately 16.5% in 2026").

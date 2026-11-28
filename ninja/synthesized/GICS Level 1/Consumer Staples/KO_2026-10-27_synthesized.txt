@@ -1,0 +1,22 @@
+Ticker: KO
+Source: KO_2026-10-27.txt
+Generated: 2026-11-28 21:38 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: The Coca-Cola Company (Q3 2026)**
+
+**1. Demand & Activity: Robust**
+Global demand is growing, with consolidated unit case volume increasing 5% ("Global Unit Case Volume Grew 5%"). Growth is robust in emerging markets, specifically led by "India, China, Mexico and Brazil." Regional variance is noted in North America, where demand is stable/flat ("Unit case volume was even"). Product-line demand is strong for sparkling soft drinks and water, while sports drinks saw a modest decline ("Sports drinks declined 3%").
+
+**2. Labor & Wages: Not Disclosed**
+The provided transcript contains no specific mentions of hiring difficulty, turnover, wage inflation, or headcount adjustments.
+
+**3. Pricing Power & Inflation: Moderate / Mixed**
+The company continues to exercise pricing power, though results vary by region. Consolidated price mix grew 1% ("primarily driven by pricing actions in the marketplace"). Latin America saw robust pricing growth of 7%, while Asia Pacific experienced a slight decline in price mix of 2% due to "unfavorable mix." Input cost signals are mixed: EMEA reported "lower input costs," whereas North America faced "higher input costs."
+
+**4. Supply Chain & Inventory: Stable**
+There are no mentions of lead-time disruptions or bloated inventory. However, there is a noted variance in shipment timing, as concentrate sales exceeded unit case volume by 2 points ("due to the timing of concentrate shipments").
+
+**5. Capital Spending (Capex): Stable**
+While specific dollar amounts for future facilities were not detailed, the company is continuing to invest in "capabilities, brands and people that will fuel our future."

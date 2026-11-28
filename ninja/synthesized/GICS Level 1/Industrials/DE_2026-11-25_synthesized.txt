@@ -1,0 +1,22 @@
+Ticker: DE
+Source: DE_2026-11-25.txt
+Generated: 2026-11-28 21:37 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Deere & Co (DE)**
+
+**1. Demand & Activity**
+Demand is currently mixed but showing signs of a modest recovery. Large agriculture is seeing a "moderate improvement" led by North America ("North America leads moderate improvement in large ag as global markets begin to stabilize"). However, the Production & Precision Agriculture segment saw a decline in the fourth quarter due to "lower shipment volumes." Looking ahead to 2027, the company forecasts a modest increase in U.S./Canada Large Ag (up 5-15%) while Europe remains "flat to down 5%."
+
+**2. Labor & Wages**
+The provided text does not contain specific data on current wage increases or hiring difficulty. It does, however, reference the potential impact of "workforce reductions on company culture, employee retention and morale" within its risk disclosures.
+
+**3. Pricing Power & Inflation**
+The company continues to exercise pricing power, citing "favorable price realization" as a driver for sales growth in both the Small Agriculture & Turf and Construction & Forestry segments. Input cost pressures appear to be easing in some areas, as the company noted "lower production costs" contributed to operating profit in Small Ag & Turf, though Construction & Forestry saw "higher production costs" offset some gains.
+
+**4. Supply Chain & Inventory**
+The report does not provide specific lead-time data but highlights the ongoing necessity of "adequately managing inventory" and the risks associated with "delays or disruptions in the company’s supply chain."
+
+**5. Capital Spending (Capex)**
+While specific dollar amounts for future facilities were not disclosed, the company is maintaining "sustaining investments" focused on its "Smart Industrial operating model" and "precision technologies" to drive structural improvements cycle over cycle.
