@@ -1,0 +1,22 @@
+Ticker: CTVA
+Source: CTVA_2026-11-12.txt
+Generated: 2026-11-29 21:38 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Corteva, Inc. (CTVA)**
+
+**1. Demand & Activity**
+Demand is mixed, characterized by robust growth for new products but softening in specific markets. North America and EMEA saw modest to robust organic growth, with North American volumes up 19% ("new product growth and early demand more than offset pricing headwinds"). Conversely, demand in Latin America is softening significantly, particularly in Brazil, where the market is "materially weaker than anticipated" due to "farmer liquidity constraints and high interest rates."
+
+**2. Labor & Wages**
+The provided text contains no specific mentions of hiring, turnover, or wage adjustments.
+
+**3. Pricing Power & Inflation**
+Pricing power is softening. The company reported a 7% decline in 3Q pricing, driven by "competitive pressure on molecules late in their lifecycle in Brazil and U.S. acetochlor." While EMEA held prices flat, Asia Pacific saw a 2% decline due to a "competitive market environment." There were no specific mentions of current input cost relief or persistent inflationary pressures on raw materials.
+
+**4. Supply Chain & Inventory**
+Inventory levels in Latin America are bloated, contributing to a 24% volume decrease as the company deals with "elevated channel inventory" and a shift toward "just-in-time purchasing" by farmers.
+
+**5. Capital Spending (Capex)**
+The report does not detail specific new facility or technology expenditures, though it emphasizes a continued strategic focus on "differentiated innovation" and "productivity" as the foundation for growth.
