@@ -1,0 +1,22 @@
+Ticker: ADI
+Source: ADI_2026-11-24.txt
+Generated: 2026-11-29 21:37 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Analog Devices (ADI)**
+
+**1. Demand & Activity: Robust**
+Demand is growing strongly, with fiscal 2026 revenue increasing 38% year-over-year ("Fiscal 2026 revenue of $15.2 billion, up 38% versus 2025"). Growth is robust in Data Center and ATE sectors driven by AI infrastructure ("AI infrastructure investments are driving tremendous growth across our data center and ATE businesses"), though the company notes that a majority of growth is derived from non-AI sectors ("more than two-thirds of our growth in fiscal 2026 came from non-AI-centric market opportunities").
+
+**2. Labor & Wages: Not Addressed**
+The provided text contains no specific mentions of hiring, turnover, or wage pressures.
+
+**3. Pricing Power & Inflation: Strong**
+The company demonstrates significant pricing power or favorable product mix, evidenced by a moderate expansion in margins. Gross margin percentage increased by 590 basis points over the fiscal year ("Gross margin percentage 67.4% [vs] 61.5%").
+
+**4. Supply Chain & Inventory: Stable**
+While specific lead-time data is absent, the company indicates a focus on securing supply to meet customer growth ("capacity that secures supply for our customers growth").
+
+**5. Capital Spending (Capex): Moderate/Expanding**
+Management is actively directing investment toward capacity and technology to support future demand ("directing investment to three priorities R&D that extends our technology leadership, capacity that secures supply"). Total capital expenditures for the trailing twelve months were $733 million.

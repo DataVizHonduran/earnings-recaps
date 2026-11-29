@@ -1,0 +1,22 @@
+Ticker: DTE
+Source: DTE_2026-11-06.txt
+Generated: 2026-11-29 21:38 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: DTE Gas Company**
+
+**1. Demand & Activity**
+Demand appears **stable to modestly growing**. Operating revenues for the nine months ended September 30, 2026, were $1,445 million, compared to $1,388 million in 2025 ("Operating Revenues... $1,445 $1,388"). The company continues to serve a consistent customer base of "approximately 1.4 million customers throughout Michigan."
+
+**2. Labor & Wages**
+No specific mentions of hiring difficulties, turnover, or wage adjustments were provided in the financial statements. Operation and maintenance expenses remained **stable**, moving from $444 million to $446 million on a nine-month basis ("Operation and maintenance 446 444").
+
+**3. Pricing Power & Inflation**
+The company utilizes a regulatory recovery model, suggesting **moderate** pricing stability via authorized mechanisms. DTE Gas employs a "Gas Cost Recovery mechanism authorized by the MPSC that allows DTE Gas to recover through rates its natural gas costs." Input costs for gas showed a **slight** increase, with the cost of gas rising from $372 million to $400 million for the nine-month period ("Cost of gas... 400 372").
+
+**4. Supply Chain & Inventory**
+Inventory levels are **robust**, showing a significant increase in gas inventories from $45 million at year-end 2025 to $131 million by September 30, 2026 ("Inventories Gas 131 45"). There were no mentions of lead-time disruptions or bloated materials supplies, as materials and supplies inventory remained **stable** at $36 million ("Materials and supplies 36 38").
+
+**5. Capital Spending (Capex)**
+Capital investment is **robust** and expanding. Plant and equipment expenditures increased significantly to $580 million for the first nine months of 2026, up from $437 million in the prior year period ("Plant and equipment expenditures (580) (437)"). This growth is further supported by an additional $118 million in expenditures currently held in accounts payable ("Plant and equipment expenditures in accounts payable $118 $78").

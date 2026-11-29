@@ -1,0 +1,22 @@
+Ticker: ADSK
+Source: ADSK_2026-11-24.txt
+Generated: 2026-11-29 21:38 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Autodesk, Inc. (ADSK)**
+
+**1. Demand & Activity: Robust**
+Demand is growing across all reported segments and geographies. Management notes "consistent underlying momentum" ("consistent underlying momentum of our business"), with particular strength in the Architecture, Engineering, and Construction (AEC) sector, specifically within construction and emerging markets ("continued strength in AEC, particularly construction and emerging markets"). Revenue growth was robust at 17% YoY, with the Americas leading geographic expansion at 18% ("Americas $967 18%").
+
+**2. Labor & Wages: Stable/Not Disclosed**
+The provided text contains no specific data regarding current headcount changes, wage inflation, or hiring difficulties. General risk disclosures mention "hiring conditions" as a potential risk factor, but no active economic signals were reported for the current period.
+
+**3. Pricing Power & Inflation: Moderate**
+The company is actively exercising pricing power by reducing discounts to improve long-term revenue realization. There is a "sustained program reducing multi-year discounts" ("reduction of discounting for multi-year contracts benefits price realization over time"). While this has created a temporary headwind for certain performance obligations, it indicates a strategic shift toward higher price realization.
+
+**4. Supply Chain & Inventory: N/A**
+As a software-as-a-service (SaaS) provider, the company does not maintain physical inventories or report traditional supply chain lead times.
+
+**5. Capital Spending (Capex): Modest**
+Capital expenditures remain modest relative to total cash flow. The company projects approximately $70 million in capital expenditures for the full fiscal year ("Free cash flow... is cash flow from operating activities less approximately $70 million of capital expenditures"). Investment focus is directed toward AI integration to "expand what we can deliver" ("fundamentally expand what we can deliver, who we can serve").
