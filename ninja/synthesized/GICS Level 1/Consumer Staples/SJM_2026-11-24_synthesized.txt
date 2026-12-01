@@ -1,0 +1,28 @@
+Ticker: SJM
+Source: SJM_2026-11-24.txt
+Generated: 2026-12-01 04:33 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: J.M. Smucker Co. (SJM)**
+
+**1. Demand & Activity: Softening**
+Overall demand is softening, with net sales decreasing 2% ("Net sales decreased $46.9 million, or 2 percent"). Activity is mixed by product line:
+*   **Robust:** Uncrustables sandwiches showed strong growth ("increase for Uncrustables sandwiches").
+*   **Softening:** Coffee, dog snacks, and sweet baked goods (specifically snack cakes, breakfast, and donuts) experienced declines ("decreases for sweet baked goods, coffee, and fruit spreads").
+*   **Stable:** Cat food volume remained relatively flat ("increase for cat food was mostly offset by a decrease for dog snacks").
+
+**2. Labor & Wages: Not Disclosed**
+The provided text contains no specific mentions of hiring, turnover, or wage adjustments.
+
+**3. Pricing Power & Inflation: Softening / Mixed**
+Pricing power is generally softening as the company implements lower pricing to maintain competitiveness, though some pockets of strength remain:
+*   **Pricing Pressure:** Net price realization decreased overall, specifically in coffee, dog snacks, peanut butter, and fruit spreads ("lower net pricing for coffee and dog snacks").
+*   **Pricing Power:** Modest pricing increases were achieved in the donut category ("higher net pricing for donuts").
+*   **Input Costs:** The company is seeing some cost relief, notably through government actions ("Gross profit included tariff refunds received of $30.5 million").
+
+**4. Supply Chain & Inventory: Not Disclosed**
+The transcript does not provide specific data on lead times or inventory levels.
+
+**5. Capital Spending (Capex): Stable**
+Capital investment remains steady and aligned with previous guidance ("capital expenditures of $325.0 million"). The company continues to invest in "brands and capabilities" to drive long-term growth.

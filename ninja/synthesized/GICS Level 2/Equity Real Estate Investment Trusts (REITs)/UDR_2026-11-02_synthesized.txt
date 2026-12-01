@@ -1,0 +1,22 @@
+Ticker: UDR
+Source: UDR_2026-11-02.txt
+Generated: 2026-12-01 04:33 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: UDR, Inc. (Q3 2026)**
+
+**1. Demand & Activity**
+Demand remains robust, characterized by "strong occupancy in the mid-96 percent range" ("strong occupancy in the mid-96 percent range"). Activity is geographically divergent: the West and Northeast show moderate growth, while the Mid-Atlantic and Southeast are softening, with the Southeast seeing a YTD same-store revenue decline of 1.6% ("Southeast (1.6)%").
+
+**2. Labor & Wages**
+No specific mentions of hiring difficulties, turnover, or wage-specific increases were provided in the text.
+
+**3. Pricing Power & Inflation**
+The company maintains moderate pricing power, noting "blended lease rate growth that fell within our expected range" ("blended lease rate growth that fell within our expected range"). There is a positive outlook for further increases, as "renewal lease offers [are] higher than those in the third quarter" ("renewal lease offers higher than those in the third quarter"). However, persistent inflationary pressure is evident in operating costs, with same-store expenses increasing 2.2% YOY ("SS Expense 2.2%").
+
+**4. Supply Chain & Inventory**
+Not applicable. (No mentions of lead times or physical inventory).
+
+**5. Capital Spending (Capex)**
+UDR is actively managing its portfolio through strategic divestments and targeted acquisitions. The company is reducing leverage via a "$2.0 billion strategic partnership with Apollo" ("Closed the previously announced $2.0 billion strategic partnership with Apollo"). Future capacity expansion includes an agreement to "acquire a 237-home community in the first half of 2027" ("agreement to acquire a 237-home community in the first half of 2027").

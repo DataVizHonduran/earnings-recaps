@@ -1,0 +1,22 @@
+Ticker: IRM
+Source: IRM_2026-11-05.txt
+Generated: 2026-12-01 04:33 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Iron Mountain (IRM)**
+
+**1. Demand & Activity: Robust**
+Demand is growing strongly across all segments, with significant acceleration in high-growth areas. Data center, digital, and asset lifecycle management (ALM) "collectively grew more than 30% year over year" ("Growth businesses of data center, digital, and asset lifecycle management (ALM) collectively grew more than 30% year over year"). Data center demand remains strong, with "137 megawatts of new data center leases year to date" ("We have signed 137 megawatts of new data center leases year to date").
+
+**2. Labor & Wages: Stable/Not Disclosed**
+The provided text contains no specific mentions of wage increases, hiring difficulties, or headcount changes, though the company notes a general risk regarding the "ability to attract, develop and retain key personnel" ("our ability to attract, develop and retain key personnel").
+
+**3. Pricing Power & Inflation: Moderate**
+The company is demonstrating strong pricing power and operational leverage, evidenced by a 13.5% increase in reported revenue and an expansion in Adjusted EBITDA margins ("Adjusted EBITDA... an increase of 13.3% with a strong Adjusted EBITDA margin of 37.6%, up nearly 200 basis points sequentially"). No specific mentions of input cost relief or persistent inflationary pressures were noted.
+
+**4. Supply Chain & Inventory: Not Disclosed**
+There is no mention of lead times or inventory levels in the provided press release.
+
+**5. Capital Spending (Capex): Moderate**
+While specific dollar amounts for future Capex are not listed, the company indicates a continued commitment to investing in its strategic growth plan and capacity ("our ability to execute our strategic growth plan, including our ability to invest according to plan").
