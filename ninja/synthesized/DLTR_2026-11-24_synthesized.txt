@@ -1,0 +1,22 @@
+Ticker: DLTR
+Source: DLTR_2026-11-24.txt
+Generated: 2026-12-01 04:33 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Dollar Tree, Inc. (Q3 2026)**
+
+**1. Demand & Activity: Robust**
+Demand is growing, characterized by an acceleration in consumer traffic. Comparable store net sales increased 4.6%, driven primarily by a "3.8% increase in traffic" and a "0.8% increase in average ticket." Management attributes this momentum to the "strength of Dollar Tree’s value proposition" and the expansion of the "multi-price format," which now encompasses approximately 7,400 stores.
+
+**2. Labor & Wages: Softening (Costs)**
+While specific wage rates were not disclosed, the company is seeing a reduction in labor-related overhead. Excluding the impact of tariff reinvestments, SG&A expenses were "primarily driven by lower payroll" for the quarter and "lower payroll expenses" on a year-to-date basis.
+
+**3. Pricing Power & Inflation: Mixed**
+The company is experiencing modest pricing growth, evidenced by a slight increase in average ticket. However, input cost pressures remain present, as gross margins were "partially offset by higher product and freight costs." There is a significant focus on "tariff refunds" and "tariff reinvestments," which have created volatility in operating margins.
+
+**4. Supply Chain & Inventory: Stable**
+There are no mentions of lead-time delays or bloated inventory. The report notes "favorable shrink trends" (reduced inventory loss/theft), which helped support gross margins.
+
+**5. Capital Spending (Capex): Moderate**
+Investment remains focused on physical footprint expansion and store modernization. The company "opened 84 new Dollar Tree stores during the quarter" and maintains a fiscal 2026 outlook of "approximately 400 new store openings." Management continues to "invest in our brand, our stores and our people."

@@ -1,0 +1,22 @@
+Ticker: CSCO
+Source: CSCO_2026-11-12.txt
+Generated: 2026-12-01 04:33 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Cisco Systems, Inc. (Q1 FY27)**
+
+**1. Demand & Activity**
+Demand is robust and broad-based, characterized by "double-digit growth across all geographies and customer markets" ("Broad-based high demand for Cisco technology with double-digit growth across all geographies and customer markets"). Growth is particularly strong in the Americas (+28%), followed by APJC (+21%) and EMEA (+18%). Product-line demand is led by a "networking supercycle" with Networking revenue increasing 43% year-over-year. AI-specific demand is accelerating, with expectations for hyperscaler AI infrastructure revenue to reach $9B in FY27, "more than double the total for FY26" ("Raised expectation for AI infrastructure revenue from hyperscalers to $9B in FY27").
+
+**2. Labor & Wages**
+The report does not provide specific commentary on hiring difficulties, turnover, or wage inflation. However, GAAP operating expenses decreased by 3% year-over-year ("operating expenses were $6.2 billion, down 3% year over year"), suggesting stable or modest cost control in labor and overhead.
+
+**3. Pricing Power & Inflation**
+There is no explicit mention of price hikes or input cost relief. However, non-GAAP total gross margin saw a moderate decline from 68.1% to 65.6% year-over-year, which may suggest some pressure on pricing or increased cost of goods sold as the product mix shifts toward high-growth AI infrastructure.
+
+**4. Supply Chain & Inventory**
+Inventory levels have increased moderately, rising from $5.69 billion at the end of the previous period to $6.38 billion ("Inventories $6,384 [vs] $5,694"). There is no mention of lead-time constraints or bloated inventory, suggesting a strategic build-up to meet the "networking supercycle."
+
+**5. Capital Spending (Capex)**
+While specific future facility investment figures were not disclosed, the company is actively expanding its technology footprint through acquisitions, recently closing the purchase of "WideField Security Inc." ("closed the acquisition of WideField Security Inc."). The company is focusing on "unlocking significant operating leverage" to scale the business.
