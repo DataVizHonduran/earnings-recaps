@@ -1,0 +1,22 @@
+Ticker: WY
+Source: WY_2026-10-29.txt
+Generated: 2026-12-02 12:20 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Weyerhaeuser (WY)**
+
+**1. Demand & Activity**
+Demand for carbon offsets is robust, with the company reporting its highest annual sales volume since the program's inception ("Monetized approximately 340,000 forest carbon credits year-to-date... on pace for highest annual sales volume since program’s inception"). Overall financial activity shows moderate growth, with Adjusted EBITDA increasing 14% year-over-year ("Adjusted EBITDA of $248 million, a 14 percent increase compared with third quarter 2025").
+
+**2. Labor & Wages**
+No mentions of labor shortages, wage pressures, or headcount changes in the provided text.
+
+**3. Pricing Power & Inflation**
+No specific mentions of pricing adjustments or input cost trends (commodities, freight, or energy) in the provided text.
+
+**4. Supply Chain & Inventory**
+No mentions of lead times or inventory levels in the provided text.
+
+**5. Capital Spending (Capex)**
+Investment in new technology and energy infrastructure is robust. The company is expanding its capacity in sustainable materials and renewable energy, specifically through the construction of a biocarbon facility in Mississippi ("Commencing construction on first biocarbon facility in McComb, Mississippi") and the expansion of its solar portfolio ("Commenced construction on two additional solar sites; bringing portfolio to two operational sites and five under construction"). Additionally, the company is expanding its energy exploration footprint in the Pacific Northwest ("Signed geothermal energy exploration agreement covering approximately 145,000 acres in Oregon and Washington").

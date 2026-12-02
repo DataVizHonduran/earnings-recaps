@@ -1,0 +1,22 @@
+Ticker: BBY
+Source: BBY_2026-11-24.txt
+Generated: 2026-12-02 12:20 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Best Buy (BBY)**
+
+**1. Demand & Activity**
+Demand is robust, characterized by the highest comparable sales growth in five years ("comparable sales growth of 6.1%... our highest in five years"). Momentum is broad-based across nearly all product categories, with moderate to strong growth in computing, mobile phones, and emerging categories like AI glasses and trading cards ("largest drivers on a weighted basis being computing, mobile phones, and a collection of emerging categories"). Domestic online demand is growing robustly ("Domestic online revenue... increased 10.8% on a comparable basis").
+
+**2. Labor & Wages**
+The company reports modest upward pressure on labor costs, specifically regarding incentive-based pay ("higher adjusted SG A rate was primarily driven by increased incentive compensation"). There are no specific mentions of headcount reductions or hiring difficulties.
+
+**3. Pricing Power & Inflation**
+Pricing power appears softening as the company experienced "lower product margin rates" both domestically and internationally. However, this was offset by a one-time regulatory gain from "IEEPA tariff refunds of $41 million," suggesting that previous trade-related cost pressures are being mitigated by government refunds rather than organic pricing power.
+
+**4. Supply Chain & Inventory**
+The provided text does not contain specific updates on current lead times or inventory volume levels (lean vs. bloated).
+
+**5. Capital Spending (Capex)**
+Capital investment remains stable, with the company maintaining its previous guidance for the fiscal year ("Capital expenditures of approximately $750 million, which is unchanged"). Investment is currently focused on technology and platform scaling, specifically "investments in the company's Marketplace and Best Buy Ads initiatives."

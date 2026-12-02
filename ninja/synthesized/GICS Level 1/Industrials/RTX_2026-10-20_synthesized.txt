@@ -1,0 +1,24 @@
+Ticker: RTX
+Source: RTX_2026-10-20.txt
+Generated: 2026-12-02 12:20 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**RTX Economic Signal Summary (Q3 2026)**
+
+**Demand & Activity: Robust**
+Demand is growing strongly across both commercial and defense sectors, evidenced by a record backlog of $340 billion ("Demand for our products remains robust"). 
+*   **Commercial:** Strong growth in narrowbody and widebody platforms ("23 percent increase in commercial OE") and a significant rise in aftermarket services ("21 percent increase in commercial aftermarket").
+*   **Defense:** Moderate to robust growth driven by naval and land/air systems, specifically Patriot, Standard Missile, and Tomahawk ("higher volume on naval programs and land and air defense systems").
+
+**Labor & Wages: Stable/Not Disclosed**
+The report does not explicitly detail wage inflation or hiring difficulties, though it notes a global workforce of "more than 180,000 global employees."
+
+**Pricing Power & Inflation: Moderate**
+While specific price-hike percentages are not listed, the company is realizing significant cost recoveries and productivity gains. There is evidence of successful cost recovery via the International Emergency Economic Powers Act ("including $0.25 from IEEPA cost recovery"). Additionally, the Raytheon segment cited "improved net productivity" as a driver for profit growth.
+
+**Supply Chain & Inventory: Stable**
+The transcript does not mention specific lead-time delays or inventory bloat; however, the focus has shifted toward execution and output. Management is actively "focused on increasing output" to meet the record backlog.
+
+**Capital Spending (Capex): Moderate**
+Investment remains steady with Q3 capital expenditures totaling $0.7 billion. The company continues to prioritize "investing in new technologies to support our customers and drive continued growth."
