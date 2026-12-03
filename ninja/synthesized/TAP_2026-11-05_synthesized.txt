@@ -1,0 +1,22 @@
+Ticker: TAP
+Source: TAP_2026-11-05.txt
+Generated: 2026-12-03 16:23 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Molson Coors Beverage Co (TAP)**
+
+**1. Demand & Activity: Softening**
+Demand is declining globally, with brand volumes decreasing 4.9% overall. This weakness is evident across all major regions, specifically a 5.3% decrease in the Americas and a 3.8% decrease in the EMEA APAC segment ("Financial volume decreased 3.0%, due to lower shipments in both the Americas and EMEA APAC segments").
+
+**2. Labor & Wages: Stable/Declining**
+The company is actively reducing its cost structure, noting a decrease in overhead linked to a reduction in workforce. Management cited "lower employee-related costs due to restructuring activities" as a primary driver for the 7.7% decrease in marketing and general administrative (MGA) expenses.
+
+**3. Pricing Power & Inflation: Moderate Pressure**
+The company is exercising modest pricing power to offset volume losses, particularly in the Americas ("Price and sales mix favorably impacted net sales by 1.8%, primarily due to increased net pricing in the Americas segment"). However, these gains are being eroded by persistent input cost inflation. COGS per hectoliter rose 8.6% on a reported basis, driven by "cost inflation related to materials, logistics and manufacturing expenses."
+
+**4. Supply Chain & Inventory: Not Explicitly Detailed**
+The provided text does not contain specific data regarding lead times or inventory levels.
+
+**5. Capital Spending (Capex): Moderate Investment**
+While focusing on cost simplification, the company continues to invest in digital infrastructure and long-term strategic capabilities. Specific mentions include "costs incurred related to our global modernization ERP system implementation project" and a general commitment to "continue investing in the business" as part of the Horizon 2030 strategy.
