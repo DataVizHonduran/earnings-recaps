@@ -1,0 +1,22 @@
+Ticker: IP
+Source: IP_2026-10-28.txt
+Generated: 2026-12-03 16:23 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Analysis: International Paper (IP)**
+
+**1. Demand & Activity**
+Demand is softening globally. In North America, sales volume declined due to a "softer demand environment" ("lower sales volumes driven by a softer demand environment"). Similarly, the EMEA market remains weak, with sales volumes declining in a "continued soft market" ("lower sales volumes in a continued soft market").
+
+**2. Labor & Wages**
+The company is actively reducing headcount and overhead as part of a restructuring effort. Management is utilizing a "80 20 strategic approach" involving "severance and other costs" ("Severance and other costs associated with the Company's 80 20 strategic approach").
+
+**3. Pricing Power & Inflation**
+Pricing power is moderate but uneven. The company is realizing the "benefits of prior pricing actions" in North America ("realizing the benefits of prior pricing actions"). However, in EMEA, margins are being squeezed because rising paper costs have not yet been passed through to customers ("Packaging margins were impacted by higher paper prices not yet realized in previously published box pricing"). Input cost pressures remain persistent, specifically for "recovered fiber, energy and fuel" ("higher input costs for recovered fiber, energy and fuel").
+
+**4. Supply Chain & Inventory**
+Not explicitly detailed; however, distribution costs are rising due to "higher freight costs" ("Distribution expense increased due to higher freight costs").
+
+**5. Capital Spending (Capex)**
+Investment is focused on capacity expansion and modernization. The company recently completed the "NORPAC mill acquisition" ("full quarter of earnings from the NORPAC mill acquisition") and is continuing "additional box system investments" ("Depreciation and amortization expense increased due to... additional box system investments").

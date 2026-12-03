@@ -1,0 +1,22 @@
+Ticker: WELL
+Source: WELL_2026-10-26.txt
+Generated: 2026-12-03 16:24 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Welltower Inc. (WELL)**
+
+**1. Demand & Activity**
+Demand for seniors housing is robust, characterized by strong growth in both utilization and pricing. The Seniors Housing Operating (SHO) portfolio saw organic same-store revenue growth of 9.1%, driven by a combination of "320 basis points (bps) of average occupancy growth" and a "5.3% growth in Revenue Per Occupied Room (RevPOR)." Overall portfolio same-store NOI growth is strong at 15.8%.
+
+**2. Labor & Wages**
+The provided text contains no specific mentions of hiring difficulties, turnover rates, or wage adjustments.
+
+**3. Pricing Power & Inflation**
+The company demonstrates moderate to robust pricing power within its operating portfolio, evidenced by the "5.3% growth in Revenue Per Occupied Room (RevPOR)." There is no specific commentary regarding input cost relief or persistent inflationary pressures on expenses.
+
+**4. Supply Chain & Inventory**
+Not applicable. The report does not discuss lead times or physical inventory levels.
+
+**5. Capital Spending (Capex)**
+Investment activity is robust and expanding. Year-to-date, the company has "closed or under contract to close $21.0 billion of pro rata gross investments," which includes "$13.3 billion completed in the nine months ended September 30, 2026." This includes a specific focus on seniors housing, with "$2.7 billion of pro rata gross investments across 43 seniors housing properties" completed in the third quarter alone.

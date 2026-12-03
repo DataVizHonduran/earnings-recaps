@@ -1,0 +1,22 @@
+Ticker: TMUS
+Source: TMUS_2026-10-28.txt
+Generated: 2026-12-03 16:24 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: T-Mobile US (TMUS)**
+
+**Demand & Activity:**
+Demand remains robust, characterized by strong growth in both customer acquisition and service utilization. Postpaid net account additions reached 274 thousand for the quarter ("Postpaid net account additions of 274 thousand"), contributing to a total postpaid base of 35 million, up 3% year-over-year ("total postpaid accounts of 35.0 million up 3% year-over-year"). Management notes a "tremendous growth runway" across core wireless and broadband segments ("tremendous growth runway ahead across core wireless, broadband, and smart adjacencies").
+
+**Labor & Wages:**
+The provided text contains no mentions of hiring, turnover, or wage pressures.
+
+**Pricing Power & Inflation:**
+The company demonstrates moderate pricing power, evidenced by a steady increase in average revenue per user. Postpaid Average Revenue Per Account (ARPA) grew 4% year-over-year to $155.73 ("Postpaid Average Revenue Per Account (ARPA) of $155.73 grew 4% year-over-year"). This pricing strength is a primary driver of the 9% year-over-year increase in postpaid service revenues ("Postpaid service revenues of $16.3 billion grew 9% year-over-year").
+
+**Supply Chain & Inventory:**
+The provided text contains no specific data regarding lead times or inventory levels.
+
+**Capital Spending (Capex):**
+Capital investment is softening in the short term but remains significant. Quarterly cash purchases of property and equipment decreased 14% year-over-year to $2.3 billion ("Cash purchases of property and equipment... decreased 14% year-over-year to $2.3 billion"). However, the company maintains a stable long-term investment outlook, with full-year capital expenditures projected at approximately $10 billion ("Cash purchases of property and equipment... are expected to be approximately $10.0 billion").
