@@ -1,0 +1,22 @@
+Ticker: ATO
+Source: ATO_2026-11-04.txt
+Generated: 2026-12-04 21:53 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Atmos Energy (ATO)**
+
+**1. Demand & Activity**
+Activity appears stable, though the provided text does not detail specific volume growth or geographic variances. The company continues to serve a broad base of "approximately 3.4 million distribution customers in over 1,400 communities across eight states" ("About Atmos Energy").
+
+**2. Labor & Wages**
+The company identifies a persistent risk regarding human capital, specifically the "failure to attract and retain a qualified workforce" ("Forward-Looking Statements"). No specific wage data or headcount changes were reported.
+
+**3. Pricing Power & Inflation**
+The company demonstrates moderate pricing power through regulatory channels, having "implemented $395.4 million in annualized regulatory outcomes" ("Fiscal Year Highlights"). However, management notes ongoing pressure from "increased costs of providing health care benefits, along with pension and postretirement benefits" ("Forward-Looking Statements").
+
+**4. Supply Chain & Inventory**
+No specific data on lead times or inventory levels was provided. The company notes general risks regarding the "availability and accessibility of contracted gas supplies, interstate pipeline, and or storage services" ("Forward-Looking Statements").
+
+**5. Capital Spending (Capex)**
+Capex is robust and expanding. Fiscal 2026 expenditures totaled $4.2 billion, with a "moderate" increase projected for Fiscal 2027 to "approximately $4.5 billion" ("Fiscal Year Highlights"). Investment is heavily skewed toward infrastructure integrity, with "over 85% focused on safety and reliability" ("Fiscal Year Highlights").

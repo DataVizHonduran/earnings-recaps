@@ -1,0 +1,22 @@
+Ticker: AVY
+Source: AVY_2026-10-29.txt
+Generated: 2026-12-04 21:53 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Avery Dennison (AVY)**
+
+**1. Demand & Activity**
+Demand is showing modest growth, characterized by mid-single digit organic growth in both high-value and base categories ("mid-single digit organic growth in both our high-value categories and base businesses"). Activity is bifurcated by segment: the Materials Group saw robust organic growth of 4.9%, while the Solutions Group remained largely flat at 0.8% organic growth. Apparel categories specifically showed moderate growth ("Overall apparel categories up mid-single digits").
+
+**2. Labor & Wages**
+The company is experiencing upward pressure on labor costs, which has acted as a drag on operating margins in both primary segments ("productivity was more than offset by... higher employee-related costs" and "productivity was partially offset by higher employee-related costs").
+
+**3. Pricing Power & Inflation**
+Pricing power remains moderate to robust, particularly in the Materials Group, which realized a "price benefit of mid-single digits." However, this is occurring against a backdrop of persistent inflationary pressure ("In the face of higher inflation... our teams demonstrated strong operational agility"). The company continues to monitor the "degree to which higher costs can be offset... or passed on to customers through price increases."
+
+**4. Supply Chain & Inventory**
+Inventory levels have been a headwind, with the company noting the negative impact of "customer destocking impacts." While specific lead times were not disclosed, the company is focusing on "supply chain efficiency" to mitigate these volatility factors.
+
+**5. Capital Spending (Capex)**
+The company maintains a disciplined approach to capital deployment, focusing on "long-term capital allocation strategy." Future investments are targeted toward "development activities and new production facilities" to maintain its competitive position.
