@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beige Book — Q4 2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Georgia', serif;
+         background: #f4f1eb; color: #2c2c2c; line-height: 1.7; }
+
+  /* ── Header ── */
+  .masthead { background: #1a1a2e; color: #f0e6d3; padding: 40px 48px; }
+  .masthead h1 { font-size: 2.2em; letter-spacing: .02em; margin-bottom: 6px; }
+  .masthead .sub { color: #a89880; font-size: .9em; }
+
+  /* ── Layout ── */
+  .wrapper { max-width: 1100px; margin: 0 auto; padding: 40px 24px 80px; display: grid;
+             grid-template-columns: 220px 1fr; gap: 40px; }
+
+  /* ── Sidebar TOC ── */
+  .sidebar { position: sticky; top: 24px; align-self: start; }
+  .sidebar h3 { font-size: .75em; text-transform: uppercase; letter-spacing: .1em;
+               color: #888; margin-bottom: 12px; }
+  .sidebar ul { list-style: none; }
+  .sidebar li { margin: 6px 0; }
+  .sidebar a { color: #444; text-decoration: none; font-size: .88em; }
+  .sidebar a:hover { color: #1a1a2e; text-decoration: underline; }
+
+  /* ── Exec Summary ── */
+  .exec-panel { background: #fffdf7; border: 1px solid #e8dcc8;
+                border-radius: 6px; padding: 32px 36px; margin-bottom: 40px;
+                grid-column: 1 / -1; }
+  .exec-panel h2 { font-size: 1.3em; color: #1a1a2e; border-bottom: 2px solid #d4b896;
+                   padding-bottom: 10px; margin-bottom: 20px; }
+  .exec-panel p { margin: 12px 0; }
+  .exec-panel ul { margin: 12px 0 12px 20px; }
+  .exec-panel li { margin: 6px 0; }
+  .exec-meta { font-size: .78em; color: #aaa; margin-top: 20px; }
+
+  /* ── Sector sections ── */
+  .sector { background: white; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.07);
+            padding: 28px 32px; margin-bottom: 28px; }
+  .sector-header { padding-left: 14px; margin-bottom: 18px; }
+  .sector-header h2 { font-size: 1.25em; color: #1a1a2e; }
+  .sector-body h2 { font-size: 1em; color: #1a1a2e; margin: 18px 0 6px;
+                    border-bottom: 1px solid #eee; padding-bottom: 4px; }
+  .sector-body h3 { font-size: .95em; color: #444; margin: 14px 0 4px; font-style: italic; }
+  .sector-body p  { margin: 8px 0; font-size: .93em; }
+  .sector-body ul { margin: 8px 0 8px 18px; }
+  .sector-body li { margin: 4px 0; font-size: .93em; }
+  .sector-body strong { color: #1a1a2e; }
+
+  /* ── Footer ── */
+  .footer { text-align: center; color: #aaa; font-size: .8em; padding: 20px;
+            grid-column: 1 / -1; }
+
+  @media (max-width: 720px) {
+    .wrapper { grid-template-columns: 1fr; }
+    .sidebar { display: none; }
+    .exec-panel { grid-column: 1; }
+    .footer { grid-column: 1; }
+  }
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <h1>📋 Beige Book — Q4 2026</h1>
+  <div class="sub">S&amp;P 500 Earnings Intelligence · 11 GICS Sectors · Generated 2026-12-05 15:03 UTC · Model: google/gemma-4-31B-it</div>
+</div>
+
+<div class="wrapper">
+
+  <div class="sidebar">
+    <h3>Sectors</h3>
+    <ul>
+      <li><a href="#executive-summary">Executive Summary</a></li>
+      <li><a href="#consumer-discretionary">Consumer Discretionary</a></li><li><a href="#consumer-staples">Consumer Staples</a></li><li><a href="#energy">Energy</a></li><li><a href="#financials">Financials</a></li><li><a href="#health-care">Health Care</a></li><li><a href="#industrials">Industrials</a></li><li><a href="#information-technology">Information Technology</a></li><li><a href="#communication-services">Communication Services</a></li><li><a href="#materials">Materials</a></li><li><a href="#real-estate">Real Estate</a></li><li><a href="#utilities">Utilities</a></li>
+    </ul>
+  </div>
+
+  <div>
+
+    <section class="exec-panel" id="executive-summary">
+      <h2>Executive Summary</h2>
+      <p><strong>Overall Activity:</strong></p>
+<p>Economic activity across the 11 sectors was generally robust, though growth was increasingly bifurcated by end-market and product line. While AI-driven infrastructure and high-end consumer spending provided strong momentum, several sectors reported a moderate softening in residential and legacy product segments. Overall activity remains stable to robust, albeit with widening disparities between specialized growth drivers and traditional demand channels.</p>
+
+<p><strong>Dominant Cross-Sector Themes:</strong></p>
+<ul>
+<li><strong>AI-Driven Infrastructure Demand:</strong> Robust growth in data center and AI-related workloads was reported across Information Technology, Industrials, Materials, Real Estate, Communication Services, and Utilities.</li>
+<li><strong>Bifurcation of Consumer Spending:</strong> A distinct split between resilient high-end/specialized demand and softening value-tier or residential demand appeared in Consumer Discretionary, Consumer Staples, Financials, and Real Estate.</li>
+<li><strong>Geographic Divergence:</strong> Robust activity in international and emerging markets contrasted with stable or softening North American demand in Consumer Staples, Health Care, and Materials.</li>
+<li><strong>Legacy Product Erosion:</strong> A moderate softening in legacy services and traditional product lines was noted in Information Technology, Health Care, and Communication Services.</li>
+</ul>
+
+<p><strong>Notable Divergences:</strong></p>
+<p>The Utilities sector broke from the broader trend of mixed residential demand, reporting accelerating load growth driven by hyperscalers and industrial users. Conversely, the Energy sector exhibited a sharp divergence within its own operations, where robust upstream production in the Permian Basin was offset by moderate softening and production curtailments in the U.S. natural gas segment.</p>
+
+<p><strong>Outlook:</strong></p>
+<p>Contacts noted that the transition from AI exploration to production environments continues to support strong forward-looking demand for infrastructure. Several firms indicated that housing affordability and consumer uncertainty remain primary headwinds for the residential sector. Management commentary suggests a cautious but stable outlook, with a continued focus on grid modernization and specialized growth portfolios.</p>
+      <div class="exec-meta">Generated by google/gemma-4-31B-it · 2026-12-05 15:03 UTC</div>
+    </section>
+
+    
+        <section class="sector" id="consumer-discretionary">
+            <div class="sector-header" style="border-left:5px solid #e74c3c">
+                <h2>Consumer Discretionary</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>Demand across the Consumer Discretionary sector is generally <strong>robust</strong>, though activity is increasingly bifurcated by product line and geography. Strong momentum is evident in travel and high-end specialized goods, with <strong>Airbnb</strong>, <strong>Booking Holdings</strong>, <strong>Expedia</strong>, and <strong>Carnival Corp</strong> all reporting resilient or record-breaking booking volumes. Similarly, <strong>eBay</strong> and <strong>Garmin</strong> report robust growth in recommerce and aviation/wearables, respectively. However, signals diverge in the automotive and home-improvement segments; <strong>Ford</strong> and <strong>General Motors</strong> report softening demand for electric vehicles, while <strong>Home Depot</strong> and <strong>D.R. Horton</strong> cite housing affordability and consumer uncertainty as headwinds. Geographically, North American activity remains stable to strong, while EMEA and Asia Pacific exhibit volatility due to geopolitical conflicts (e.g., <strong>Airbnb</strong>, <strong>Booking Holdings</strong>) or regional economic softening (e.g., <strong>Aptiv</strong>, <strong>General Motors</strong>).</p>
+
+<h2>Divergences & Outliers</h2>
+
+<ul>
+<li>  <strong>D.R. Horton [Consumer Durables & Apparel]:</strong> Contradicts the broader sector's robust demand trend. The firm reports softening activity and increased cancellation rates (up to 20%) driven by affordability constraints and cautious consumer sentiment in the housing market.</li>
+<li>  <strong>Ford [Automobiles & Components]:</strong> Diverges from the growth seen in consumer services; while core trucks remain strong, the firm is "right-sizing" production due to weak demand for EVs, leading to a significant decline in Model e wholesales.</li>
+<li>  <strong>Aptiv [Automobiles & Components]:</strong> While the sector generally sees North American strength, Aptiv reports a sharp divergence in EMEA, where activity declined 8%, driven by regional economic headwinds.</li>
+<li>  <strong>Carnival Corp [Consumer Services]:</strong> An outlier in pricing power; while other retailers report margin pressure, Carnival is achieving "historically high prices" and "all-time high net yields" due to a lean inventory of available cruise berths.</li>
+</ul>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Demand is robust in travel and specialized retail but modest in big-ticket durables. <strong>Carnival Corp</strong> reports record bookings extending into 2028, and <strong>eBay</strong> sees triple-digit GMV growth in live shopping. Conversely, <strong>Home Depot</strong> reports only a slight 0.4% increase in U.S. comparable sales, citing consumer uncertainty.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Labor costs are experiencing moderate upward pressure, particularly in service-oriented firms. <strong>Chipotle</strong> and <strong>Darden Restaurants</strong> both cite wage inflation and higher benefits expenses as drivers of increased labor costs. In contrast, <strong>Airbnb</strong> is reducing its reliance on human labor through AI, noting that 40% of customer support issues are now resolved without agents.</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Pricing power is mixed, with moderate strength in services but softening in hardware. <strong>Expedia</strong> and <strong>Airbnb</strong> report modest increases in Average Daily Rates (ADR), while <strong>Best Buy</strong> reports lower product margin rates. Input cost pressures remain persistent, with <strong>Ford</strong> facing $2.5 billion in commodity headwinds and <strong>Darden Restaurants</strong> forecasting 3.0% total inflation.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>Logistics efficiency is improving, though some firms face specific disruptions. <strong>Amazon</strong> achieved its fastest Q3 speeds ever with 1.5 billion items arriving same-day or overnight. However, <strong>Hasbro</strong> experienced shipping and invoicing delays due to a cybersecurity event, and <strong>Ford</strong> noted temporary aluminum supply constraints.</p>
+            </div>
+        </section>
+        <section class="sector" id="consumer-staples">
+            <div class="sector-header" style="border-left:5px solid #e67e22">
+                <h2>Consumer Staples</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>Demand across the Consumer Staples sector is mixed, with a general trend toward softening in North American retail markets offset by robust activity in international and emerging markets. A consensus of moderate to robust growth is evident among firms with diversified global footprints or specialized value propositions, such as <strong>Costco</strong>, <strong>Coca-Cola</strong>, <strong>Bunge</strong>, and <strong>Church & Dwight</strong>. However, signals diverge sharply by product line; while "value-tier" and "zero-sugar" offerings are seeing strength, traditional grocery and confectionery lines are experiencing modest declines due to price elasticity. Geographically, North American demand is frequently described as softening or stable, while Latin America and Asia Pacific remain robust drivers of volume.</p>
+
+<h2>Divergences & Outliers</h2>
+
+<p>Several firms contradict the broader sector's ability to maintain volume growth through pricing. <strong>Conagra Brands</strong> and <strong>Campbell’s</strong> report softening demand and volume decreases, driven by consumer elasticity in canned and grocery portfolios—a sharper decline than seen in the household products segment. <strong>Clorox</strong> represents a significant outlier in supply chain signals; unlike the stable inventories reported by peers, Clorox experienced a substantial "transitory" inventory drawdown as retailers corrected stocks previously built up during an ERP system transition. Conversely, <strong>Estée Lauder</strong> diverges from the North American softness, reporting robust recovery and double-digit growth in Mainland China and Korea, driven by a prestige beauty market that remains less sensitive to the macroeconomic pressures affecting mass-market staples.</p>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Demand is bifurcated between value-seeking consumers and premium segments. <strong>Costco</strong> reports robust comparable sales growth of 8.4% to 9.8%, while <strong>General Mills</strong> and <strong>Kraft Heinz</strong> note softening North American retail demand due to weaker consumer sentiment. <strong>Hormel Foods</strong> highlights a stark contrast between its softening retail volume (-9%) and its robust foodservice segment, which has seen 12 consecutive quarters of organic growth.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Labor signals are sparse but lean toward moderate cost increases and strategic optimization. <strong>Kroger</strong> is implementing planned increases in associate wages and hours to enhance customer experience, while <strong>Costco</strong> identifies rising health-care and wage costs as a persistent risk. In contrast, <strong>Dollar Tree</strong> and <strong>Campbell’s</strong> report softening labor costs, citing lower payroll expenses and completed workforce reductions to protect margins.</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Persistent inflationary pressure on manufacturing and logistics is a sector-wide headwind, though some firms are finding relief. <strong>Hershey</strong> and <strong>Coca-Cola</strong> continue to exercise moderate to robust pricing power to offset input costs, while <strong>Kimberly-Clark</strong> is intentionally lowering prices to stimulate trial of new products. Several firms, including <strong>Dollar General</strong>, <strong>Colgate-Palmolive</strong>, and <strong>Keurig Dr Pepper</strong>, report receiving non-recurring benefits from tariff refunds to mitigate these pressures.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>Inventory levels are generally stabilizing, though regional and technical disruptions persist. <strong>Bunge</strong> is navigating shifting trade flows and geopolitical uncertainty through an expanded global origination footprint. <strong>Clorox</strong> is lapping a significant retailer inventory drawdown related to its ERP transition, while <strong>Kraft Heinz</strong> reports a recent shift toward stock rebuilding, resulting in higher cash outflows for inventory.</p>
+            </div>
+        </section>
+        <section class="sector" id="energy">
+            <div class="sector-header" style="border-left:5px solid #f39c12">
+                <h2>Energy</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>Activity across the energy sector is generally robust, characterized by strong production and throughput, though signals diverge sharply by product line and geography. Upstream and midstream firms, including <strong>Diamondback Energy (FANG)</strong>, <strong>EOG Resources</strong>, <strong>Targa Resources (TRGP)</strong>, and <strong>ONEOK (OKE)</strong>, report robust growth in oil production and NGL throughput, particularly within the Permian Basin. However, a moderate softening is evident in the U.S. natural gas segment, where <strong>APA Corp</strong> and <strong>Occidental Petroleum (OXY)</strong> have implemented production curtailments in response to depressed pricing at the Waha hub. Demand for energy infrastructure and industrial technology is robust, as evidenced by record orders at <strong>Baker Hughes (BKR)</strong> and expanding project backlogs at <strong>Kinder Morgan (KMI)</strong>. While international oil demand remains stable to robust, downstream refined product demand is mixed; <strong>Chevron (CVX)</strong> and <strong>Phillips 66 (PSX)</strong> report softening demand for transportation fuels, though this is partially offset by robust growth in jet fuel and renewable fuels.</p>
+
+<h2>Divergences & Outliers</h2>
+
+<p><strong>Baker Hughes (BKR)</strong> and <strong>SLB</strong> diverge from the broader upstream trend by reporting robust growth in "Data Center Solutions" and AI-enabled power infrastructure, driven by a structural shift toward computing power rather than traditional energy extraction. Conversely, <strong>APA Corp</strong> and <strong>Occidental Petroleum (OXY)</strong> act as outliers in the natural gas space, reporting negative realized prices and operational contractions, whereas <strong>EQT Corp</strong> reports robust growth in Appalachia driven by regional power generation and data center development. <strong>Halliburton (HAL)</strong> exhibits a geographic divergence, reporting softening activity in U.S. Land and the Middle East, while maintaining robust demand in Latin America and Europe/Africa.</p>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Demand is bifurcated between traditional fuels and emerging technology infrastructure. <strong>Marathon Petroleum (MPC)</strong> and <strong>Chevron (CVX)</strong> report stable to softening demand for gasoline and diesel, while <strong>Baker Hughes (BKR)</strong> and <strong>SLB</strong> see robust demand for AI-related power infrastructure and data center solutions. <strong>EQT Corp</strong> notes robust growth in regional power demand within Appalachia.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Labor signals are sparse but indicate moderate upward pressure on overhead and compensation. <strong>ONEOK (OKE)</strong> cites higher employee-related costs associated with operational growth, and <strong>Marathon Petroleum (MPC)</strong> attributes corporate expense variances to higher incentive compensation. <strong>Phillips 66 (PSX)</strong> noted a modest reduction in employee-related costs in certain corporate segments.</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Pricing is characterized by robust crude oil realizations but severe volatility in natural gas. <strong>Diamondback Energy (FANG)</strong> and <strong>Occidental Petroleum (OXY)</strong> report robust oil pricing, while <strong>APA Corp</strong> and <strong>FANG</strong> experienced negative realized natural gas prices. <strong>Baker Hughes (BKR)</strong> reports persistent inflationary costs in its equipment segment, while <strong>APA Corp</strong> and <strong>Devon Energy (DVN)</strong> report moderate cost relief through field-level operating efficiencies.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>Logistics are hampered by regional infrastructure constraints, particularly in the Permian Basin. <strong>Devon Energy (DVN)</strong> and <strong>Occidental Petroleum (OXY)</strong> cite pipeline capacity constraints as a primary headwind to delivery. Conversely, <strong>SLB</strong> and <strong>Baker Hughes (BKR)</strong> report stable supply chains with high revenue visibility provided by record backlogs and remaining performance obligations.</p>
+            </div>
+        </section>
+        <section class="sector" id="financials">
+            <div class="sector-header" style="border-left:5px solid #27ae60">
+                <h2>Financials</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>Demand across the financial sector is generally robust, though it is increasingly uneven by product line and geography. Broad-based strength is evident in wealth management, alternative assets, and consumer spending, as seen with <strong>Ameriprise Financial (AMP)</strong>, <strong>BlackRock (BLK)</strong>, <strong>Bank of America (BAC)</strong>, and <strong>American Express (AXP)</strong>. However, a divergence is emerging within the insurance and brokerage space; while <strong>AIG</strong> and <strong>Aon</strong> report robust growth, others like <strong>Arch Capital (ACGL)</strong> and <strong>Brown & Brown (BRO)</strong> describe a transitioning or challenging growth environment. Specifically, demand for high-end consumer products and wealth advisory remains strong, while commercial property insurance and certain reinsurance lines are softening.</p>
+
+<h2>Divergences & Outliers</h2>
+
+<ul>
+<li>  <strong>Brown & Brown (BRO) [Insurance]:</strong> Contradicts the broader sector's robust growth trend, reporting flat to slightly negative organic revenue. This divergence is driven by a "challenging growth environment" affecting their brokerage organic volume, contrasting with the high-growth signals from <strong>AIG</strong>.</li>
+<li>  <strong>Cboe Global Markets (CBOE) [Financial Services]:</strong> While most firms report stable or increasing labor costs, Cboe is executing a strategic realignment involving a workforce reduction of approximately 20%. This differs from the expansionary hiring seen at <strong>Citizens Financial Group (CFG)</strong>.</li>
+<li>  <strong>Chubb (CB) [Insurance]:</strong> Diverges from the general growth trend in North America by intentionally reducing exposure in Major Accounts and E&S divisions. This is a strategic mechanism to avoid "inadequate price levels" in the property market, whereas <strong>Allstate (ALL)</strong> is aggressively pursuing new business in homeowners insurance.</li>
+</ul>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Consumer activity remains robust, evidenced by <strong>Bank of America (BAC)</strong> reporting a 7-9% increase in combined credit/debit card spend and <strong>American Express (AXP)</strong> seeing the highest quarterly growth in three years. Wealth management demand is equally strong, with <strong>Ameriprise Financial (AMP)</strong> reporting record assets under management of $1.8 trillion. Conversely, <strong>Cincinnati Financial (CINF)</strong> reports a softening in new business acquisition, specifically within the personal lines segment.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Labor costs are experiencing moderate upward pressure, with <strong>Citizens Financial Group (CFG)</strong> reporting a 9% year-over-year increase in salaries and benefits. <strong>Blackstone (BX)</strong> also notes moderate increases in compensation, specifically a 13-26% rise in fee-related compensation. In contrast, some firms are prioritizing efficiency, with <strong>Aon</strong> and <strong>Arthur J. Gallagher (AJG)</strong> implementing headcount controls and workforce optimization to manage expenses.</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Pricing power is moderate but fragmented; <strong>Cboe (CBOE)</strong> achieved a 21% increase in multi-listed options revenue per contract, while <strong>Allstate (ALL)</strong> is raising homeowners premiums to offset higher replacement costs. However, <strong>Chubb (CB)</strong> and <strong>AIG</strong> report that pricing is softening in commercial property and financial lines. <strong>Ameriprise Financial (AMP)</strong> and <strong>BlackRock (BLK)</strong> maintain stable fee rates, suggesting a steady environment for asset management pricing.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>As a service-oriented sector, traditional physical inventory and supply chain metrics are not applicable to the majority of firms. However, <strong>Assurant (AIZ)</strong> notes that global supply chain and device protection programs are primary drivers of growth in its Global Lifestyle segment. Other firms, such as <strong>Bank of America (BAC)</strong> and <strong>Aon</strong>, report no material signals regarding physical logistics or inventory lead times.</p>
+            </div>
+        </section>
+        <section class="sector" id="health-care">
+            <div class="sector-header" style="border-left:5px solid #16a085">
+                <h2>Health Care</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>Demand across the health care sector is generally <strong>robust</strong>, though activity is highly bifurcated by product lifecycle and geography. A common theme among firms such as <strong>AbbVie</strong>, <strong>Amgen</strong>, <strong>Bristol Myers Squibb</strong>, and <strong>Biogen</strong> is strong growth in "growth portfolios" or new product launches (e.g., immunology and rare disease), which is frequently offset by <strong>softening</strong> demand for legacy products facing biosimilar competition. Geographically, demand is often more <strong>robust</strong> in international markets compared to the U.S., a trend noted by <strong>Abbott Laboratories</strong>, <strong>Align Technology</strong>, and <strong>Becton Dickinson</strong>. Within this consensus, signals diverge by end-market: while specialized diagnostics and high-end medical devices show strength, consumer-facing discretionary spending and capital equipment investments are <strong>softening</strong>, as seen in the reports from <strong>Align Technology</strong> and <strong>Abbott Laboratories</strong>.</p>
+
+<h2>Divergences & Outliers</h2>
+
+<p>Certain firms deviate from the broader growth trend due to specific end-market concentrations and regulatory exposures:</p>
+
+<ul>
+<li>  <strong>Centene Corp [Health Care Equipment & Services]:</strong> While the sector generally sees robust growth, Centene reports <strong>softening</strong> demand in its core Medicaid and Marketplace segments, though this is countered by <strong>robust</strong> growth in Medicare Prescription Drug Plans.</li>
+<li>  <strong>Charles River Laboratories [Pharmaceuticals, Biotechnology & Life Sciences]:</strong> Unlike the broader pharmaceutical trend of stability, CRL experienced a period of <strong>softening</strong> organic revenue, driven specifically by lower demand for research models in North America.</li>
+<li>  <strong>Cardinal Health [Health Care Equipment & Services]:</strong> The firm shows a sharp divergence between its pharmaceutical distribution (robust) and its medical product distribution, which is <strong>softening</strong> due to lower distribution volumes.</li>
+<li>  <strong>Amgen [Pharmaceuticals, Biotechnology & Life Sciences]:</strong> While many firms maintain stable pricing, Amgen faces significant pricing <strong>softening</strong> for Enbrel specifically due to the mechanism of U.S. Medicare Part D price setting under the Inflation Reduction Act.</li>
+</ul>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Demand is bifurcated between high-growth specialty therapeutics and declining legacy lines. <strong>AbbVie</strong> and <strong>Amgen</strong> report <strong>robust</strong> volume growth in immunology and rare diseases, while <strong>Biogen</strong> and <strong>Amgen</strong> see <strong>softening</strong> in multiple sclerosis and legacy oncology portfolios. In the equipment sector, <strong>Align Technology</strong> reports <strong>robust</strong> international aligner shipments but <strong>softening</strong> demand for capital equipment.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Direct signals on wage inflation are scarce, but operational restructuring is evident. <strong>Centene Corp</strong> is undergoing "enterprise optimization" involving significant severance costs, and <strong>Charles River Laboratories</strong> is executing site consolidations and efficiency initiatives. <strong>Becton Dickinson</strong> reports labor costs specifically tied to establishing compliance with European Union Medical Device Regulations.</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Pricing power is mixed, with some firms leveraging new launches while others face regulatory headwinds. <strong>Cigna</strong> and <strong>Centene Corp</strong> are implementing premium rate increases to offset medical cost trends. Conversely, <strong>CVS Health</strong> reports <strong>softening</strong> pricing power due to pharmacy reimbursement pressures and regulatory price reductions. <strong>Becton Dickinson</strong> noted moderate relief from trade pressures via a Section 232 tariff agreement.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>Inventory levels are generally stable, though they create short-term revenue volatility. <strong>Biogen</strong> notes that Vumerity and Spinraza revenues were impacted by inventory dynamics, while <strong>Amgen</strong> reports fluctuating levels for Tepezza. <strong>Align Technology</strong> identifies potential logistics risks and higher fuel-related transportation costs stemming from geopolitical instability in the Middle East.</p>
+            </div>
+        </section>
+        <section class="sector" id="industrials">
+            <div class="sector-header" style="border-left:5px solid #2980b9">
+                <h2>Industrials</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>Demand across the Industrials sector is generally robust, though growth is increasingly bifurcated by end-market. A strong consensus exists regarding the explosive growth of AI-related infrastructure and data center applications, which is driving significant activity for firms such as <strong>Caterpillar</strong>, <strong>Cummins</strong>, <strong>Carrier Global</strong>, and <strong>Emerson Electric</strong>. In the Commercial & Professional Services segment, demand remains moderate to robust, with <strong>ADP</strong>, <strong>Cintas</strong>, and <strong>Broadridge</strong> reporting steady growth in recurring revenue and core services. However, signals diverge sharply in the residential and housing markets; while some firms see stability, others report a distinct softening in residential volumes. Geographically, North America remains a primary engine of growth, whereas international demand—particularly in Europe and China—is described as softening or mixed.</p>
+
+<h2>Divergences & Outliers</h2>
+
+<p>Several firms contradict the broader sector's robust momentum, primarily due to specific end-market exposure:</p>
+
+<ul>
+<li>  <strong>Builders FirstSource [Capital Goods]:</strong> Reports softening demand and declining net sales, driven by a "lower housing starts environment" and persistent affordability challenges in the residential construction market.</li>
+<li>  <strong>A.O. Smith [Capital Goods]:</strong> Experiences significant softening in China, where sales decreased up to 28% in local currency due to weak consumer demand, contrasting with the growth seen in other industrial segments.</li>
+<li>  <strong>Boeing [Capital Goods]:</strong> While demand (backlog) is robust, the company is an outlier in pricing and cost pressures, reporting negative operating margins in Commercial Airplanes due to "higher estimated supply chain costs" that have not been offset by price increases.</li>
+<li>  <strong>Equifax [Commercial & Professional Services]:</strong> Shows a sharp divergence within its own portfolio, where robust growth in diversified markets is offset by a "much weaker" U.S. mortgage market resulting from rising interest rates.</li>
+</ul>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Business demand is exceptionally strong for data center and AI infrastructure, with <strong>Carrier Global</strong> reporting a 300% surge in data center orders and <strong>Caterpillar</strong> noting robust growth in power generation for the same application. Conversely, consumer-facing residential demand is weakening, as <strong>Builders FirstSource</strong> cites a "weak housing market" and <strong>A.O. Smith</strong> reports softer residential water heater volumes in North America. In the services sector, <strong>Delta Air Lines</strong> reports robust demand across corporate and leisure segments, particularly in the Transatlantic market.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Labor markets are generally stable, though some firms report persistent headwinds in talent acquisition. <strong>Cummins</strong> explicitly notes "challenging markets for talent" and difficulties in attracting and retaining key personnel. In the professional services space, <strong>Broadridge</strong> is actively reducing headcount through "workforce actions" linked to AI-driven productivity initiatives. <strong>Delta Air Lines</strong> reports moderate upward pressure on costs, specifically citing a "continuation of higher crew costs."</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Most firms demonstrate moderate to robust pricing power, with <strong>Cintas</strong> achieving all-time high gross margins of 51.5% and <strong>Caterpillar</strong> reporting favorable price realization of $663 million. However, these gains are often countered by input costs; <strong>A.O. Smith</strong> notes that higher steel and freight costs are "largely offsetting" realized pricing. <strong>Boeing</strong> and <strong>Caterpillar</strong> both highlight the negative impact of tariffs on manufacturing costs.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>Inventory levels are generally increasing to support higher throughput and record backlogs. <strong>AMETEK</strong> reported a moderate increase in inventory to $1.37 billion, while <strong>Caterpillar</strong> notes that higher sales volumes were driven by changes in dealer inventories. Logistics remain a point of volatility; <strong>Carrier Global</strong> reports record backlog levels, while <strong>Boeing</strong> is focused on stabilizing production rates for the 737 and 787 programs to meet customer commitments.</p>
+            </div>
+        </section>
+        <section class="sector" id="information-technology">
+            <div class="sector-header" style="border-left:5px solid #8e44ad">
+                <h2>Information Technology</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>Demand across the Information Technology sector is robust, primarily propelled by the rapid global build-out of AI infrastructure and the transition from AI exploration to production environments. This momentum is evident across diverse firms, including <strong>Broadcom</strong>, <strong>Applied Materials</strong>, <strong>Arista Networks</strong>, <strong>Cisco Systems</strong>, and <strong>AMD</strong>. Activity is particularly strong in data center networking, high-end silicon, and AI-driven software services. However, signals diverge by end-market; while AI-centric segments are accelerating, legacy services and consumer-facing hardware show more varied results. For example, <strong>Akamai</strong> reports softening demand for legacy delivery services, and <strong>AMD</strong> notes a significant decline in gaming revenue, contrasting with the robust growth seen in its data center segment.</p>
+
+<h2>Divergences & Outliers</h2>
+
+<p>While the broader sector reports robust growth, <strong>Accenture</strong> and <strong>EPAM Systems</strong> (Software & Services) report only modest revenue growth, with <strong>EPAM</strong> projecting nearly flat activity in the near term. This divergence is driven by a customer base focused on digital transformation and professional services, which is more sensitive to a "complex macroeconomic environment" than the hardware providers fueling the AI build-out. Additionally, <strong>CDW</strong> (Technology Hardware & Equipment) reports softening gross profit margins, unlike the margin expansion seen at <strong>Analog Devices</strong> or <strong>AMD</strong>. This is attributed to a product mix shift toward lower-margin hardware categories rather than a lack of demand.</p>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Business demand is robust, with <strong>Cisco Systems</strong> reporting a "networking supercycle" and <strong>Broadcom</strong> seeing AI semiconductor revenue grow 221% year-over-year. Enterprise adoption is scaling, as <strong>CDW</strong> notes customers moving from AI exploration into real production environments. In the consumer space, <strong>Apple</strong> reports robust double-digit growth across every geographic segment, fueled by extraordinary demand for the iPhone 17 lineup.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Labor signals are mixed, with some firms focusing on efficiency over expansion. <strong>Cisco Systems</strong> achieved its highest productivity metrics in 30 years per employee, while <strong>Cognizant</strong> is implementing "Project Leap" to properly size its workforce, incurring significant severance costs. <strong>CDW</strong> reports moderate upward pressure on labor costs, specifically citing higher compensation and performance-based incentives.</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Pricing power is strong in high-value AI segments but varies by strategy. <strong>Autodesk</strong> is actively improving price realization by reducing multi-year discounts, and <strong>FICO</strong> reports robust B2B revenue growth driven by higher unit prices for mortgage scores. Conversely, <strong>Cisco Systems</strong> is monitoring the estimated impact of tariffs on future guidance, and <strong>Apple</strong> noted a favorable 2 percentage point margin impact from tariff refunds.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>Inventory levels are increasing moderately as firms buffer against high demand. <strong>Arista Networks</strong> and <strong>Cisco Systems</strong> have both increased inventories to support the AI infrastructure ramp, while <strong>Apple</strong> saw inventories rise to $11.09 billion from $5.72 billion year-over-year. <strong>Applied Materials</strong> has intentionally increased its build plan and logistics capacity to ensure operational readiness for accelerating customer growth.</p>
+            </div>
+        </section>
+        <section class="sector" id="communication-services">
+            <div class="sector-header" style="border-left:5px solid #2c3e50">
+                <h2>Communication Services</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>Demand across the Communication Services sector is bifurcated, with <strong>robust</strong> activity in AI-driven services, wireless connectivity, and live entertainment, contrasted by <strong>softening</strong> demand for legacy linear media and residential broadband. Robust growth is evident in AI infrastructure and cloud services at <strong>Alphabet</strong>, wireless line additions at <strong>T-Mobile US</strong>, <strong>Verizon</strong>, and <strong>Comcast</strong>, and live event attendance at <strong>Live Nation Entertainment</strong>. Conversely, a moderate decline in residential internet and video subscribers is a common theme for <strong>Charter</strong>, <strong>Comcast</strong>, and <strong>AT&T</strong>. Within this consensus, signals diverge by product line: while core connectivity is softening, mobile and "advanced connectivity" (fiber/5G) remain strong. Geographically, demand is robust in international markets for <strong>Live Nation Entertainment</strong> and <strong>Netflix</strong>, while <strong>Disney</strong> reports softening in Asian markets.</p>
+
+<h2>Divergences & Outliers</h2>
+
+<p><strong>Alphabet [Media & Entertainment]</strong> and <strong>Meta [Media & Entertainment]</strong> diverge from the broader sector's softening residential trends, reporting robust, accelerating demand driven by AI-integrated search and advertising. While traditional media firms face subscriber churn, these firms are seeing meaningful acceleration in enterprise AI solutions. <strong>Live Nation Entertainment [Media & Entertainment]</strong> stands as an outlier in consumer spending; while other firms note "macroeconomic uncertainty" or "cyclical headwinds," Live Nation reports record-breaking ticket sales and a surge in premium hospitality spending. <strong>Charter [Media & Entertainment]</strong> diverges from the general trend of stable labor costs by implementing a "fundamental redesign" involving moderate headcount reductions and the reshoring of customer service operations to the U.S.</p>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Demand is robust for AI and high-speed connectivity, with <strong>Alphabet</strong> reporting record Google Cloud growth and <strong>AT&T</strong> achieving a record quarter for advanced connectivity net adds. Conversely, legacy services are softening, as <strong>Charter</strong> and <strong>Comcast</strong> report moderate declines in residential broadband and video subscribers. Live entertainment remains a high-growth area, with <strong>Live Nation Entertainment</strong> seeing double-digit growth in international concert attendance.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Labor trends are mixed, with some firms pursuing efficiency through headcount reductions, such as <strong>Meta</strong> (down 15% YoY) and <strong>Netflix</strong> (implementing moderate reductions). <strong>Alphabet</strong> and <strong>Omnicom Group</strong> have seen moderate headcount growth, though the latter attributes increases primarily to the acquisition of IPG. <strong>News Corp</strong> reports mixed signals, with higher employee costs in the Dow Jones segment offset by lower costs in other divisions.</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Pricing power is moderate to robust in digital and wireless segments, with <strong>T-Mobile US</strong> and <strong>Meta</strong> reporting steady increases in ARPU and average price per ad. However, input cost pressures persist, specifically higher sports programming rights for <strong>Fox Corp</strong> and increased hardware component pricing for <strong>Meta</strong>. <strong>Disney</strong> and <strong>Live Nation Entertainment</strong> continue to exercise moderate pricing power through rate increases in their global experience portfolios.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>Physical inventory signals are limited but significant where present, notably at <strong>Alphabet</strong>, where inventory rose from $2.4 billion to $13.3 billion to support TPU system demand. <strong>Live Nation Entertainment</strong> reports stable operational flow with cancellation rates pacing below previous years. For professional services firms like <strong>Omnicom Group</strong>, supply chain concerns are external, focusing on the distribution capabilities of their clients.</p>
+            </div>
+        </section>
+        <section class="sector" id="materials">
+            <div class="sector-header" style="border-left:5px solid #d35400">
+                <h2>Materials</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>Demand across the Materials sector is moderate but highly fragmented by end-market and geography. A common theme is robust growth in high-technology and energy transition sectors, as seen with <strong>Albemarle Corp</strong>, <strong>Air Products & Chemicals</strong>, <strong>Ecolab</strong>, and <strong>Linde PLC</strong>, all of whom report strong activity in semiconductors, AI data centers, and energy storage. Conversely, traditional industrial and construction end-markets are stable to softening, with <strong>DuPont</strong>, <strong>Dow</strong>, and <strong>International Paper</strong> noting weakness in building technologies and general manufacturing. Geographically, activity is robust in the Americas and Asia, while EMEA is generally described as softening or stable. Pricing power is moderate to robust across the majority of firms, including <strong>Ball Corp</strong> and <strong>Freeport-McMoRan</strong>, though it is frequently utilized as a mechanism to offset persistent input cost inflation rather than to drive organic margin expansion.</p>
+
+<h2>Divergences & Outliers</h2>
+
+<p><strong>Mosaic Co.</strong> [Chemicals] diverges sharply from the sector's moderate growth trend, reporting softening demand and declining sales volumes across all primary segments. This is driven by a specific end-market collapse in Brazil, where farmer liquidity constraints and high interest rates have severely dampened demand. <strong>International Paper</strong> [Containers & Packaging] also shows a contradictory signal to the broader industrial trend, reporting a "tougher macro environment" and softening global volumes, driven by a specific sensitivity to consumer sentiment and geopolitical uncertainty in EMEA. <strong>Martin Marietta Materials</strong> [Construction Materials] stands as a positive outlier, reporting robust demand and record results, which contradicts the softness in construction noted by <strong>DuPont</strong> and <strong>Dow</strong>, likely due to a different mix of infrastructure-led versus residential projects.</p>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Demand is bifurcated between legacy industrials and next-generation technology. <strong>Ecolab</strong> and <strong>Linde PLC</strong> report robust growth in AI infrastructure and microelectronics, while <strong>Dow</strong> and <strong>DuPont</strong> see softening in construction chemicals and building technologies. <strong>Corteva</strong> notes a stark divergence in agriculture, with robust demand for high-tech seeds offset by materially weaker demand in Brazil.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Labor costs are exerting moderate upward pressure on margins across the sector. <strong>Avery Dennison</strong> and <strong>Air Products & Chemicals</strong> specifically cite higher employee-related costs and incentive compensation as drags on operating income. In contrast, some firms are aggressively reducing headcount, with <strong>International Paper</strong> and <strong>Mosaic Co.</strong> implementing severance and resource realignment to streamline support functions.</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Firms are leveraging pricing mechanisms to combat volatile input costs, particularly those linked to geopolitical instability. <strong>Ball Corp</strong> and <strong>LyondellBasell</strong> utilize contractual pass-throughs to manage aluminum and raw material spikes, while <strong>Ecolab</strong> has introduced a global energy surcharge. However, <strong>Mosaic Co.</strong> reports that record-high sulfur prices are creating affordability challenges that pricing cannot fully offset.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>Inventory levels are normalizing or bloating due to processing bottlenecks and geopolitical shocks. <strong>Freeport-McMoRan</strong> reports bloated copper inventories due to smelting deferrals in Indonesia, and <strong>Amcor plc</strong> is intentionally holding higher stock levels to ensure reliability amid Middle East conflict. Meanwhile, <strong>Albemarle Corp</strong> and <strong>Avery Dennison</strong> report that Energy Storage and Materials segments are recovering from prior periods of customer destocking.</p>
+            </div>
+        </section>
+        <section class="sector" id="real-estate">
+            <div class="sector-header" style="border-left:5px solid #c0392b">
+                <h2>Real Estate</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>Demand across the real estate sector is generally <strong>robust</strong>, though activity is heavily bifurcated by asset class. Digital infrastructure and high-end retail are seeing strong momentum, while residential and specialized office sectors show signs of <strong>softening</strong>. For example, <strong>Equinix (EQIX)</strong>, <strong>Digital Realty (DLR)</strong>, <strong>Iron Mountain (IRM)</strong>, and <strong>Kimco Realty (KIM)</strong> report robust demand driven by AI-driven workloads and the resilience of higher-income consumers. Conversely, <strong>Camden Property Trust (CPT)</strong> and <strong>Alexandria Real Estate Equities (ARE)</strong> report softening demand, specifically in new lease pricing and life science drug-approval leading indicators. Signals diverge sharply by geography; <strong>American Tower Corp (AMT)</strong> reports robust growth in Africa and APAC but softening activity in the U.S. and Canada.</p>
+
+<h2>Divergences & Outliers</h2>
+
+<p><strong>Alexandria Real Estate Equities (ARE) [Equity REITs]</strong> diverges from the broader sector's aggressive expansion trend by pivoting toward capital preservation and liquidity. While firms like <strong>Prologis (PLD)</strong> are scaling development, ARE is actively reducing its asset base through a $2.33 billion disposition plan and adopting "lower-investment alternatives" for redevelopment. <strong>Crown Castle Inc. (CCI) [Equity REITs]</strong> also contradicts the growth narrative seen in other infrastructure REITs, reporting a moderate decline in site rental revenues and a strategic shift to a "pure-play tower company" via the divestiture of its Fiber Solutions and Small Cell businesses. <strong>Host Hotels & Resorts (HST) [Equity REITs]</strong> is an outlier in labor markets, reporting persistent upward pressure on wage expenses, a signal absent from the reports of most other firms in the sector.</p>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Demand is surging for AI-ready infrastructure, with <strong>Equinix (EQIX)</strong> noting that 60% of its largest deals are AI-related and <strong>Iron Mountain (IRM)</strong> reporting 30% growth in its digital and data center segments. High-end retail remains strong, as <strong>Federal Realty Investment Trust (FRT)</strong> achieved an all-time volume record for comparable retail leases. However, residential demand is cooling, evidenced by <strong>Camden Property Trust (CPT)</strong> reporting a moderate decline in effective new lease rates.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Labor signals are largely absent across the sector, though specific pressures are emerging in hospitality and professional services. <strong>Host Hotels & Resorts (HST)</strong> reports that higher room rates are being used to offset increasing wage expenses. <strong>CBRE [Real Estate Management & Development]</strong> noted a core corporate operating loss driven by higher incentive compensation. <strong>CoStar Group (CSGP) [Real Estate Management & Development]</strong> identifies the ability to hire and retain its sales force as a primary operational risk.</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Pricing power is robust in retail and data centers but weakening in residential markets. <strong>Kimco Realty (KIM)</strong> achieved pro-rata cash rent spreads of 40.4% on new leases, while <strong>Equinix (EQIX)</strong> cites "firm pricing" as a driver for its outlook. In contrast, <strong>Camden Property Trust (CPT)</strong> reports that operating expenses are outpacing revenue growth. <strong>Extra Space Storage (EXR)</strong> reports mixed pressures, with robust insurance cost increases of 12.3% partially offset by a 20% decline in repairs and maintenance.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>Capacity expansion is aggressive in the industrial and data sectors, with <strong>Prologis (PLD)</strong> securing a 5.8GW data center power pipeline. <strong>Digital Realty (DLR)</strong> maintains a substantial pipeline of 9.8 gigawatts of buildable IT capacity. In the residential sector, inventory is being managed through strategic pivots; <strong>Invitation Homes (INVH)</strong> is pursuing a net-disposition strategy, selling more homes than it acquires to capitalize on private market valuations.</p>
+            </div>
+        </section>
+        <section class="sector" id="utilities">
+            <div class="sector-header" style="border-left:5px solid #7f8c8d">
+                <h2>Utilities</h2>
+            </div>
+            <div class="sector-body">
+                <h2>Sector Consensus</h2>
+
+<p>The utilities sector is experiencing robust demand growth, primarily driven by the rapid expansion of data centers, hyperscalers, and large-scale industrial users. This trend is most pronounced in the electric segment, with firms such as <strong>American Electric Power (AEP)</strong>, <strong>Constellation Energy (CEG)</strong>, <strong>CenterPoint Energy (CNP)</strong>, and <strong>NextEra Energy (NEE)</strong> reporting accelerating load growth and significant new contracted capacity. Capital expenditure remains robust across the board, with a sector-wide focus on grid modernization, resiliency, and the integration of renewables. However, signals diverge by end-market; while industrial and technology demand is accelerating, retail electric and gas sales are more stable or slightly softening due to weather anomalies, as noted by <strong>Ameren Corp (AEE)</strong> and <strong>Alliant Energy (LNT)</strong>.</p>
+
+<h2>Divergences & Outliers</h2>
+
+<p><strong>Atmos Energy (ATO)</strong> and <strong>American Water Works (AWK)</strong> diverge from the broader sector's "accelerating" growth narrative, reporting stable to modest activity. This divergence is driven by their specific end-market mix; as natural gas distribution and water utility providers, they lack the hyperscale data center exposure driving the electric utilities. Conversely, <strong>Consolidated Edison (ED)</strong> and <strong>Edison International (EIX)</strong> report more cautious demand signals, citing risks of "lower than expected load growth" and a heavier reliance on structural electrification of buildings and transport rather than the industrial "hubs" seen in the South and Midwest.</p>
+
+<h2>Key Thematic Headings</h2>
+
+<p><strong>Consumer/Business Demand</strong></p>
+<p>Demand is bifurcated between robust industrial growth and stable residential activity. <strong>AEP</strong> and <strong>CNP</strong> report unprecedented growth from hyperscalers, with <strong>CNP</strong> noting a projected 65% increase over current peak system demand in Houston. In contrast, <strong>AEE</strong> and <strong>LNT</strong> report that short-term retail sales are primarily influenced by weather anomalies rather than fundamental economic shifts.</p>
+
+<p><strong>Labor Markets & Wages</strong></p>
+<p>Labor conditions are generally stable, though systemic risks regarding workforce retention persist. <strong>ATO</strong> and <strong>ED</strong> explicitly identify the failure to attract and retain a qualified workforce as a continuing operational risk. <strong>LNT</strong> reports moderate upward pressure on operating costs specifically attributed to labor, while <strong>NEE</strong> is expanding its headcount by creating 600 new jobs in Virginia.</p>
+
+<p><strong>Price & Cost Pressures</strong></p>
+<p>Firms are utilizing regulatory mechanisms to recover costs, though they face persistent pressure from the cost of capital. <strong>AEE</strong>, <strong>DUK</strong>, and <strong>EXC</strong> all cite higher interest expenses as a drag on earnings. To mitigate the impact of new high-load users, <strong>EVRG</strong> is implementing a strategic pricing framework where large customers pay a premium rate to cover system costs.</p>
+
+<p><strong>Inventory & Logistics</strong></p>
+<p>Supply chain conditions are stable but remain a monitored risk for long-lead equipment. <strong>AEP</strong> and <strong>FE</strong> are taking proactive measures to secure gas-fired turbines through reservation agreements to avoid bottlenecks. <strong>EIX</strong> reports ongoing concerns regarding the availability and cost of spare parts, while <strong>DTE</strong> has maintained lean gas inventories throughout the first half of 2026.</p>
+            </div>
+        </section>
+
+  </div>
+
+  <div class="footer">
+    Beige Book Q4 2026 · Synthesized from S&amp;P 500 earnings transcripts via SEC EDGAR ·
+    AI analysis by google/gemma-4-31B-it · 2026-12-05 15:03 UTC
+  </div>
+
+</div>
+</body>
+</html>
