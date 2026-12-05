@@ -1,0 +1,25 @@
+Ticker: BBWI
+Source: BBWI_2026-11-19.txt
+Generated: 2026-12-05 21:48 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Bath & Body Works (BBWI)**
+
+**1. Demand & Activity**
+Overall demand is softening, with total net sales declining slightly by 1.0% in Q3 ("net sales of $1.6 billion, down 1.0%"). However, activity is bifurcated by channel:
+*   **Brick-and-Mortar:** Demand in U.S. and Canada stores is declining ("Stores - U.S. and Canada... (4.3%)").
+*   **Digital & Wholesale:** Growth is modest but positive in digital ("digital delivered its second consecutive quarter of growth") and robust in international and wholesale channels ("International and Other... 39.3%").
+*   **Outlook:** Management maintains a prudent view of the consumer environment heading into the holiday season ("taking a prudent view of the consumer environment").
+
+**2. Labor & Wages**
+The provided text contains no specific mentions of hiring difficulty, turnover, or wage adjustments.
+
+**3. Pricing Power & Inflation**
+There are no explicit mentions of price increases or specific commodity cost relief. However, the "Costs of Goods Sold, Buying and Occupancy" remained stable year-over-year for the quarter ($939M vs $936M), suggesting a lack of significant inflationary pressure on primary inputs during this period.
+
+**4. Supply Chain & Inventory**
+Inventory levels appear stable to slightly elevated, with a modest increase in holdings compared to the prior year ("Inventories 1,281 [million] vs 1,251 [million]"). There are no mentions of lead-time disruptions.
+
+**5. Capital Spending (Capex)**
+The company is focused on a "multi-year transformation" involving digital and marketplace expansion ("one year into a multi-year transformation"). While specific dollar amounts for new facilities are not listed, the company is actively managing its physical footprint by closing more stores than it opens ("Opened 61, Closed 29" for company-operated stores). Additionally, the company incurred costs specifically for business transformation ("pre-tax costs of $13 million... associated with business transformation activities").
