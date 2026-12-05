@@ -1,0 +1,22 @@
+Ticker: HST
+Source: HST_2026-11-04.txt
+Generated: 2026-12-05 21:49 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Host Hotels & Resorts (HST)**
+
+**1. Demand & Activity: Robust**
+Demand is growing and broad-based across key segments. Comparable hotel RevPAR increased 8.8%, supported by "broad-based strength in leisure transient, group, and business transient demand." Activity was particularly strong in the transient sector, "boosted by the World Cup," with 11 of 24 domestic markets seeing double-digit Total RevPAR increases. Management notes that "demand remains durable," specifically citing "resilient leisure travel" and "growth in business travel."
+
+**2. Labor & Wages: Moderate Pressure**
+The company is experiencing upward pressure on labor costs, though it is currently being managed through pricing. Management noted that "higher room rates offset wage expense increases" and that EBITDA margin improvements were "largely driven by average room rate increases, which offset increases in wage expenses."
+
+**3. Pricing Power & Inflation: Robust**
+HST demonstrates strong pricing power, utilizing rate hikes to protect margins against inflation. Comparable hotel RevPAR growth was driven by "rate increases of 5.7%." Additionally, the company is seeing growth in ancillary spending, reflecting "higher food and beverage revenues and leisure transient demand."
+
+**4. Supply Chain & Inventory: Not Addressed**
+The provided transcript does not contain specific data regarding supply chain lead times or inventory levels.
+
+**5. Capital Spending (Capex): Moderate/Active**
+The company is actively investing in capacity and asset modernization. Total capital expenditures for 2026 are forecasted between $540 million and $585 million, including "Marriott and Hyatt Transformational Capital Programs" ($180M–$195M). Furthermore, HST is pursuing strategic growth through acquisitions, recently adding the "1 Hotel Brooklyn Bridge" and "Renaissance Dallas at Plano Legacy West" to its portfolio.

@@ -1,0 +1,22 @@
+Ticker: HPQ
+Source: HPQ_2026-11-24.txt
+Generated: 2026-12-05 21:48 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: HP Inc. (HPQ)**
+
+**1. Demand & Activity**
+Demand is mixed, characterized by robust growth in high-value segments but softening in volume. Revenue grew moderately in Q4 ("up 9.3%"), driven by a strong shift toward AI PCs, which now represent "nearly 60% of shipments." However, unit volumes are declining significantly, with total Personal Systems units down 29% ("Consumer PS units down 31% and Commercial PS units down 28%"). The outlook for FY27 remains cautious, reflecting "continued cost and demand pressures."
+
+**2. Labor & Wages**
+No specific mentions of hiring difficulty, wage inflation, or headcount changes were provided in the release.
+
+**3. Pricing Power & Inflation**
+The company is facing persistent input cost pressures, specifically regarding components. Management noted they are "taking steps to address memory and storage cost pressures." While revenue increased, the company is operating in a "challenging environment" and expects to focus on "ability to drive improvement in our profitability" throughout FY27.
+
+**4. Supply Chain & Inventory**
+Inventory levels have increased, suggesting a slight buildup. Inventory ended the quarter at $12.3 billion, which is "up 11 days quarter over quarter to 84 days."
+
+**5. Capital Spending (Capex)**
+Capital investment remains stable. Net investments in property, plant, equipment, and purchased intangibles were $0.8 billion for the full year and $201 million in the fourth quarter.
