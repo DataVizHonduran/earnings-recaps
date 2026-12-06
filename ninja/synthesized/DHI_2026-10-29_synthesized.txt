@@ -1,0 +1,22 @@
+Ticker: DHI
+Source: DHI_2026-10-29.txt
+Generated: 2026-12-06 21:41 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: D.R. Horton (DHI)**
+
+**1. Demand & Activity: Softening**
+Demand is declining, particularly in the fourth quarter, driven by macroeconomic headwinds. Net sales orders fell 7% in Q4, and the cancellation rate increased to 23% (compared to 20% YoY). Management notes that "housing market conditions became more challenging during the fourth quarter as rising mortgage rates, affordability constraints and cautious consumer sentiment continued to pressure new home demand" ("housing market conditions became more challenging... cautious consumer sentiment continued to pressure new home demand").
+
+**2. Labor & Wages: Not Reported**
+The provided text contains no specific mentions of hiring, turnover, or wage trends.
+
+**3. Pricing Power & Inflation: Softening**
+Pricing power is under pressure, necessitating the use of incentives to maintain volume. Management is actively "adjusting incentives, pricing and starts on a community-by-community basis to align our inventory levels with current demand" ("adjusting incentives, pricing and starts... to align our inventory levels"). There is an explicit expectation that "incentives to remain elevated in fiscal 2027" ("We expect incentives to remain elevated in fiscal 2027"). No specific commentary was provided regarding commodity or energy input costs.
+
+**4. Supply Chain & Inventory: Moderate/Mixed**
+Inventory levels are being managed with discipline, though some impairment was noted in the rental segment. The company ended the year with 28,200 homes in inventory, 17,700 of which were unsold ("At fiscal year end, the Company had 28,200 homes in inventory, of which 17,700 were unsold"). Additionally, the rental segment saw "inventory impairment charges to cost of sales related to nine multi-family rental projects" ("$91.4 million of inventory impairment charges").
+
+**5. Capital Spending (Capex): Stable**
+While the report focuses on financial returns and liquidity, it notes a long-term trend of expansion into new geographies, having entered "30 new markets and 7 new states" over the past five years ("entered 30 new markets and 7 new states"). No new specific facility or technology investments for fiscal 2027 were detailed in the release.

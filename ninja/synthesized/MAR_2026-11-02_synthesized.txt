@@ -1,0 +1,22 @@
+Ticker: MAR
+Source: MAR_2026-11-02.txt
+Generated: 2026-12-06 21:42 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Marriott International (Q3 2026)**
+
+**1. Demand & Activity: Robust**
+Global demand remains strong, evidenced by a 6.5% increase in worldwide RevPAR ("Global RevPAR increased 6.5 percent in the third quarter"). Growth is broad-based in the U.S. and Canada, where RevPAR rose over 7% ("In the U.S. Canada, RevPAR rose over 7 percent"). International demand is also robust, particularly in APEC, which saw over 9% RevPAR growth supported by "robust international inbound demand." EMEA showed solid growth in Europe, though results in the Middle East were impacted by ongoing conflict, despite trends improving "meaningfully from the second quarter."
+
+**2. Labor & Wages: Not Addressed**
+The provided text contains no specific mentions of hiring difficulties, turnover, or wage pressures.
+
+**3. Pricing Power & Inflation: Moderate**
+The company demonstrates continued pricing power, with RevPAR growth driven by increases in both occupancy and Average Daily Rate (ADR) ("Global RevPAR increased 6.5 percent... on higher ADR and occupancy"). There is no specific mention of input cost relief or commodity inflation; however, interest expenses have increased due to "higher debt balances."
+
+**4. Supply Chain & Inventory: Stable**
+While traditional "inventory" (goods) is not applicable, the room pipeline is at a "new record" with over 4,200 properties and 634,000 rooms ("worldwide development pipeline reached a new record"). The transition of existing assets is a key driver, with conversions representing "over 40 percent of openings during the first nine months of the year."
+
+**5. Capital Spending (Capex): Robust**
+Investment in capacity and technology remains aggressive. The company is maintaining a significant development pipeline, with 44% of pipeline rooms currently "under construction." Projected investment spending for the fourth quarter is estimated between $1.25 billion and $1.35 billion ("Investment spending $1,250 to $1,350").
