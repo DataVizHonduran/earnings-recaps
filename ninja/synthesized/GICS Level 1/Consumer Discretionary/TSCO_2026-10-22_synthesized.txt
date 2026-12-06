@@ -1,0 +1,22 @@
+Ticker: TSCO
+Source: TSCO_2026-10-22.txt
+Generated: 2026-12-06 21:42 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Tractor Supply Co. (TSCO)**
+
+**1. Demand & Activity**
+Demand is **softening**, characterized by a significant deceleration in comparable store sales growth (0.4% vs. 3.9% prior year). While there was a **modest** sequential recovery through the quarter ("moving from negative in July to modestly positive in August to further strengthening in September"), overall transaction volume is declining ("0.3% decline in comparable average transaction count"). Demand is bifurcated by product line: **robust** performance in consumables and seasonal categories like wildlife and equine ("performed above the Company average"), contrasted with **persistent softness** in "big-ticket and companion animal categories."
+
+**2. Labor & Wages**
+The report does not provide specific data on wage inflation or hiring difficulties, though it acknowledges a large workforce of "more than 54,000 Team Members."
+
+**3. Pricing Power & Inflation**
+Pricing power appears **limited** as the company is actively investing to lower prices to attract customers ("incremental investments to strengthen the Company's price-value position"). Input cost pressures remain **moderate**, specifically regarding logistics, as gross margin declines were "primarily attributable to higher transportation and fuel costs."
+
+**4. Supply Chain & Inventory**
+Inventory levels are not explicitly detailed; however, the company is expanding its logistics infrastructure, noting "startup costs associated with the opening of the new distribution center."
+
+**5. Capital Spending (Capex)**
+Investment in physical capacity remains **stable** to **moderate**. The company continues to expand its footprint ("opened 23 new Tractor Supply stores") while simultaneously streamlining underperforming assets ("closed 74 Petsense by Tractor Supply stores"). Management is focusing on "deliberate choices about where we invest our capital and resources" to drive productivity.
