@@ -1,0 +1,22 @@
+Ticker: DXCM
+Source: DXCM_2026-10-29.txt
+Generated: 2026-12-08 03:25 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Dexcom Inc. (DXCM)**
+
+**1. Demand & Activity: Robust**
+Demand is growing globally, with a notable variance between domestic and international markets. U.S. revenue growth is robust at 14%, while international growth is more modest at 5% ("U.S. revenue grew 14% and international revenue grew 5%"). Activity is further supported by the expansion into new patient populations, specifically Type 2 diabetes patients not on insulin ("redefine the standard of care for people with Type 2 diabetes not on insulin").
+
+**2. Labor & Wages: Stable/Not Disclosed**
+The provided text contains no specific mentions of hiring difficulties, turnover, or wage pressures.
+
+**3. Pricing Power & Inflation: Moderate Improvement**
+The company is demonstrating strong pricing power or cost efficiencies, as evidenced by a moderate expansion in gross margins. Non-GAAP gross profit margin increased from 61.3% to 65.1% year-over-year ("Non-GAAP gross profit... 65.1% of reported revenue, compared to... 61.3%"). There is no specific mention of input cost relief or persistent inflationary pressure.
+
+**4. Supply Chain & Inventory: Increasing**
+Inventory levels have increased moderately over the last nine months, suggesting a build-up to support new product rollouts. Inventory rose from $629.1 million at year-end 2025 to $770.7 million as of September 30, 2026 ("Inventory 770.7 [vs] 629.1"). Lead times were not disclosed.
+
+**5. Capital Spending (Capex): Active**
+The company is maintaining a strategic focus on expanding its physical footprint to meet demand ("Dexcom continues to expand production capacity"). This is supported by a strong liquidity position of $1.82 billion in cash and marketable securities ("cash balance represents significant financial and strategic flexibility").

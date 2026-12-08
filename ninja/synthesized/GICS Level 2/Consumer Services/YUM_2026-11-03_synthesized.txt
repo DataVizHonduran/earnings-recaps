@@ -1,0 +1,31 @@
+Ticker: YUM
+Source: YUM_2026-11-03.txt
+Generated: 2026-12-08 03:25 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signals Report: Yum! Brands (Q3 2026)**
+
+**1. Demand & Activity**
+Demand is mixed and geographically divergent. KFC is seeing robust global growth, particularly in emerging markets, while Taco Bell U.S. is experiencing a softening in demand.
+*   **KFC:** Robust growth in MENA (+25%) and India (+20%), with modest growth in China (+3%) ("KFC Division opened 878 gross new restaurants across 66 countries").
+*   **Taco Bell:** Softening demand in the U.S., though management notes a recent trend toward recovery ("Taco Bell U.S. system sales declined 3%... since the end of September, Taco Bell U.S. has been outpacing the QSR industry on same-store sales growth").
+*   **International:** Robust demand for Taco Bell outside the U.S. ("Taco Bell International system sales... grew 14%").
+
+**2. Labor & Wages**
+The report does not provide specific Q3 wage data but identifies labor as a persistent systemic risk.
+*   **Outlook:** Management continues to monitor "labor shortages and increased labor costs, including as a result of state and local legislation related to wages and working conditions."
+
+**3. Pricing Power & Inflation**
+Direct commentary on current price hikes is absent, but the company remains exposed to volatile input costs.
+*   **Input Costs:** Management flags ongoing risks regarding "changes in food prices and other operating costs."
+*   **Margins:** KFC company-owned margins saw a slight decline, though this was attributed to brand testing rather than inflationary pressure ("Company-owned restaurant margins were 12.3%, down 140 basis points... primarily driven by the 15 lower margin stores being tested under the Saucy brand").
+
+**4. Supply Chain & Inventory**
+Supply chain conditions are characterized as a continuing risk factor rather than a current disruption.
+*   **Status:** The company notes potential for "shortages or interruptions in the availability and the delivery of food, equipment and other supplies."
+
+**5. Capital Spending (Capex)**
+Investment is focused on aggressive capacity expansion and digital transformation.
+*   **Capacity:** Robust investment in new footprints ("KFC delivered record Q3 global gross unit development").
+*   **Technology:** Continued shift toward automated commerce ("digital mix reaching 64%") and the "utilization of artificial intelligence."
