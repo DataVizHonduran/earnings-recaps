@@ -1,0 +1,25 @@
+Ticker: STE
+Source: STE_2026-11-04.txt
+Generated: 2026-12-08 03:25 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: STERIS plc (STE)**
+
+**1. Demand & Activity: Robust / Mixed**
+Overall demand is robust, with consolidated organic revenue growth of 8% ("supported by solid underlying demand"). Performance varies by segment:
+*   **Life Sciences:** Robust growth, particularly in capital equipment, which grew 53% ("Life Sciences delivered particularly strong performance").
+*   **Healthcare:** Stable to modest growth, with 10% increases in consumables and service revenue, but only 4% in capital equipment.
+*   **AST:** Mixed; service revenue grew 5%, but capital equipment saw a significant decline of 21% ("21% decline in capital equipment revenue").
+
+**2. Labor & Wages: Softening / Restructuring**
+The company is actively pursuing organizational efficiency. Management has initiated a "targeted restructuring plan" involving "select organizational realignment" and "facility realignment" to generate annualized savings of approximately $9 million.
+
+**3. Pricing Power & Inflation: Moderate / Persistent**
+STERIS demonstrates moderate pricing power, though it continues to battle inflationary pressures. Operating income increases in the Healthcare and AST segments were driven by "improved price," but these gains were "partially offset by inflation."
+
+**4. Supply Chain & Inventory: Stable / Improving**
+While lead times are not explicitly detailed, the company is benefiting from a reduction in trade-related costs, noting a "benefit of approximately $20 million" from "tariff refunds received year-to-date."
+
+**5. Capital Spending (Capex): Moderate / Strategic**
+Investment is focused on inorganic growth and operational efficiency. The company is pursuing the "proposed Xodus Medical acquisition" and is investing in "targeted facility realignment" as part of its restructuring efforts.

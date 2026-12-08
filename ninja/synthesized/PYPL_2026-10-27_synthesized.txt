@@ -1,0 +1,22 @@
+Ticker: PYPL
+Source: PYPL_2026-10-27.txt
+Generated: 2026-12-08 03:25 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: PayPal (PYPL) 3Q26**
+
+**1. Demand & Activity: Moderate Growth**
+Consumer and merchant activity shows moderate growth. Total Payment Volume (TPV) increased 6% year-over-year ("Total payment volume (TPV) increased 6% to $487.1 billion"), and payment transactions rose 7% ("Payment transactions increased 7% to 6.8 billion"). Engagement per user is increasing, though the growth of the total user base remains stable to flat ("Payment transactions per active account... increased 6%," while "Active accounts increased 0.6%").
+
+**2. Labor & Wages: Not Disclosed**
+The provided text contains no specific mentions of hiring, turnover, wage inflation, or headcount reductions.
+
+**3. Pricing Power & Inflation: Stable**
+There is no explicit mention of price increases or input cost pressures. However, the company reports a slight increase in net revenues ("Net revenues increased 2% to $8.6 billion") and a modest expansion in non-GAAP operating margins ("non-GAAP operating margin expanded 16 basis points to 18.8%"), suggesting stable cost management relative to revenue.
+
+**4. Supply Chain & Inventory: Not Applicable**
+As a digital payments provider, the company does not report physical inventory or traditional supply chain lead times.
+
+**5. Capital Spending (Capex): Moderate Investment**
+While specific dollar amounts for Capex are not listed, the company is engaged in a "multi-year transformation" focused on technology and product evolution ("We are making good progress in our multi-year transformation... focused on execution").
