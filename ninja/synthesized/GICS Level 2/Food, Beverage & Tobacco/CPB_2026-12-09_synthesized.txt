@@ -1,0 +1,24 @@
+Ticker: CPB
+Source: CPB_2026-12-09.txt
+Generated: 2026-12-10 04:58 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Campbell’s Co (CPB)**
+
+**1. Demand & Activity**
+Demand is softening overall, with organic net sales decreasing 1.5% ("Organic net sales decreased 1.5% driven primarily by lower volume mix"). Activity is bifurcated by product line:
+*   **Meals & Beverages:** Modest growth, supported by a 2.7% increase in U.S. soup sales ("Sales of U.S. soup grew 2.7%").
+*   **Snacks:** Robust decline, primarily due to weakness in the U.S. retail sector ("Organic net sales declines were driven primarily by challenges in the U.S. retail business").
+
+**2. Labor & Wages**
+The provided text contains no specific mentions of hiring, turnover, or wage adjustments.
+
+**3. Pricing Power & Inflation**
+Pricing power appears limited as the company struggles against persistent cost pressures. Net price realization was slightly negative or flat across segments ("Net Price Realization... (0.5)%"). The company reports continued pressure from "cost inflation and other supply chain costs" which drove a 420 basis point decrease in gross profit margin. Management expects a "volatile external environment and elevated inflation" to persist through the fiscal year.
+
+**4. Supply Chain & Inventory**
+The report does not detail specific lead times or inventory levels, but notes that margins are being pressured by "other supply chain costs" ("driven primarily by cost inflation and other supply chain costs"). These are being partially mitigated by "supply chain productivity improvements" ("partially offset by supply chain productivity improvements and cost savings initiatives").
+
+**5. Capital Spending (Capex)**
+Capital expenditures have decreased slightly, totaling $107 million for the quarter compared to $127 million in the prior year ("Capital expenditures were $107 million, compared to $127 million in the prior year"). The company is currently prioritizing an enterprise-wide cost savings program targeting $500 million by 2030 ("targeting $500 million by fiscal 2030").

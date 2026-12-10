@@ -1,0 +1,22 @@
+Ticker: AAPL
+Source: AAPL_2026-11-02.txt
+Generated: 2026-12-10 04:58 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Apple Inc. (Q4 2026)**
+
+**1. Demand & Activity**
+Demand is **robust**, characterized by record-breaking activity across multiple segments. Total revenue grew 12% year-over-year, with "iPhone reaching a September quarter record" and Services reaching an "all-time high." Growth is broad-based geographically, with notable strength in Greater China (up from $14.5B to $17.5B) and the Americas. The active installed base has reached a "new all-time high across all major product categories and geographic segments."
+
+**2. Labor & Wages**
+The report provides no specific commentary on hiring difficulties, turnover, or wage inflation. Headcount remains stable at "more than 150,000 employees."
+
+**3. Pricing Power & Inflation**
+Apple demonstrates strong pricing power, supported by "very high levels of customer satisfaction and loyalty." While specific price hike percentages are not listed, the company reported a "favorable impact of approximately 1 percentage point from tariff refunds" on gross margins, suggesting a temporary relief from trade-related cost pressures.
+
+**4. Supply Chain & Inventory**
+Inventory levels have increased significantly, moving from $5.7B to $14.5B year-over-year. This suggests a **moderate** buildup of stock, likely in anticipation of the "most ambitious lineup yet," including the iPhone Duo and iPhone 18 series, to support the "holiday season."
+
+**5. Capital Spending (Capex)**
+Investment in physical capacity has **softened**. Payments for the acquisition of property, plant, and equipment decreased from $12.7B in 2025 to $9.0B in 2026. However, the company continues to invest heavily in technology, with Research and Development expenses increasing from $34.6B to $45.8B annually.

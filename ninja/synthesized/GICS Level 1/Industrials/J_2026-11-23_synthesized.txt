@@ -1,0 +1,22 @@
+Ticker: J
+Source: J_2026-11-23.txt
+Generated: 2026-12-10 04:58 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Jacobs Solutions Inc. (J)**
+
+**1. Demand & Activity: Robust**
+Demand is growing strongly, driven by high-tech industrial sectors and a recovery in the UK. Growth is specifically led by "Life Sciences, Semiconductor, Energy Power, Water and Data Center sectors" ("revenue growth was led by..."). AI is cited as a primary catalyst for increased client capital investment, which is "driving higher demand for our services across multiple sectors." Additionally, the UK market showed a "rebounded" performance via PA Consulting. The company reports a "rising pipeline of opportunities" and a backlog up 24% year-over-year ("backlog of $28.7 billion, up 24.2% y y").
+
+**2. Labor & Wages: Stable/Neutral**
+The provided text does not contain specific updates on current wage hikes or headcount changes. However, the company identifies "labor shortages" as a general risk factor in its forward-looking statements ("Such factors include... labor shortages").
+
+**3. Pricing Power & Inflation: Moderate**
+While specific price-increase percentages are not listed, the company achieved its "highest quarterly operating margin" since FY24 ("delivered the highest quarterly operating margin since we embarked on our new strategy"), suggesting effective cost management or pricing power. Inflation remains a noted systemic risk ("general economic conditions, including inflation and the actions taken by monetary authorities").
+
+**4. Supply Chain & Inventory: Not Addressed**
+The transcript does not provide specific data regarding lead times or inventory levels.
+
+**5. Capital Spending (Capex): Robust**
+Investment is increasing, both internally and among the company's client base. Management notes that AI is "increasing capital investment" among clients. Internally, the company is focused on deploying "tools, technologies and capabilities... including artificial intelligence and other emerging technologies" to implement its corporate strategy.
