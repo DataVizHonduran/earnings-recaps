@@ -1,0 +1,22 @@
+Ticker: WMT
+Source: WMT_2026-11-19.txt
+Generated: 2026-12-11 07:01 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Walmart Inc. (Q3 FY27)**
+
+**1. Demand & Activity: Moderate Growth**
+Overall demand is growing, characterized by "strong share gains across categories" and "strong growth in revenue." Activity is particularly robust in eCommerce, with U.S. sales increasing 23% ("strength in store-fulfilled delivery"). Sam's Club saw modest growth in comp sales (4.9%) driven by "transactions and unit volumes." However, some softening was noted in U.S. health and wellness due to "deflation related to maximum fair price regulation."
+
+**2. Labor & Wages: Not Reported**
+The provided text contains no specific mentions of hiring difficulties, turnover, or wage adjustments.
+
+**3. Pricing Power & Inflation: Mixed/Persistent Pressure**
+The company is experiencing a blend of deflationary headwinds and persistent input costs. While some categories faced "deflation related to maximum fair price regulation," overall inventory levels were pushed higher by "cost inflation." Additionally, Sam's Club reported an "inflation-related LIFO charge" impacting operating income.
+
+**4. Supply Chain & Inventory: Moderate Increase**
+Inventory levels are increasing and slightly bloated in specific segments. Global inventory rose 8.1% ("reflecting strategic initiatives, timing of seasonal events and cost inflation"). Sam's Club inventory grew 10.7%, though this was "primarily related to higher fuel costs and volumes." In international markets, inventory growth was driven by the "build-up leading into BBD event," though excluding Flipkart, inventory is "growing slower than sales."
+
+**5. Capital Spending (Capex): Stable**
+Capital expenditure plans remain stable and consistent with previous guidance. The company expects Capex to be "approximately 4.0% of net sales" for the fiscal year.

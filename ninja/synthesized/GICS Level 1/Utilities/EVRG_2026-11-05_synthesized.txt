@@ -1,0 +1,22 @@
+Ticker: EVRG
+Source: EVRG_2026-11-05.txt
+Generated: 2026-12-11 07:01 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Evergy, Inc. (EVRG)**
+
+**1. Demand & Activity: Robust**
+Demand is growing, driven by both weather-related peaks and significant industrial expansion. The company reported "growth in weather-normalized demand" and "record peak demand for both Evergy and the Southwest Power Pool." There is sustained, robust interest from large-scale industrial users in Kansas and Missouri, evidenced by three amended electric service agreements adding "~250 megawatts of incremental load" and a letter of intent for a "1.4 gigawatt expansion" with Digital Realty.
+
+**2. Labor & Wages: Not Addressed**
+The provided text contains no specific mentions of hiring, turnover, or wage trends.
+
+**3. Pricing Power & Inflation: Moderate Pressure**
+While the company is benefiting from "higher large customer revenues," it is experiencing persistent cost pressures. Results were "partially offset by higher operations and maintenance expense and higher depreciation and amortization expense."
+
+**4. Supply Chain & Inventory: Not Addressed**
+The provided text contains no specific data regarding lead times or inventory levels.
+
+**5. Capital Spending (Capex): Stable/Expanding**
+While specific dollar amounts for new Capex were not detailed, the company is actively investing in capacity to support its "large customer strategy" and the "recovery of regulated investments." The scale of upcoming projects, specifically the 1.4 GW expansion, indicates significant future infrastructure investment.
