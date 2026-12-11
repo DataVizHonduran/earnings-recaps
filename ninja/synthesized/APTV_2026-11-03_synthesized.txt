@@ -1,0 +1,22 @@
+Ticker: APTV
+Source: APTV_2026-11-03.txt
+Generated: 2026-12-11 07:01 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Aptiv PLC (Q3 2026)**
+
+**1. Demand & Activity**
+Demand is showing modest growth overall, though it is geographically fragmented. Activity is robust in North America and Asia Pacific (both +5% in Q3), while demand is softening in EMEA (-5% in Q3). Notably, there is strong growth in non-automotive sectors, indicating successful diversification into new end markets ("Strong non-automotive revenue and bookings growth reflects the applicability of our products and capabilities across new and existing end markets"). China remains stable but sluggish, with 1% growth in Q3 despite a 2% decline year-to-date ("growth of 1% in China... [offset by] a decline of 2% in China" YTD).
+
+**2. Labor & Wages**
+The provided text contains no mentions of hiring, turnover, wage pressures, or headcount adjustments.
+
+**3. Pricing Power & Inflation**
+The company does not explicitly detail price hikes, but it notes that its portfolio is providing "cost benefits for customers in a changing macro environment." There is no specific mention of current commodity or freight inflation, though revenue figures are adjusted for "commodity movements," suggesting these remain a tracked variable.
+
+**4. Supply Chain & Inventory**
+Supply chain conditions appear stable and reliable ("backed by a resilient supply chain"). There are no mentions of lead-time extensions or inventory imbalances (bloated or lean).
+
+**5. Capital Spending (Capex)**
+The company is maintaining a disciplined approach to investment, focusing on long-term growth and technology ("focused on investing in long-term growth"). While specific dollar amounts for new facilities were not disclosed, the company continues to prioritize "disciplined capital allocation."
