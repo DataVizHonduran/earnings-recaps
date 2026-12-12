@@ -1,0 +1,22 @@
+Ticker: AZO
+Source: AZO_2026-12-08.txt
+Generated: 2026-12-12 06:59 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: AutoZone (AZO)**
+
+**1. Demand & Activity**
+Demand is showing moderate growth. Total company same-store sales increased 3.7%, with international markets showing more robust growth than domestic markets. There is a noted improvement in the domestic do-it-yourself (DIY) segment ("stronger domestic do-it-yourself performance, as transaction counts improved over last quarter").
+
+**2. Labor & Wages**
+No specific data on current wage levels or headcount changes was provided in the release. However, the company lists "inflation, including wage inflation" and the "ability to hire, train and retain qualified employees" as ongoing risk factors.
+
+**3. Pricing Power & Inflation**
+The company experienced a modest increase in gross profit margin (up 170 basis points), though this was almost entirely driven by a "167 basis point net non-cash LIFO impact," suggesting that underlying pricing power or cost relief was minimal.
+
+**4. Supply Chain & Inventory**
+Inventory levels are increasing to support expansion. Total inventory rose 8.3% year-over-year, which management attributed to "growth initiatives." There were no mentions of lead-time volatility or supply chain disruptions.
+
+**5. Capital Spending (Capex)**
+Investment in capacity is robust. The company opened 50 net new stores this quarter and intends to "open approximately 350 more over the remainder of the fiscal year." Additionally, operating expenses rose due to "investments to support our growth initiatives."
