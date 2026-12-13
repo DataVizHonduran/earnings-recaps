@@ -1,0 +1,22 @@
+Ticker: AVGO
+Source: AVGO_2026-12-09.txt
+Generated: 2026-12-13 05:32 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Broadcom Inc. (AVGO)**
+
+**1. Demand & Activity**
+Demand is robust, driven primarily by an aggressive expansion in AI infrastructure. AI semiconductor revenue grew 245% year-over-year in Q4 and is projected to continue this trajectory into Q1 2027 ("The fundamentals of our AI business continue to be strong... AI semiconductor revenue of $22.3 billion increased 245% year-over-year"). Overall consolidated revenue growth is robust, increasing 97% year-over-year ("Consolidated revenue grew 97% year-over-year to $35.4 billion").
+
+**2. Labor & Wages**
+No specific mentions of hiring difficulties, wage inflation, or headcount adjustments were provided in the report.
+
+**3. Pricing Power & Inflation**
+The company maintains strong pricing power and operational efficiency, as evidenced by a stable and high non-GAAP operating margin of 66% ("we expect to maintain our non-GAAP operating margin at 66%"). There were no mentions of input cost pressures or commodity inflation.
+
+**4. Supply Chain & Inventory**
+The report does not provide specific data on lead times or inventory levels; however, it notes a general operational dependence on external partners ("our dependence on contract manufacturing and outsourced supply chain").
+
+**5. Capital Spending (Capex)**
+Capital expenditures remain modest relative to the company's massive cash flow generation, with Q4 spending totaling $0.9 billion ("spent $0.9 billion on capital expenditures"). The company continues to prioritize long-term R&D ("Broadcom combines long-term R&D investment with superb execution").
