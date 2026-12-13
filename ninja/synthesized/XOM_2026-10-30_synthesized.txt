@@ -1,0 +1,22 @@
+Ticker: XOM
+Source: XOM_2026-10-30.txt
+Generated: 2026-12-13 05:33 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: ExxonMobil (3Q 2026)**
+
+**1. Demand & Activity**
+Demand signals are mixed but generally stable to robust in energy products, while chemicals show regional variance. The company reports "highest global fuels utilization" (excluding Middle East impacts) and "strong operational performance" in U.S. Gulf Coast diesel production. Chemical demand is characterized by "high-value product volume growth driven by Asia Pacific seasonal demand," though overall Chemical Products sales volumes decreased sequentially.
+
+**2. Labor & Wages**
+The provided text contains no specific mentions of hiring difficulties, turnover, or wage adjustments.
+
+**3. Pricing Power & Inflation**
+The company is leveraging structural efficiencies to maintain margins. Earnings improved due to "higher prices" in Upstream and "higher margins" in Energy and Specialty Products. Management notes that earnings power is expanding via "$16.9 billion in structural cost savings since 2019," suggesting a strategy to offset "inflationary pressure" through internal efficiency rather than relying solely on price hikes.
+
+**4. Supply Chain & Inventory**
+No specific data on lead times or inventory levels was provided. However, the company reports "record reliability" in Chemical Products and "100% crude unit utilization" at U.S. Gulf Coast refineries, suggesting a highly optimized and fluid throughput.
+
+**5. Capital Spending (Capex)**
+Investment remains robust and focused on capacity expansion and decarbonization. Key activity includes the "Beaumont refinery expansion," which increased distillate production by "approximately 40% since 2019." Future spending is directed toward "advantaged investments" in Guyana and the Permian, as well as "Advanced CCS growth" (Carbon Capture and Storage) with the startup at Nucor and the Rose carbon storage project.

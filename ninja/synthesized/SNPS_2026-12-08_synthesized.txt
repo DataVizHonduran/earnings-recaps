@@ -1,0 +1,22 @@
+Ticker: SNPS
+Source: SNPS_2026-12-08.txt
+Generated: 2026-12-13 05:32 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Synopsys Inc. (SNPS)**
+
+**1. Demand & Activity**
+Demand is robust, characterized by strong momentum in AI-driven compute and silicon IP. The company reports "durable customer demand" ("reflecting portfolio strength and durable customer demand") and notes that AI is "accelerating demand for compute" and "driving greater adoption of simulation" ("AI is accelerating demand for compute, expanding our silicon IP opportunity, and driving greater adoption of simulation"). This is further evidenced by a record backlog of approximately $14 billion, which grew by more than $3 billion sequentially ("up more than $3 billion quarter over quarter").
+
+**2. Labor & Wages**
+The report does not explicitly detail hiring difficulties or wage inflation; however, there is evidence of moderate restructuring activity, with GAAP results reflecting "Restructuring charges" of $385.5 million for the fiscal year ("Restructuring charges 385,592").
+
+**3. Pricing Power & Inflation**
+There are no specific mentions of price increases or input cost pressures (commodities/energy). The company maintains a strong non-GAAP operating margin of 41.8% for the fiscal year ("Non-GAAP operating margin 41.8%"), suggesting stable cost management.
+
+**4. Supply Chain & Inventory**
+Not applicable. As a provider of design automation and IP software, the company does not report physical inventory levels or hardware lead times.
+
+**5. Capital Spending (Capex)**
+Planned capital expenditures for fiscal year 2027 are modest relative to total revenue, projected at approximately $500 million ("Capital Expenditures ~$500").
