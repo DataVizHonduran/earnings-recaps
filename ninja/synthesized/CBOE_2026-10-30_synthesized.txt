@@ -1,0 +1,22 @@
+Ticker: CBOE
+Source: CBOE_2026-10-30.txt
+Generated: 2026-12-14 04:54 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Cboe Global Markets (Q3 2026)**
+
+**1. Demand & Activity**
+Demand is robust across most segments, characterized by strong momentum in derivatives and data services. Index options saw a robust increase in average daily volume (ADV) of 24%, supported by "record 0DTE activity." Data Vantage delivered "record quarterly net revenue, up 13 percent." Activity in North American Equities and Global FX also grew modestly to moderately. Conversely, demand in Futures is softening, with a "7 percent decrease in ADV."
+
+**2. Labor & Wages**
+The company is seeing a reduction in labor costs. Adjusted operating expenses decreased partly due to a "decrease in salaries and wages in connection with the company's previously announced strategic realignment."
+
+**3. Pricing Power & Inflation**
+Cboe demonstrates moderate pricing power. Total options revenue per contract (RPC) increased 9%, driven by a "3 percent increase in index options RPC" and a favorable product mix shift. There are no mentions of input cost inflation or commodity pressures.
+
+**4. Supply Chain & Inventory**
+Not applicable. (The company operates in financial services/digital exchanges; no physical supply chain or inventory mentioned).
+
+**5. Capital Spending (Capex)**
+Investment is focused on technology and product expansion. The company is advancing its "Cboe Predicts offering and our clearing capabilities" and is preparing for the "November launch" of company-KPI event contracts following SEC approval.

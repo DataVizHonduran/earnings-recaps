@@ -1,0 +1,22 @@
+Ticker: ULTA
+Source: ULTA_2026-12-03.txt
+Generated: 2026-12-14 04:54 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Ulta Beauty (Q3 Fiscal 2026)**
+
+**1. Demand & Activity**
+Demand remains robust, characterized by healthy consumer spending and growth in both traffic and volume. Net sales increased 7.8% ("Net sales increased 7.8% to $3.1 billion"), with comparable sales growth of 5.8% driven primarily by a moderate increase in transaction volume ("driven primarily by a 4.0% increase in transactions"). Management describes consumer demand as "healthy" ("reflect the durability of our model... and healthy consumer demand").
+
+**2. Labor & Wages**
+The company is seeing modest efficiency gains in labor costs. SG&A as a percentage of sales decreased, attributed in part to the "leverage of store payroll" ("primarily due to leverage of store payroll, incentive compensation, and store expenses"). There were no mentions of hiring difficulties or wage inflation.
+
+**3. Pricing Power & Inflation**
+Ulta is experiencing slight margin expansion. Gross profit as a percentage of net sales increased to 40.5% from 40.4%, a result of "higher merchandise margin and leverage of supply chain expenses" ("primarily due to higher merchandise margin and leverage of supply chain expenses"). This suggests stable to improving input cost conditions and effective pricing strategies.
+
+**4. Supply Chain & Inventory**
+Inventory levels are stable, with a slight increase to support growth. Merchandise inventories rose 2.7% to $2.8 billion, though this was "partially offset by improved inventory management" ("primarily due to inventory to support new brand launches and the addition of new stores, partially offset by improved inventory management").
+
+**5. Capital Spending (Capex)**
+Capital investment remains steady and focused on physical and digital infrastructure. The company invested $234.1 million in the first nine months of the year ("invested $234.1 million in capital expenditures to support new stores, relocations, remodels, and investments in information technology"). The full-year capex outlook remains unchanged at $400 million to $450 million ("Capital expenditures $400 million to $450 million no change").
