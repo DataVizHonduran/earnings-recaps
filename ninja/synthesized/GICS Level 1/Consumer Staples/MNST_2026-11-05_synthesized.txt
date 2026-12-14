@@ -1,0 +1,15 @@
+Ticker: MNST
+Source: MNST_2026-11-05.txt
+Generated: 2026-12-14 04:54 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**1. Demand & Activity:** Robust growth in core energy drinks, with net sales increasing 16.7% ("Net Sales rise 16.7 percent to $2.56 billion"). Demand is particularly strong internationally, with sales to customers outside the U.S. increasing 28.1% ("Net sales to customers outside the United States increase 28.1 percent"), led by a solid performance in LATAM and Brazil ("LATAM, in particular, had a solid 2026 third quarter... primarily driven by our operations in Brazil"). Conversely, demand in the Alcohol Brands segment is softening ("Net sales for the Alcohol Brands segment... decreased 13.6 percent").
+
+**2. Labor & Wages:** Not discussed.
+
+**3. Pricing Power & Inflation:** The company is exercising moderate pricing power to offset persistent input cost pressures ("decrease in gross profit... was primarily the result of increased aluminum can costs... partially offset by pricing actions"). Inflationary pressure is evident in logistics, with a moderate increase in distribution expenses driven by "increased freight and fuel expenses."
+
+**4. Supply Chain & Inventory:** Not discussed.
+
+**5. Capital Spending (Capex):** The company is investing in technology and digital infrastructure, noting specific expenses related to "digital transformation initiatives" ($14.7 million). There was also a "property and equipment impairment charge of $19.9 million," suggesting a write-down of certain fixed assets.

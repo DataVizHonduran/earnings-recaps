@@ -1,0 +1,32 @@
+Ticker: ROST
+Source: ROST_2026-11-19.txt
+Generated: 2026-12-14 04:54 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Ross Stores, Inc. (Q3 2026)**
+
+**1. Demand & Activity**
+Demand is **robust**, characterized by strong growth in both total sales and comparable store sales. Activity is primarily driven by increased customer traffic and market share gains.
+*   **Comparable Sales:** Up a "strong 8%" for the quarter ("comparable store sales rose a strong 8% for the quarter").
+*   **Traffic:** Customer volume remains the primary catalyst ("customer traffic remained the primary driver of our comparable store sales growth").
+*   **Outlook:** Management expects continued growth, though at a more moderate pace for the holiday season ("maintaining our outlook for comparable store sales growth of 4% to 5%").
+
+**2. Labor & Wages**
+The report does not provide specific Q3 wage data but identifies labor as a persistent operational risk.
+*   **Risk Factors:** The company notes the ongoing need to "attract, train, and retain associates" amid "labor shortages, increased turnover, or increased labor costs."
+
+**3. Pricing Power & Inflation**
+The company is leveraging its "off-price" model to attract value-seeking consumers, though it remains sensitive to external cost pressures.
+*   **Input Costs:** Management cites "continuing inflation" and "increased costs of fuel and other consumer necessities" as potential negative headwinds.
+*   **Trade Policy:** There is noted sensitivity to "tariff increases (or threats of increases)" regarding imported apparel and home goods.
+*   **Offset:** The company benefited from a one-time "approximately $253 million of IEEPA tariff refunds."
+
+**4. Supply Chain & Inventory**
+Inventory levels have increased moderately to support growth, though the company remains cautious regarding logistics.
+*   **Inventory Levels:** Merchandise inventory rose to $3.54 billion from $3.13 billion year-over-year.
+*   **Supply Chain Risk:** Management flags potential "disruptions in our supply chain" that could impact the ability to "deliver product to our stores in a timely and cost-effective manner."
+
+**5. Capital Spending (Capex)**
+Investment in physical capacity remains **robust** as the company completes its expansion cycle for the year.
+*   **Store Expansion:** The company is aggressively expanding its footprint, having opened 51 stores this quarter ("completing 2026 store opening plan of 115 new locations").
