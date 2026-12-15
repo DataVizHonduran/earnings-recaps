@@ -1,0 +1,22 @@
+Ticker: KR
+Source: KR_2026-12-03.txt
+Generated: 2026-12-15 11:16 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signals Report: Kroger Co. (KR)**
+
+**Demand & Activity**
+Demand is stable to softening. Identical sales without fuel grew a modest 0.1% ("Identical Sales without fuel increased 0.1%"), and the company expects full-year identical sales to finish toward the "low end" of its 0.2% to 0.8% guidance range. However, digital demand remains robust, with adjusted eCommerce sales increasing 16% ("Adjusted eCommerce sales grew 16%").
+
+**Labor & Wages**
+Labor costs are increasing due to planned wage growth. The company reported an increase in its Operating, General and Administrative (OG&A) rate, which was "primarily attributable to planned investments in associate wages" ("The increase was primarily attributable to planned investments in associate wages and sales deleverage").
+
+**Pricing Power & Inflation**
+Pricing power is constrained by a strategic focus on customer value and rising operational costs. Gross margins were pressured by "investments in customer value" and "higher transportation costs" ("The decrease in rate was primarily driven by the mix effect of higher fuel sales, higher transportation costs and investments in customer value"). These were partially offset by "sourcing initiatives" and a $3 million LIFO credit, suggesting some relief in inventory replacement costs compared to the prior year's $44 million LIFO charge.
+
+**Supply Chain & Inventory**
+Inventory dynamics appear stable, though the company is actively managing costs. The shift from a LIFO charge to a LIFO credit ("The LIFO credit for the quarter was $3 million, compared to a LIFO charge of $44 million") indicates a moderation in the inflationary pressure of replacement costs for stored goods.
+
+**Capital Spending (Capex)**
+Capital investment remains robust and steady. The company has maintained its full-year 2026 CapEx guidance of $3.8 billion to $4.0 billion ("Cap Ex $3.8 - $4.0 billion") to support the modernization of operations and digital growth.
