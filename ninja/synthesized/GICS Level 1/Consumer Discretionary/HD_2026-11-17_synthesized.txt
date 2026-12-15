@@ -1,0 +1,22 @@
+Ticker: HD
+Source: HD_2026-11-17.txt
+Generated: 2026-12-15 11:15 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Home Depot (HD)**
+
+**1. Demand & Activity**
+Demand is showing modest growth, though driven primarily by higher spend per visit rather than increased foot traffic. U.S. comparable sales grew by a modest 2.2% ("comparable sales in the U.S. increased 2.2%"), while comparable customer transactions remained slightly negative ("Comparable customer transactions... (0.5)%"). The company reports gaining market share despite a "dynamic environment" ("enabled us to grow market share in a dynamic environment").
+
+**2. Labor & Wages**
+The report does not specify current wage inflation or hiring difficulties, but notes a reliance on high employee engagement to drive results ("Our associates strong engagement and exceptional execution... enabled us to grow"). The company maintains a large workforce of "over 470,000 associates."
+
+**3. Pricing Power & Inflation**
+There are signals of moderate pricing power or inflationary pressure on goods, as the average ticket increased by 3.0% ("Comparable average ticket... 3.0%") while transaction volume dipped. The company continues to monitor "commodity or other price inflation and deflation" as a risk factor to future performance.
+
+**4. Supply Chain & Inventory**
+Inventory levels have increased moderately year-over-year, rising from $26.2 billion to $27.6 billion ("Merchandise inventories 27,603 [vs] 26,203"). Management remains focused on "on-shelf availability, and in-stock positions" as part of their strategic initiatives.
+
+**5. Capital Spending (Capex)**
+Capex remains stable, with planned investments focused on physical expansion and technology. The company expects capital expenditures to be "approximately 2.5% of total sales" and plans to open "approximately 15 new stores" in fiscal 2026.
