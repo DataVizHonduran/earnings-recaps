@@ -1,0 +1,2435 @@
+Ticker: KR
+Company: KROGER CO
+Filed: 2026-12-03
+Type: PRESS_RELEASE
+Source: https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm
+
+EX-99.1
+ 2
+ tm2630942d1_ex99-1.htm
+ EXHIBIT 99.1
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ Exhibit 99.1 
+
+ 
+
+ 
+
+ 
+
+ Kroger Reports Third
+Quarter 2026 Results 
+
+ and Updates Guidance
+for 2026 
+ 
+
+ Third Quarter Highlights 
+
+ 
+
+ 
+ &middot; Identical Sales without fuel increased 0.1% 
+
+ 
+ &middot; Operating Profit of $996 million; EPS of $1.11 
+
+ 
+ &middot; Adjusted FIFO Operating Profit of $1,121 million and
+Adjusted EPS of $1.23 
+
+ 
+ &middot; Adjusted eCommerce sales grew 16% 1 ; Retail
+Media revenue grew 27% 
+
+ 
+ &middot; Approved a new $2 billion share repurchase authorization 
+
+ 
+
+ CINCINNATI, December 3, 2026 &ndash; The Kroger Co. (NYSE: KR)
+today reported results for its third quarter ended November 7, 2026. Kroger raised its full-year adjusted net earnings per diluted share
+guidance and reaffirmed its full-year 2026 identical sales without fuel guidance. The Company also reported progress on the three priorities
+it outlined at its October Investor Update: Win with the Customer, Driving Profitable Digital Growth, and Modernizing How We Operate. 
+ 
+
+ Comments from CEO Greg Foran 
+
+ 
+
+ &ldquo;Kroger delivered a solid third quarter, with adjusted EPS growth
+of 17 percent, and we made progress on all three priorities from our Investor Update. We sharpened value for customers, grew eCommerce
+profitably, and our cost savings are ahead of plan and fully funding our investments. Growing sales remains our top priority, and executing
+our plan is how we deliver that. I am encouraged by our progress and confident we have the right plan to build America's Favorite Grocer.&quot; 
+
+ 
+
+ 
+
+ 
+
+ 1 Adjusted
+eCommerce sales exclude the effect of fulfillment center exits in markets where Kroger does not operate stores, the sale of Vitacost,
+and the discontinuation of Ship Marketplace. 
+
+ 
+
+ 
+
+ 
+ 1 
+ 
+ 
+
+ 
+
+ Third Quarter Financial Results 
+
+ 
+
+ 
+ 
+ 
+ 3Q26 
+($ in millions; except EPS) 
+ 3Q25 
+($ in millions; except EPS) 
+ 
+ ID Sales (1) (Table 4) 
+ 0.1 % 
+ 2.6 % 
+ 
+ Earnings (Loss) Per Share 
+ $ 1.11 
+ $ (2.02 ) 
+ 
+ Adjusted EPS (Table 6) 
+ $ 1.23 
+ $ 1.05 
+ 
+ Operating Profit (Loss) 
+ $ 996 
+ $ (1,541 ) 
+ 
+ Adjusted FIFO Operating Profit (Table 7) 
+ $ 1,121 
+ $ 1,089 
+ 
+ Gross Margin (Table 8) 
+ 22.7 % 
+ 22.8 % 
+ 
+ FIFO Gross Margin Rate (2) 
+ Increased 30 basis points 
+ 
+ OG&A Rate (3) 
+ Increased 32 basis points 
+ 
+
+ 
+
+ (1) Without fuel and includes an
+unfavorable 143 basis point impact from the Inflation Reduction Act. 
+
+ (2) Without rent, depreciation
+and amortization, fuel and adjustment items, if applicable. 
+
+ (3) Without fuel and adjustment
+items, if applicable. 
+
+ 
+
+ Total company sales were $34.9 billion in the third quarter compared
+to $33.9 billion for the same period last year. Excluding fuel, the sale of Vitacost and the exit of certain fulfillment centers, sales
+increased 0.5% compared to the same period last year. 
+
+ 
+
+ Gross margin was 22.7% of sales for the third quarter compared to 22.8%
+for the same period last year. The decrease in rate was primarily driven by the mix effect of higher fuel sales, higher transportation
+costs and investments in customer value. These pressures were partially offset by improvement in eCommerce profitability and Retail Media,
+favorable Pharmacy mix, sourcing initiatives, a LIFO credit and lower depreciation and amortization. 
+
+ 
+
+ The FIFO gross margin rate, excluding rent, depreciation and amortization,
+and fuel increased 30 basis points compared to the same period last year. The improvement was primarily driven by favorable Pharmacy mix,
+sourcing initiatives, improving eCommerce profitability and growth in Retail Media. These benefits were partially offset by higher transportation
+costs and investments in customer value. 
+
+ 
+
+ The LIFO credit for the quarter was $3 million, compared to a LIFO
+charge of $44 million for the same period last year. 
+
+ 
+
+ The Operating, General and Administrative rate, excluding fuel and
+adjustment items, increased 32 basis points compared to the same period last year. The increase was primarily attributable to planned
+investments in associate wages and sales deleverage, partially offset by ongoing productivity initiatives, disciplined cost management,
+and the cycling of an accelerated multi-employer pension plan contribution from the prior-year. 
+
+ 
+
+ Capital Allocation 
+
+ 
+
+ Kroger expects to continue to generate strong
+free cash flow and remains committed to investing in the business to drive long-term sustainable net earnings growth, as well as maintaining
+its current investment grade credit rating. The Company expects to continue to pay its quarterly dividend and expects this to increase
+over time, subject to board approval. 
+
+ 
+
+ 
+
+ 
+ 1 
+ 
+ 
+
+ 
+
+ During the quarter, Kroger completed its remaining
+share repurchases under the previously approved $2 billion share repurchase authorization. Today, Kroger&rsquo;s Board of Directors approved
+an additional $2 billion share repurchase authorization. Kroger expects to complete these repurchases by the end of Fiscal Year 2027. 
+
+ 
+
+ Kroger&rsquo;s net total debt to adjusted
+EBITDA ratio is 2.06, compared to 1.73 a year ago (Table 5). The company&rsquo;s net total debt to adjusted EBITDA ratio target range
+is 2.30 to 2.50. Kroger&rsquo;s strong balance sheet provides ample opportunities for the Company to invest in the business and enhance
+shareholder value. 
+
+ 
+
+ Full-Year 2026 Guidance* 
+
+ 
+
+ 
+ 
+ Adjusted Metric* 
+ FY26 Guidance as of 
+ September 11, 2026 
+ FY26 Guidance as of 
+ December 3, 2026 
+ 
+ Identical Sales without fuel** 
+ 0.2% - 0.8% 
+ 0.2% - 0.8% 
+ 
+ FIFO Operating Profit 
+ $5.0 - $5.2 billion 
+ $5.0 - $5.2 billion 
+ 
+ EPS 
+ $5.10 - $5.30 
+ $5.20 - $5.35 
+ 
+ Free Cash Flow 
+ $2.7 - $2.9 billion 
+ $2.7 - $2.9 billion 
+ 
+ Cap Ex 
+ $3.8 - $4.0 billion 
+ $3.8 - $4.0 billion 
+ 
+ Tax Rate*** 
+ 23 % 
+ 23 % 
+ 
+
+ 
+
+ * Without adjusted items, if applicable. Kroger is unable to provide
+a full reconciliation of the GAAP and non-GAAP measures used in 2026 guidance without unreasonable effort because it is not possible to
+predict certain of our adjustment items with a reasonable degree of certainty. This information is dependent upon future events and may
+be outside of our control and its unavailability could have a significant impact on 2026 GAAP financial results. 
+
+ 
+
+ ** Includes approximately 130 basis points unfavorable impact from
+the Inflation Reduction Act. 
+
+ 
+
+ *** The adjusted tax rate reflects typical tax adjustments and does
+not reflect changes to the rate from the completion of income tax audit examinations and changes in tax laws and policies, which cannot
+be predicted. 
+
+ 
+
+ Comments from CFO David Kennerley 
+
+ 
+
+ &ldquo;Our third quarter results reflect the strong execution by our
+teams and the flexibility of our business model. Adjusted earnings per diluted share grew 17%. 
+
+ 
+
+ Based on our results through three quarters, we now expect identical
+sales without fuel and adjusted FIFO operating profit to finish toward the low end of their respective ranges. We are increasing our adjusted
+EPS guidance to $5.20 to $5.35, primarily reflecting lower LIFO expectations. We will continue to invest in value for our customers, manage
+our margins with discipline, and create long-term shareholder value.&rdquo; 
+
+ 
+
+ About Kroger 
+
+ 
+
+ The Kroger Co. (NYSE: KR) is one of America&rsquo;s largest retailers,
+serving more than 11 million customers daily through a digital shopping experience and retail food stores under a variety of banner names.
+With more than 400,000 associates across our family of companies, Kroger is committed to providing America with affordable, great-tasting
+food and creating #ZeroHungerZeroWaste communities. To learn more about us, visit our newsroom and investor relations site. 
+
+ 
+
+ 
+
+ 
+ 2 
+ 
+ 
+
+ 
+
+ Kroger's third quarter 2026 ended on November
+7, 2026. 
+
+ 
+
+ Note: Fuel sales have historically had a low
+gross margin rate and operating expense rate as compared to corresponding rates on non-fuel sales. As a result, Kroger discusses the changes
+in these rates excluding the effect of fuel. 
+
+ 
+
+ Please refer to the supplemental information
+presented in the tables for reconciliations of the non-GAAP financial measures used in this press release to the most comparable GAAP
+financial measure and related disclosure. As noted above, Kroger is unable to provide a full reconciliation of the GAAP and non-GAAP measures
+used in its guidance without unreasonable effort because it is not possible to predict certain of our adjustment items with a reasonable
+degree of certainty. This information is dependent upon future events and may be outside of our control and its unavailability could have
+a significant impact on GAAP financial results. 
+
+ 
+
+ This press release contains certain statements
+that constitute &ldquo;forward-looking statements&rdquo; about Kroger&rsquo;s financial position and the future performance of the company.
+These statements are based on management&rsquo;s assumptions and beliefs in light of the information currently available to it. Such statements
+are indicated by words or phrases such as &ldquo;committed,&rdquo; &ldquo;continue,&rdquo; &ldquo;drive,&rdquo; &ldquo;expect,&rdquo;
+&ldquo;future,&rdquo; &ldquo;guidance,&rdquo; &ldquo;may,&rdquo; &ldquo;model,&rdquo; &ldquo;opportunities,&rdquo; &ldquo;remain,&rdquo;
+&ldquo;target,&rdquo; &ldquo;will,&rdquo; and variations of such words and similar phrases. Various uncertainties and other factors could
+cause actual results to differ materially from those contained in the forward-looking statements. These include the specific risk factors
+identified in &ldquo;Risk Factors&rdquo; in our annual report on Form 10-K for our last fiscal year and any subsequent filings, as well
+as the following: 
+
+ 
+
+ Kroger's ability to achieve sales, earnings,
+incremental FIFO operating profit goals, and adjusted free cash flow goals may be affected by: labor negotiations; potential work stoppages;
+changes in the unemployment rate; pressures in the labor market; changes in government-funded benefit programs; changes in the types and
+numbers of businesses that compete with Kroger; pricing and promotional activities of existing and new competitors, and the aggressiveness
+of that competition; Kroger's response to these actions; the state of the economy, including interest rates, the inflationary, disinflationary
+and/or deflationary trends and such trends in certain commodities, products and/or operating costs; the geopolitical environment including
+wars and conflicts; unstable political situations and social unrest; changes in tariffs; the effect that fuel costs have on consumer spending;
+volatility of fuel margins; manufacturing commodity costs; supply constraints; diesel fuel costs related to Kroger&rsquo;s logistics operations;
+trends in consumer spending; the extent to which Kroger&rsquo;s customers exercise caution in their purchasing in response to economic
+conditions; the uncertainty of economic growth or recession; stock repurchases; changes in the regulatory environment in which Kroger
+operates, along with changes in federal policy and at state and federal regulatory agencies; Kroger&rsquo;s ability to retain pharmacy
+sales from third party payors; consolidation in the healthcare industry, including pharmacy benefit managers; Kroger&rsquo;s ability to
+negotiate modifications to multi-employer pension plans; Kroger&rsquo;s ability to attract and retain qualified individuals; natural disasters
+or adverse weather conditions; the effect of public health crises or other significant catastrophic events; the potential costs and risks
+associated with potential cyber-attacks or data security breaches; the potential costs and risks associated with new technologies, including
+artificial intelligence; the success of Kroger's future growth plans; the ability to execute our growth strategy and value creation model,
+including continued cost savings, growth of our media business, and our ability to better serve our customers and to generate customer
+loyalty and sustainable growth; the outcome of litigation matters, including those relating to the terminated transaction with Albertsons;
+and the risks relating to or arising from our opioid litigation settlements, including the risk of litigation relating to persons, entities,
+or jurisdictions that do not participate in those settlements. Our ability to achieve these goals may also be affected by our ability
+to manage the factors identified above. Our ability to execute our financial strategy may be affected by our ability to generate cash
+flow. 
+
+ 
+
+ 
+
+ 
+ 3 
+ 
+ 
+
+ 
+
+ Kroger&rsquo;s adjusted effective tax rate
+may differ from the expected rate due to changes in tax laws and policies, the status of pending items with various taxing authorities,
+and the deductibility of certain expenses. We cannot fully foresee the effects of changes in economic conditions on our business. 
+
+ 
+
+ Kroger assumes no obligation to update the
+information contained herein unless required by applicable law. Please refer to Kroger's reports and filings with the Securities and Exchange
+Commission for a further discussion of these risks and uncertainties. 
+
+ 
+
+ Note: Kroger's quarterly conference call with
+investors will broadcast live at 8 a.m. (ET) on December 3, 2026 at ir.kroger.com. An on-demand replay of the webcast will be available
+at approximately 1 p.m. (ET) on Thursday, December 3, 2026. 
+
+ 
+
+ 3 rd Quarter 2026 Tables Include: 
+
+ 
+ 
+ 
+ 1. 
+ Consolidated Statements of Operations 
+ 
+ 
+ 2. 
+ Consolidated Balance Sheets 
+ 
+ 
+ 3. 
+ Consolidated Statements of Cash Flows 
+ 
+ 
+ 4. 
+ Supplemental Sales Information 
+ 
+ 
+ 5. 
+ Reconciliation of Net Total Debt and
+ Net Earnings Attributable to The Kroger Co. to Adjusted EBITDA 
+ 
+ 
+ 6. 
+ Net Earnings Per Diluted Share Excluding
+ the Adjustment Items 
+ 
+ 
+ 7. 
+ Operating Profit Excluding the Adjustment
+ Items 
+ 
+ 
+ 8. 
+ Gross Margin 
+ 
+
+ 
+
+ Contacts: Media: Erin Rolfes (513) 762-1080; Investors: Rob Quast (513)
+762-4969 
+
+ 
+
+ 
+ 4 
+ 
+ 
+
+ 
+
+ 
+
+ Table 1. 
+
+ THE KROGER CO. 
+
+ CONSOLIDATED STATEMENTS OF OPERATIONS 
+
+ (in millions, except per share amounts) 
+
+ (unaudited) 
+
+ 
+
+ 
+ 
+ 
+ THIRD QUARTER 
+ YEAR-TO-DATE 
+ 
+ 
+ 2026 
+ 2025 
+ 2026 
+ 2025 
+ 
+ SALES 
+ $ 34,874 
+ 100.0 % 
+ $ 33,859 
+ 100.0 % 
+ $ 115,616 
+ 100.0 % 
+ $ 112,917 
+ 100.0 % 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OPERATING EXPENSES 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ MERCHANDISE COSTS, INCLUDING ADVERTISING, WAREHOUSING
+ AND TRANSPORTATION (a), AND LIFO CHARGE (b) 
+ 26,846 
+ 77.0 
+ 25,957 
+ 76.7 
+ 89,101 
+ 77.1 
+ 86,638 
+ 76.7 
+ 
+ OPERATING, GENERAL AND ADMINISTRATIVE (a) 
+ 6,110 
+ 17.5 
+ 8,467 
+ 25.0 
+ 20,025 
+ 17.3 
+ 22,358 
+ 19.8 
+ 
+ RENT 
+ 200 
+ 0.6 
+ 194 
+ 0.6 
+ 668 
+ 0.6 
+ 667 
+ 0.6 
+ 
+ DEPRECIATION AND AMORTIZATION 
+ 722 
+ 2.1 
+ 782 
+ 2.3 
+ 2,449 
+ 2.1 
+ 2,610 
+ 2.3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OPERATING PROFIT (LOSS) 
+ 996 
+ 2.9 
+ (1,541 ) 
+ (4.6 ) 
+ 3,373 
+ 2.9 
+ 644 
+ 0.6 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OTHER INCOME (EXPENSE) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NET INTEREST EXPENSE 
+ (165 ) 
+ (0.5 ) 
+ (146 ) 
+ (0.4 ) 
+ (530 ) 
+ (0.5 ) 
+ (490 ) 
+ (0.4 ) 
+ 
+ NON-SERVICE COMPONENT OF COMPANY-SPONSORED PENSION PLAN
+ EXPENSE 
+ (6 ) 
+ - 
+ (2 ) 
+ - 
+ (22 ) 
+ - 
+ (6 ) 
+ - 
+ 
+ GAIN (LOSS) ON INVESTMENTS 
+ 44 
+ 0.1 
+ (101 ) 
+ (0.3 ) 
+ 65 
+ 0.1 
+ (64 ) 
+ (0.1 ) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NET EARNINGS (LOSS) BEFORE INCOME TAX EXPENSE 
+ 869 
+ 2.5 
+ (1,790 ) 
+ (5.3 ) 
+ 2,886 
+ 2.5 
+ 84 
+ 0.1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ INCOME TAX EXPENSE (BENEFIT) 
+ 204 
+ 0.6 
+ (475 ) 
+ (1.4 ) 
+ 675 
+ 0.6 
+ (79 ) 
+ (0.1 ) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NET EARNINGS (LOSS) INCLUDING NONCONTROLLING INTERESTS 
+ 665 
+ 1.9 
+ (1,315 ) 
+ (3.9 ) 
+ 2,211 
+ 1.9 
+ 163 
+ 0.1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NET INCOME ATTRIBUTABLE TO NONCONTROLLING
+ INTERESTS 
+ 3 
+ - 
+ 5 
+ - 
+ 6 
+ - 
+ 8 
+ - 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NET EARNINGS (LOSS) ATTRIBUTABLE
+ TO THE KROGER CO. 
+ $ 662 
+ 1.9 % 
+ $ (1,320 ) 
+ (3.9 )% 
+ $ 2,205 
+ 1.9 % 
+ $ 155 
+ 0.1 % 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NET EARNINGS (LOSS) ATTRIBUTABLE TO THE KROGER CO.
+ PER BASIC COMMON SHARE 
+ $ 1.12 
+ 
+ $ (2.02 ) 
+ 
+ $ 3.63 
+ 
+ $ 0.23 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ AVERAGE NUMBER OF COMMON SHARES USED IN BASIC CALCULATION 
+ 589 
+ 
+ 655 
+ 
+ 604 
+ 
+ 659 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NET EARNINGS (LOSS) ATTRIBUTABLE TO THE KROGER CO.
+ PER DILUTED COMMON SHARE 
+ $ 1.11 
+ 
+ $ (2.02 ) 
+ 
+ $ 3.62 
+ 
+ $ 0.23 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ AVERAGE NUMBER OF COMMON SHARES USED IN DILUTED CALCULATION 
+ 591 
+ 
+ 655 
+ 
+ 606 
+ 
+ 662 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ DIVIDENDS DECLARED PER COMMON SHARE 
+ $ 0.39 
+ 
+ $ 0.35 
+ 
+ $ 1.13 
+ 
+ $ 1.02 
+ 
+ 
+
+ 
+
+ 
+ Note: Certain percentages may not sum due to rounding. 
+ 
+
+ 
+
+ 
+ Note: The Company defines First-In First-Out (FIFO) gross profit as
+sales minus merchandise costs, including advertising, warehousing and transportation, but excluding the Last-In First-Out (LIFO) charge,
+rent and depreciation and amortization. 
+ 
+ 
+ The Company defines FIFO gross margin as FIFO gross profit divided
+by sales. 
+ 
+ 
+ The Company defines FIFO operating profit as operating profit
+excluding the LIFO charge. 
+ 
+ 
+ The Company defines FIFO operating margin as FIFO operating
+profit divided by sales. 
+ 
+ 
+ The FIFO financial metrics are important measures used by management
+to evaluate operational effectiveness. Management believes these FIFO financial metrics are useful to investors and analysts
+because they measure our day-to-day operational effectiveness. 
+ 
+
+ 
+
+ 
+ (a) Merchandise costs (&quot;COGS&quot;) and operating, general
+and administrative expenses (&quot;OG&A&quot;) exclude depreciation and amortization expense and rent expense which are included
+in separate expense lines. 
+ 
+
+ 
+
+ 
+ (b) LIFO credit of $(3) and a LIFO charge of $44 were
+recorded in the third quarters of 2026 and 2025, respectively. For the year-to-date period, LIFO charges of $88 and $146 were recorded
+for 2026 and 2025, respectively. 
+ 
+
+ 
+
+ 
+
+ 
+ 5 
+ 
+ 
+
+ 
+
+ Table 2. 
+
+ THE KROGER CO. 
+
+ CONSOLIDATED BALANCE SHEETS 
+
+ (in millions) 
+
+ (unaudited) 
+
+ 
+
+ 
+ 
+ 
+ November 7, 
+ November 8, 
+ 
+ 
+ 2026 
+ 2025 
+ 
+ ASSETS 
+ 
+ 
+ 
+ Current Assets 
+ 
+ 
+ 
+ Cash 
+ $ 204 
+ $ 222 
+ 
+ Temporary cash investments 
+ 1,106 
+ 3,734 
+ 
+ Store deposits in-transit 
+ 1,118 
+ 1,111 
+ 
+ Receivables 
+ 2,348 
+ 2,373 
+ 
+ Inventories 
+ 7,912 
+ 7,714 
+ 
+ Prepaid and other current assets 
+ 708 
+ 840 
+ 
+ 
+ 
+ 
+ 
+ Total current assets 
+ 13,396 
+ 15,994 
+ 
+ 
+ 
+ 
+ 
+ Property, plant and equipment, net 
+ 25,239 
+ 24,087 
+ 
+ Operating lease assets 
+ 6,714 
+ 6,791 
+ 
+ Intangibles, net 
+ 847 
+ 860 
+ 
+ Goodwill 
+ 2,624 
+ 2,674 
+ 
+ Other assets 
+ 1,172 
+ 1,034 
+ 
+ 
+ 
+ 
+ 
+ Total Assets 
+ $ 49,992 
+ $ 51,440 
+ 
+ 
+ 
+ 
+ 
+ LIABILITIES AND SHAREOWNERS' EQUITY 
+ 
+ 
+ 
+ Current Liabilities 
+ 
+ 
+ 
+ Current portion of long-term debt including obligations under
+ finance leases 
+ $ 1,008 
+ $ 1,929 
+ 
+ Current portion of operating lease liabilities 
+ 658 
+ 673 
+ 
+ Accounts payable 
+ 10,940 
+ 10,547 
+ 
+ Accrued salaries and wages 
+ 1,165 
+ 1,216 
+ 
+ Other current liabilities 
+ 3,872 
+ 3,857 
+ 
+ 
+ 
+ 
+ 
+ Total current liabilities 
+ 17,643 
+ 18,222 
+ 
+ 
+ 
+ 
+ 
+ Long-term debt including obligations under finance leases 
+ 16,735 
+ 16,081 
+ 
+ Noncurrent operating lease liabilities 
+ 6,454 
+ 6,516 
+ 
+ Deferred income taxes 
+ 1,250 
+ 917 
+ 
+ Pension and postretirement benefit obligations 
+ 405 
+ 370 
+ 
+ Other long-term liabilities 
+ 1,978 
+ 2,295 
+ 
+ 
+ 
+ 
+ 
+ Total Liabilities 
+ 44,465 
+ 44,401 
+ 
+ 
+ 
+ 
+ 
+ Shareowners' equity 
+ 5,527 
+ 7,039 
+ 
+ 
+ 
+ 
+ 
+ Total Liabilities and Shareowners' Equity 
+ $ 49,992 
+ $ 51,440 
+ 
+ 
+ 
+ 
+ 
+ Total common shares outstanding at end of period 
+ 583 
+ 642 
+ 
+ Total diluted shares year-to-date 
+ 606 
+ 662 
+ 
+
+ 
+
+ 
+
+ 
+ 6 
+ 
+ 
+
+ 
+
+ Table 3. 
+
+ THE KROGER CO. 
+
+ CONSOLIDATED STATEMENTS OF CASH FLOWS 
+
+ (in millions) 
+
+ (unaudited) 
+
+ 
+
+ 
+ 
+ 
+ YEAR-TO-DATE 
+ 
+ 
+ 2026 
+ 2025 
+ 
+ CASH FLOWS FROM OPERATING ACTIVITIES: 
+ 
+ 
+ 
+ Net earnings including noncontrolling interests 
+ $ 2,211 
+ $ 163 
+ 
+ Adjustments to reconcile net earnings
+ including noncontrolling interests to net cash provided by operating activities: 
+ 
+ 
+ 
+ Depreciation and amortization 
+ 2,449 
+ 2,610 
+ 
+ Fulfillment network impairment and related charges 
+ - 
+ 2,585 
+ 
+ Asset impairment and store closure charges 
+ 78 
+ 125 
+ 
+ Operating lease asset amortization 
+ 449 
+ 453 
+ 
+ LIFO charge 
+ 88 
+ 146 
+ 
+ Share-based employee compensation 
+ 143 
+ 120 
+ 
+ Deferred income taxes 
+ 157 
+ (522 ) 
+ 
+ Gain on the sale of assets 
+ (36 ) 
+ (16 ) 
+ 
+ (Gain) Loss on investments 
+ (65 ) 
+ 64 
+ 
+ Other 
+ 49 
+ (12 ) 
+ 
+ Changes in operating assets and liabilities: 
+ 
+ 
+ 
+ Store deposits in-transit 
+ 127 
+ 200 
+ 
+ Receivables 
+ (307 ) 
+ (93 ) 
+ 
+ Inventories 
+ (1,087 ) 
+ (896 ) 
+ 
+ Prepaid and other current assets 
+ (80 ) 
+ (92 ) 
+ 
+ Accounts payable 
+ 474 
+ 502 
+ 
+ Accrued expenses 
+ (30 ) 
+ 59 
+ 
+ Income taxes receivable and payable 
+ 162 
+ (86 ) 
+ 
+ Operating lease liabilities 
+ (523 ) 
+ (450 ) 
+ 
+ Other 
+ (196 ) 
+ (202 ) 
+ 
+ 
+ 
+ 
+ 
+ Net cash provided by operating activities 
+ 4,063 
+ 4,658 
+ 
+ 
+ 
+ 
+ 
+ CASH FLOWS FROM INVESTING ACTIVITIES: 
+ 
+ 
+ 
+ Payments for property and equipment, including payments for lease buyouts 
+ (3,468 ) 
+ (2,909 ) 
+ 
+ Other 
+ 74 
+ (106 ) 
+ 
+ 
+ 
+ 
+ 
+ Net cash used by investing activities 
+ (3,394 ) 
+ (3,015 ) 
+ 
+ 
+ 
+ 
+ 
+ CASH FLOWS FROM FINANCING ACTIVITIES: 
+ 
+ 
+ 
+ Proceeds from issuance of long-term debt 
+ 1,511 
+ 38 
+ 
+ Payments on long-term debt including obligations under finance leases 
+ (1,403 ) 
+ (180 ) 
+ 
+ Dividends paid 
+ (665 ) 
+ (659 ) 
+ 
+ Proceeds from issuance of capital stock 
+ 45 
+ 180 
+ 
+ Treasury stock purchases 
+ (2,083 ) 
+ (941 ) 
+ 
+ Other 
+ (98 ) 
+ (84 ) 
+ 
+ 
+ 
+ 
+ 
+ Net cash used by financing activities 
+ (2,693 ) 
+ (1,646 ) 
+ 
+ 
+ 
+ 
+ 
+ NET DECREASE IN CASH AND TEMPORARY CASH INVESTMENTS 
+ 
+ 
+ 
+ CASH INVESTMENTS 
+ (2,024 ) 
+ (3 ) 
+ 
+ 
+ 
+ 
+ 
+ CASH AND TEMPORARY CASH INVESTMENTS: 
+ 
+ 
+ 
+ BEGINNING OF YEAR 
+ 3,334 
+ 3,959 
+ 
+ END OF PERIOD 
+ $ 1,310 
+ $ 3,956 
+ 
+ 
+ 
+ 
+ 
+ Reconciliation of capital investments: 
+ 
+ 
+ 
+ Payments for property and equipment, including payments for lease buyouts 
+ $ (3,468 ) 
+ $ (2,909 ) 
+ 
+ Payments for lease buyouts 
+ 37 
+ 11 
+ 
+ Changes in
+ construction-in-progress payables 
+ 61 
+ 35 
+ 
+ Total capital investments, excluding lease buyouts 
+ $ (3,370 ) 
+ $ (2,863 ) 
+ 
+ 
+ 
+ 
+ 
+ Disclosure of cash flow information: 
+ 
+ 
+ 
+ Cash paid during the year for net interest 
+ $ 592 
+ $ 570 
+ 
+ Cash paid during the year for income taxes 
+ $ 353 
+ $ 530 
+ 
+
+ 
+
+ 
+
+ 
+ 7 
+ 
+ 
+
+ 
+
+ Table 4. Supplemental Sales Information 
+
+ (in millions, except percentages) 
+
+ (unaudited) 
+
+ 
+
+ Items identified below should not be considered as alternatives to sales or any other GAAP measure of performance. Identical sales is an industry-specific measure, and it is important to review it in conjunction with Kroger's financial results reported in accordance with GAAP. Other companies in our industry may calculate identical sales differently than Kroger does, limiting the comparability of the measure. 
+
+ 
+
+ Kroger defines identical sales, excluding fuel, as sales to retail customers, including sales from all departments at identical supermarket locations, jewelry and ship-to-home solutions. Kroger defines a supermarket as identical when it has been in operation without expansion or relocation for five full quarters. We include Kroger Delivery sales as identical if the delivery occurs in an existing Kroger Supermarket geography or when the location has been in operation for five full quarters. 
+
+ 
+
+ IDENTICAL SALES 
+
+ 
+
+ 
+ 
+ 
+ 
+ EXCLUDING ADJUSTMENT ITEMS 
+ 
+ 
+ 
+ THIRD QUARTER 
+ YEAR-TO-DATE (a) 
+ YEAR-TO-DATE 
+ 
+ 
+ 2026 
+ 2025 
+ 2026 
+ 2025 
+ 2026 
+ 2025 
+ 
+ EXCLUDING FUEL 
+ $ 30,018 
+ $ 29,983 
+ $ 99,777 
+ $ 99,292 
+ $ 100,111 
+ $ 99,550 
+ 
+ EXCLUDING FUEL 
+ 0.1 % 
+ 2.6 % 
+ 0.5 % 
+ 3.1 % 
+ 0.6 % 
+ 3.0 % 
+ 
+
+ 
+
+ 
+ (a) Identical sales, excluding fuel, were adjusted to exclude stores
+involved in the labor disputes in Colorado in the first quarter of 2025. Identical sales, excluding fuel, were excluded for
+the first four weeks of the first quarters of 2026 and 2025 for stores involved in this labor dispute. 
+ 
+
+ 
+
+ 
+
+ 
+ 8 
+ 
+ 
+
+ 
+
+ Table 5. Reconciliation of Net Total Debt and 
+
+ Net Earnings Attributable to The Kroger Co. to Adjusted EBITDA 
+
+ (in millions, except for ratio) 
+
+ (unaudited) 
+
+ 
+
+ The items identified below should not be considered
+an alternative to any GAAP measure of performance or access to liquidity. Net total debt to adjusted EBITDA is an important
+measure used by management to evaluate the Company's access to liquidity. The items below should be reviewed in conjunction
+with Kroger's financial results reported in accordance with GAAP. 
+
+ 
+
+ The following table provides a reconciliation of net total debt. 
+
+ 
+
+ 
+ 
+ 
+ November 7, 
+ November 8, 
+ 
+ 
+ 
+ 2026 
+ 2025 
+ Change 
+ 
+ Current portion of long-term debt including obligations under finance leases 
+ $ 1,008 
+ $ 1,929 
+ $ (921 ) 
+ 
+ Long-term debt including obligations under finance leases 
+ 16,735 
+ 16,081 
+ 654 
+ 
+ 
+ 
+ 
+ 
+ 
+ Total debt 
+ 17,743 
+ 18,010 
+ (267 ) 
+ 
+ 
+ 
+ 
+ 
+ 
+ Less: Temporary cash investments 
+ 1,106 
+ 3,734 
+ (2,628 ) 
+ 
+ 
+ 
+ 
+ 
+ 
+ Net total debt 
+ $ 16,637 
+ $ 14,276 
+ $ 2,361 
+ 
+
+ 
+
+ The following table provides a reconciliation from net earnings attributable to The Kroger Co. to adjusted EBITDA, as defined in the Company's credit agreement, on a rolling four quarter basis. 
+
+ 
+
+ 
+ 
+ 
+ ROLLING
+ FOUR QUARTERS ENDED 
+ 
+ 
+ November 7, 
+ November 8, 
+ 
+ 
+ 2026 
+ 2025 
+ 
+ Net earnings attributable to The Kroger Co. 
+ $ 3,067 
+ $ 789 
+ 
+ LIFO charge 
+ 99 
+ 176 
+ 
+ Depreciation and amortization 
+ 3,170 
+ 3,370 
+ 
+ Net interest expense 
+ 680 
+ 647 
+ 
+ Income tax expense 
+ 929 
+ 23 
+ 
+ Adjustment for (gain) loss on investments 
+ (87 ) 
+ 86 
+ 
+ Adjustment for severance charge and related benefits 
+ 24 
+ 79 
+ 
+ Adjustment for impairment of intangible assets 
+ 50 
+ 30 
+ 
+ Adjustment for labor dispute charges 
+ - 
+ 44 
+ 
+ Adjustment for store closures 
+ - 
+ 100 
+ 
+ Adjustment for executive stock compensation for a former
+ executive 
+ - 
+ (21 ) 
+ 
+ Adjustment for merger-related costs (a) 
+ - 
+ 175 
+ 
+ Adjustment for merger-related litigation and settlement
+ charges 
+ 85 
+ 143 
+ 
+ Adjustment for property losses 
+ - 
+ 25 
+ 
+ Adjustment for opioid settlement charges and vendor reserves 
+ (28 ) 
+ (5 ) 
+ 
+ Adjustment for fulfillment network impairment and related
+ charges 
+ (88 ) 
+ 2,585 
+ 
+ Adjustment for transformation costs (b) 
+ 198 
+ - 
+ 
+ Other 
+ (10 ) 
+ (10 ) 
+ 
+ 
+ 
+ 
+ 
+ Adjusted EBITDA 
+ $ 8,089 
+ $ 8,236 
+ 
+ 
+ 
+ 
+ 
+ Net total debt to adjusted EBITDA
+ ratio 
+ 2.06 
+ 1.73 
+ 
+
+ 
+
+ 
+ (a) Merger-related costs primarily include third-party professional
+fees and credit facility fees associated with the terminated merger with Albertsons Companies, Inc. 
+ 
+
+ 
+ (b) Transformation costs primarily include costs related to third-party
+professional consulting fees associated with business transformation and cost saving initiatives. 
+ 
+
+ 
+
+ 
+
+ 
+ 9 
+ 
+ 
+
+ 
+
+ Table 6. Net Earnings Per Diluted Share Excluding the Adjustment Items 
+
+ (in millions, except per share amounts) 
+
+ (unaudited) 
+
+ 
+
+ The purpose of this table is to better illustrate comparable operating results from our ongoing business, after removing the effects on net earnings (loss) per diluted common share for certain items described below. Adjusted net earnings and adjusted net earnings per diluted share are useful metrics to investors and analysts because they present more accurately year-over-year comparisons for net earnings (loss) and net earnings (loss) per diluted share because adjusted items are not the result of normal operations. Items identified in this table should not be considered alternatives to net earnings (loss) attributable to The Kroger Co. or any other GAAP measure of performance. These items should not be reviewed in isolation or considered substitutes for the Company's financial results as reported in accordance with GAAP. Due to the nature of these items, as further described below, it is important to identify these items and to review them in conjunction with the Company's financial results reported in accordance with GAAP. 
+
+ 
+
+ The following table summarizes items that affected the Company's financial results during the periods presented. 
+
+ 
+
+ 
+ 
+ 
+ THIRD QUARTER 
+ YEAR-TO-DATE 
+ 
+ 
+ 2026 
+ 2025 
+ 2026 
+ 2025 
+ 
+ Net earnings (loss) attributable to The Kroger Co. 
+ $ 662 
+ $ (1,320 ) 
+ $ 2,205 
+ $ 155 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Adjustment for (gain) loss on investments (a)(b) 
+ (33 ) 
+ 77 
+ (49 ) 
+ 49 
+ 
+ Adjustment for labor dispute charges (a)(c) 
+ - 
+ - 
+ - 
+ 33 
+ 
+ Adjustment for store closures (a)(d) 
+ - 
+ - 
+ - 
+ 77 
+ 
+ Adjustment for executive stock compensation for a former executive (a)(e) 
+ - 
+ - 
+ - 
+ (16 ) 
+ 
+ Adjustment for merger-related litigation and settlement charges (a)(f) 
+ 23 
+ 6 
+ 52 
+ 108 
+ 
+ Adjustment for opioid settlement charges and vendor reserves (a)(g) 
+ - 
+ - 
+ - 
+ 17 
+ 
+ Adjustment for severance charge and related benefits (a)(h) 
+ 18 
+ - 
+ 18 
+ 37 
+ 
+ Adjustment for fulfillment network impairment and related charges (a)(i) 
+ - 
+ 1,968 
+ - 
+ 1,968 
+ 
+ Adjustment for transformation costs (a)(j) 
+ 60 
+ - 
+ 151 
+ - 
+ 
+ Executive stock compensation for a former executive income tax adjustment 
+ - 
+ - 
+ - 
+ (7 ) 
+ 
+ Held for sale income tax adjustment 
+ - 
+ (34 ) 
+ - 
+ (34 ) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2026 and 2025 Adjustment Items 
+ 68 
+ 2,017 
+ 172 
+ 2,232 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Net earnings attributable to The Kroger Co. excluding the
+ adjustment items above 
+ $ 730 
+ $ 697 
+ $ 2,377 
+ $ 2,387 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Net earnings (loss) attributable to The Kroger Co. per diluted common share 
+ $ 1.11 
+ $ (2.02 ) 
+ $ 3.62 
+ $ 0.23 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Adjustment for (gain) loss on investments (k) 
+ (0.05 ) 
+ 0.11 
+ (0.09 ) 
+ 0.07 
+ 
+ Adjustment for labor dispute charges (k) 
+ - 
+ - 
+ - 
+ 0.05 
+ 
+ Adjustment for store closures (k) 
+ - 
+ - 
+ - 
+ 0.12 
+ 
+ Adjustment for executive stock compensation for a former executive (k) 
+ - 
+ - 
+ - 
+ (0.03 ) 
+ 
+ Adjustment for merger-related litigation and settlement charges (k) 
+ 0.04 
+ 0.01 
+ 0.09 
+ 0.16 
+ 
+ Adjustment for opioid settlement charges and vendor reserves (k) 
+ - 
+ - 
+ - 
+ 0.03 
+ 
+ Adjustment for severance charge and related benefits (k) 
+ 0.03 
+ - 
+ 0.03 
+ 0.05 
+ 
+ Adjustment for fulfillment network impairment and related charges (k) 
+ - 
+ 3.00 
+ - 
+ 2.96 
+ 
+ Adjustment for transformation costs (k) 
+ 0.10 
+ - 
+ 0.25 
+ - 
+ 
+ Executive stock compensation for a former executive income tax adjustment (k) 
+ - 
+ - 
+ - 
+ (0.01 ) 
+ 
+ Held for sale income tax adjustment (k) 
+ - 
+ (0.05 ) 
+ - 
+ (0.05 ) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2026 and 2025 Adjustment Items 
+ 0.12 
+ 3.07 
+ 0.28 
+ 3.35 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Net earnings attributable to The Kroger Co. per diluted common
+ share excluding the adjustment items above 
+ $ 1.23 
+ $ 1.05 
+ $ 3.90 
+ $ 3.58 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Average number of common shares used in diluted calculation 
+ 591 
+ 658 
+ 606 
+ 662 
+ 
+
+ 
+
+ 
+
+ 
+ 10 
+ 
+ 
+
+ 
+
+ 
+ 
+ Table 6. Net Earnings Per Diluted Share Excluding the Adjustment Items (continued) 
+ 
+ (in millions, except per share amounts) 
+ 
+ (unaudited) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (a) 
+ The amounts presented represent the after-tax effect of each adjustment. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (b) 
+ The pre-tax adjustments for (gain) loss on investments were $(44) and $101 in the third quarters of 2026 and 2025, respectively. The year-to-date pre-tax adjustments for (gain) loss on investments were $(65) and $64 in the first three quarters of 2026 and 2025, respectively. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (c) 
+ The pre-tax adjustments to Sales, COGS and OG&A expenses for labor dispute charges were $44. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (d) 
+ The pre-tax adjustment to OG&A expenses for store closures was $100. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (e) 
+ The pre-tax adjustment to OG&A expenses for executive stock compensation for a former executive was $(21). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (f) 
+ The pre-tax adjustments to OG&A expenses for merger-related litigation and settlement charges were $30 and $8 in the third quarters of 2026 and 2025, respectively. The year-to-date pre-tax adjustments to OG&A expenses for merger-related litigation and settlement charges were $68 and $144 for the first three quarters of 2026 and 2025, respectively. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (g) 
+ The pre-tax adjustment to OG&A expenses for opioid settlement charges and vendor reserves was $22. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (h) 
+ The pre-tax adjustments to OG&A expenses for severance charge and related benefits was $24 for the third quarter and first three quarters of 2026 and $47 for the first three quarters of 2025. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (i) 
+ The pre-tax adjustment for fulfillment network impairment and related charges was $2,585. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (j) 
+ The pre-tax adjustment to OG&A expenses for transformation costs was $79 in the third quarter of 2026. The year-to-date pre-tax adjustment to OG&A expenses for transformation costs was $198 for the first three quarters of 2026. Transformation costs primarily include costs related to third-party professional consulting fees associated with business transformation and cost saving initiatives. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ (k) 
+ The amounts presented represent the net earnings (loss) per diluted common share effect of each adjustment. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Note: 
+ 2026 Third Quarter Adjustment Items include adjustments for the gain on investments, merger-related litigation and settlement charges, severance charge and related benefits and transformation costs. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2026 Adjustment Items include the Third Quarter Adjustment Items plus the adjustments that occurred in the first two quarters of 2026 for gain on investments, merger-related litigation costs and settlement charges and transformation costs. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2025 Third Quarter Adjustment Items include adjustments for the loss on investments, merger-related litigation and settlement charges, fulfillment network impairment and related charges and held for sale income tax. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2025 Adjustment Items include the Third Quarter Adjustment Items plus the adjustments that occurred in the first two quarters of 2025 for the loss on investments, labor dispute charges, store closures, executive stock compensation for a former executive, merger-related litigation costs and settlement charges, opioid settlement charges and vendor reserves, severance charge and related benefits and executive stock compensation for a former executive income tax. 
+ 
+
+ 
+
+ 
+
+ 
+ 11 
+ 
+ 
+
+ 
+
+ Table 7. Operating Profit Excluding the Adjustment Items 
+
+ (in millions) 
+
+ (unaudited) 
+
+ 
+
+ The purpose of this table is to better illustrate comparable operating results from our ongoing business, after removing the effects on operating profit (loss) for certain items described below. Adjusted FIFO operating profit is a useful metric to investors and analysts because it presents more accurately year-over-year comparisons for operating profit because adjusted items are not the result of normal operations. Items identified in this table should not be considered alternatives to operating profit (loss) or any other GAAP measure of performance. These items should not be reviewed in isolation or considered substitutes for the Company's financial results as reported in accordance with GAAP. Due to the nature of these items, as further described below, it is important to identify these items and to review them in conjunction with the Company's financial results reported in accordance with GAAP. 
+
+ 
+
+ The following table summarizes
+items that affected the Company's financial results during the periods presented. 
+
+ 
+
+ 
+ 
+ 
+ THIRD QUARTER 
+ YEAR-TO-DATE 
+ 
+ 
+ 2026 
+ 2025 
+ 2026 
+ 2025 
+ 
+ Operating profit (loss) 
+ $ 996 
+ $ (1,541 ) 
+ $ 3,373 
+ $ 644 
+ 
+ LIFO (credit) charge 
+ (3 ) 
+ 44 
+ 88 
+ 146 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ FIFO operating profit (loss) 
+ 993 
+ (1,497 ) 
+ 3,461 
+ 790 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Adjustment for labor dispute charges 
+ - 
+ - 
+ - 
+ 44 
+ 
+ Adjustment for store closures 
+ - 
+ - 
+ - 
+ 100 
+ 
+ Adjustment for executive stock compensation for a former executive 
+ - 
+ - 
+ - 
+ (21 ) 
+ 
+ Adjustment for merger-related litigation and settlement charges 
+ 30 
+ 8 
+ 68 
+ 144 
+ 
+ Adjustment for opioid settlement charges and vendor reserves 
+ - 
+ - 
+ - 
+ 22 
+ 
+ Adjustment for severance charge and related benefits 
+ 24 
+ - 
+ 24 
+ 47 
+ 
+ Adjustment for fulfillment network impairment and related charges 
+ - 
+ 2,585 
+ - 
+ 2,585 
+ 
+ Adjustment for transformation costs (a) 
+ 79 
+ - 
+ 198 
+ - 
+ 
+ Other 
+ (5 ) 
+ (7 ) 
+ (10 ) 
+ (13 ) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2026 and 2025 Adjustment items 
+ 128 
+ 2,586 
+ 280 
+ 2,908 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Adjusted FIFO operating profit excluding the adjustment items
+ above 
+ $ 1,121 
+ $ 1,089 
+ $ 3,741 
+ $ 3,698 
+ 
+
+ 
+
+ 
+ (a) Transformation costs primarily include costs related to third-party
+professional consulting fees associated with business transformation and cost saving initiatives. 
+ 
+
+ 
+
+ 
+
+ 
+ 12 
+ 
+ 
+
+ 
+
+ Table 8. Gross Margin 
+
+ (in millions, except percentages) 
+
+ (unaudited) 
+
+ 
+
+ In the Consolidated Statements of Operations within Table 1, the Company separately presents rent and depreciation and amortization to evaluate operational effectiveness. The table below calculates gross margin in accordance with Generally Accepted Accounting Principles (&quot;GAAP&quot;) by including a portion of rent and depreciation and amortization related to the Company's manufacturing and warehousing and transportation activities. 
+
+ 
+
+ The following table provides the calculation of gross profit and gross margin in accordance with GAAP. 
+
+ 
+
+ 
+ 
+ 
+ THIRD QUARTER 
+ YEAR-TO-DATE 
+ 
+ 
+ 2026 
+ 2025 
+ 2026 
+ 2025 
+ 
+ Sales 
+ $ 34,874 
+ $ 33,859 
+ $ 115,616 
+ $ 112,917 
+ 
+ Merchandise costs, including advertising, warehousing and transportation and LIFO
+ (credit) charge, excluding rent and depreciation and amortization 
+ 26,846 
+ 25,957 
+ 89,101 
+ 86,638 
+ 
+ Rent 
+ 13 
+ 13 
+ 41 
+ 45 
+ 
+ Depreciation and amortization 
+ 93 
+ 154 
+ 328 
+ 497 
+ 
+ Gross profit 
+ $ 7,922 
+ $ 7,735 
+ $ 26,146 
+ $ 25,737 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Gross margin 
+ 22.7 % 
+ 22.8 % 
+ 22.6 % 
+ 22.8 % 
+ 
+
+ 
+
+ 
+
+ 
+ 13
