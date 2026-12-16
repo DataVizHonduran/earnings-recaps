@@ -1,0 +1,22 @@
+Ticker: HRL
+Source: HRL_2026-12-03.txt
+Generated: 2026-12-16 06:55 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Hormel Foods (HRL)**
+
+**Demand & Activity**
+Demand is mixed and softening in some channels. Retail activity is declining, with organic volume down 7% in Q4 ("Retail organic volume 1 and organic net sales 1 declined"), driven largely by commodity turkey and pork. Conversely, Foodservice remains a robust "growth engine" ("13th consecutive quarter of organic net sales 1 growth"), and International demand is strong, led by branded exports ("strong branded export sales, including SPAM luncheon meat and Skippy peanut butter"). Management expects the broader "consumer environment to remain challenged" into 2027.
+
+**Labor & Wages**
+The provided text contains no specific mentions of hiring difficulty, turnover, or wage adjustments.
+
+**Pricing Power & Inflation**
+Pricing power is moderating, particularly in Foodservice, where the company noted "decelerating commodity-based pricing." Input cost pressures are mixed; while there were "lower commodity input costs" in Foodservice, these gains were "partially offset by elevated freight and logistics expenses." Retail margins were similarly pressured by "elevated freight and logistics expenses."
+
+**Supply Chain & Inventory**
+Inventory levels appear stable to slightly lean, with year-end inventories decreasing by $24 million ("Inventories at fiscal year-end were $1.7 billion, a decrease of $24 million from the beginning of the fiscal year"). The company intends to "optimize our supply chain" as a key imperative for fiscal 2027.
+
+**Capital Spending (Capex)**
+Capex is projected to be stable to modestly increasing, with a fiscal 2027 forecast of $330 million to $350 million ("Capital expenditures in the range of $330 million to $350 million"). Recent investments have focused on "data and technology and infrastructure enhancements," and the company is prioritizing "increased investment in innovation and brand building in Retail."
