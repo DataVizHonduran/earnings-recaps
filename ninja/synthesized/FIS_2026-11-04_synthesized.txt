@@ -1,0 +1,22 @@
+Ticker: FIS
+Source: FIS_2026-11-04.txt
+Generated: 2026-12-17 18:53 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: FIS (Q3 2026)**
+
+**1. Demand & Activity**
+Demand is described as robust, with modest growth in organic (pro forma) revenue. Activity is strongest in the Banking Solutions segment, which saw pro forma revenue increase 3.9% ("Client demand remains strong," "Banking Solutions... Pro Forma basis, revenue increased 3.9%"). Capital Market Solutions showed stable activity with a 3% increase in revenue ("Capital Market Solutions... reflecting recurring revenue growth of 3.0%").
+
+**2. Labor & Wages**
+The provided text contains no specific mentions of hiring difficulties, turnover, wage inflation, or headcount reductions.
+
+**3. Pricing Power & Inflation**
+The company is experiencing margin expansion, though this is attributed to a favorable product mix and cost management rather than explicit price hikes. There is evidence of successful cost containment ("reflecting favorable revenue mix, and the impact of continued cost management").
+
+**4. Supply Chain & Inventory**
+Not applicable. As a financial technology services provider, there are no mentions of physical supply chain lead times or inventory levels.
+
+**5. Capital Spending (Capex)**
+FIS is prioritizing technology investments to shift toward a recurring revenue model, while simultaneously curtailing other forms of capital allocation to reduce debt ("continuing to invest in what our clients care about most, security and innovation," "paused tuck-in M&A activity to accelerate deleveraging").
