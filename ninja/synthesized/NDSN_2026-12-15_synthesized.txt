@@ -1,0 +1,26 @@
+Ticker: NDSN
+Source: NDSN_2026-12-15.txt
+Generated: 2026-12-18 18:42 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Analysis: Nordson Corp (NDSN)**
+
+**1. Demand & Activity**
+Demand is robust and growing across all business segments. The company reported record quarterly sales of $848 million, with organic growth of 13% in the fourth quarter.
+*   **Industrial Precision Solutions:** Modest growth, driven by "improving demand for our industrial coatings, polymer processing and nonwovens product lines" (p. 2).
+*   **Medical and Fluid Solutions:** Moderate growth, characterized by "broad growth in our engineered fluid solutions and medical product lines" (p. 2).
+*   **Advanced Technology Solutions:** Robust growth, specifically "strong growth in both electronics dispense systems and test and inspection product lines" (p. 2).
+*   **Outlook:** Forward-looking demand remains strong, with backlog "up 36% from the prior year end" (p. 2).
+
+**2. Labor & Wages**
+The provided transcript contains no specific mentions of hiring difficulties, turnover, wage inflation, or headcount adjustments.
+
+**3. Pricing Power & Inflation**
+The report does not explicitly detail price hikes or specific commodity cost relief. However, the company maintained "best-in-class EBITDA margins" (p. 2) of 32% for the full year, suggesting a stable ability to manage input costs relative to pricing.
+
+**4. Supply Chain & Inventory**
+While specific lead times are not disclosed, the significant increase in backlog ("up 36% from the prior year end") suggests strong order intake that exceeds immediate fulfillment capacity (p. 2).
+
+**5. Capital Spending (Capex)**
+The company is prioritizing strategic expansion through acquisitions rather than organic facility builds. It recently completed the "acquisition of Contrinex during the quarter" (p. 2) and indicated a commitment to "continued strategic investments" (p. 2) while maintaining low leverage.

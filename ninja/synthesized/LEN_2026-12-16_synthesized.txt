@@ -1,0 +1,22 @@
+Ticker: LEN
+Source: LEN_2026-12-16.txt
+Generated: 2026-12-18 18:42 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Lennar Corp (LEN)**
+
+**1. Demand & Activity: Softening**
+Demand is declining across all primary segments. New orders decreased 20% year-over-year in Q4, with the CEO noting a market that "continued to materially deteriorate" ("New orders decreased 20% year over year to 15,954 homes"). Weakness is broad-based, affecting "primary retail buyers as well as commercial single-family for rent and build-to-rent purchasers" ("Both our primary retail buyers... slowed purchase decisions").
+
+**2. Labor & Wages: Slight Pressure**
+While not explicitly detailing wage hikes, the company reports a recent uptick in building costs and project timelines linked to labor availability ("we saw a small uptick in cycle time and building costs in the quarter as immigration enforcement became more prevalent").
+
+**3. Pricing Power & Inflation: Softening**
+Pricing power is eroding as average sales prices decline. Q4 average sales prices were $378,000, down from $386,000 the prior year ("The decrease in deliveries and average sales price... was primarily due to continued weakness in the market"). However, the company achieved a moderate reduction in annual construction costs per square foot by approximately 6% ("we lowered our construction cost per square foot by approximately 6% for the year").
+
+**4. Supply Chain & Inventory: Bloated**
+Inventory is increasing as the pace of sales slows, leading to higher carrying costs and asset write-downs. Homesites are being held "materially longer," which has "increased our land costs, lowered our margins and contributed to impairments" ("homesites are being held materially longer under our various option agreements").
+
+**5. Capital Spending (Capex): Stable/Conservative**
+The company is focusing on liquidity and balance sheet stability rather than aggressive capacity expansion. It maintains a lean debt profile with "no borrowings on our revolver" ("Homebuilding debt to total capital of 16.6%"). Future outlook remains cautious with "very limited guidance as the market conditions remain uncertain."
