@@ -1,0 +1,17 @@
+Ticker: TRGP
+Source: TRGP_2026-11-05.txt
+Generated: 2026-12-19 18:10 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Analysis: Targa Resources Corp. (TRGP)**
+
+**1. Demand & Activity:** Robust. The company is experiencing strong growth in the Permian Basin, characterized by "Record Permian inlet, NGL transportation and fractionation volumes during the third quarter." Activity is further bolstered by new long-term commitments, including "new 20-year, fee-based integrated midstream agreements with subsidiaries of ExxonMobil."
+
+**2. Labor & Wages:** Not addressed. The provided text contains no mentions of hiring, turnover, or wage pressures.
+
+**3. Pricing Power & Inflation:** Stable to Positive. While specific inflationary input costs are not detailed, the company is securing long-term revenue stability through "fee-based integrated midstream agreements."
+
+**4. Supply Chain & Inventory:** Not addressed. There are no mentions of lead times or inventory levels in the provided text.
+
+**5. Capital Spending (Capex):** Robust. Targa is investing significantly in capacity expansion to meet demand, specifically announcing "three new natural gas processing plants in the Permian Delaware ('Wrangler,' 'Ranger' and 'Ranger II')" and the recent commencement of "operations of our Train 12 fraction[ation]."

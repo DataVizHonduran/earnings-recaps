@@ -1,0 +1,22 @@
+Ticker: INTU
+Source: INTU_2026-11-19.txt
+Generated: 2026-12-19 18:10 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Intuit Inc. (FY27 Q1)**
+
+**1. Demand & Activity: Robust / Mixed**
+Demand remains robust within the Global Business Solutions segment, particularly for the Online Ecosystem, which saw revenue grow 20% ("Online Ecosystem revenue increased 20 percent to $2.4 billion"). Growth is driven by strong adoption of accounting and payroll services ("QuickBooks Online Accounting revenue increased 19 percent... driven by... customer growth"). However, demand in the marketing automation sector is softening, as evidenced by the divestiture of Mailchimp and a slight revenue decline ("Mailchimp revenue decreased 1 percent").
+
+**2. Labor & Wages: Not Addressed**
+The provided text contains no specific mentions of hiring trends, wage pressures, or headcount changes.
+
+**3. Pricing Power & Inflation: Moderate**
+Intuit demonstrates moderate pricing power, specifically within its core business software offerings. Revenue growth in the accounting segment was explicitly attributed to pricing actions ("QuickBooks Online Accounting revenue increased 19 percent... driven by higher effective prices"). There were no mentions of input cost pressures or commodity inflation.
+
+**4. Supply Chain & Inventory: Not Applicable**
+As a provider of digital financial technology platforms, the company reports no physical supply chain or inventory constraints.
+
+**5. Capital Spending (Capex): Moderate / Strategic**
+Investment is focused on technology and AI integration to drive "durable, long-term growth" ("Our AI-driven expert platform increasingly does more of the work for consumers, businesses and accountants"). While specific dollar amounts for Capex were not disclosed, the company is shifting its strategic focus toward "AI-native experiences" and away from email marketing via the sale of Mailchimp to "sharpen" its strategy.
