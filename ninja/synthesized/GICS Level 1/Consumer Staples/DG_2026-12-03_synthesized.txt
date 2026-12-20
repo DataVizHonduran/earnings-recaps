@@ -1,0 +1,22 @@
+Ticker: DG
+Source: DG_2026-12-03.txt
+Generated: 2026-12-20 18:12 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Dollar General (DG)**
+
+**1. Demand & Activity:**
+Demand is showing moderate growth, characterized by "continued market share gains across both consumable and non-consumable sales." Activity is supported by a "solid increase in average basket size" and a sixth consecutive quarter of "traffic growth." While consumables, seasonal, and apparel categories grew, there was a "slight decline in the home products category."
+
+**2. Labor & Wages:**
+The report does not provide specific data on hiring or wage inflation, though it acknowledges the "continued dedication" of associates across stores, distribution centers, and the private fleet.
+
+**3. Pricing Power & Inflation:**
+The company is seeing mixed input cost signals. Gross profit margins improved, aided by "lower LIFO provision, tariff refunds, and lower damages," though these gains were "partially offset by increased transportation costs and increased markdowns."
+
+**4. Supply Chain & Inventory:**
+Inventory levels appear stable and lean, with total merchandise inventories decreasing by "0.9% on an average per-store basis" compared to the prior year.
+
+**5. Capital Spending (Capex):**
+Investment in capacity and technology remains robust. Capex for the period was $1.1 billion, with significant allocations toward "improvements, upgrades, remodels and relocations of existing stores" ($657.6M) and "distribution and transportation-related projects" ($241.6M). The company has a disciplined expansion plan for 2027, including "approximately 4,725 projects" to balance "new-store growth with continued investment in our mature store base."
