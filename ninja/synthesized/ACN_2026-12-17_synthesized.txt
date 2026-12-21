@@ -1,0 +1,22 @@
+Ticker: ACN
+Source: ACN_2026-12-17.txt
+Generated: 2026-12-21 21:58 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Accenture (ACN) Q1 FY27**
+
+**1. Demand & Activity**
+Demand is **moderate** and broad-based, with local currency revenue growth of 5% ("revenues... an increase of 4% in U.S. dollars and 5% in local currency"). Growth is most robust in Health and Public Service ("9% [increase] 10% [local currency]") and Communications, Media & Technology ("7% [increase] 8% [local currency]"). Demand is stable to flat in Asia Pacific ("0% [increase] 2% [local currency]") and Products ("0% [increase] 1% [local currency]"). AI continues to drive new opportunities ("capturing new opportunities created by AI").
+
+**2. Labor & Wages**
+No specific mentions of hiring difficulties, turnover, or wage inflation were provided in the release. The company maintains a large global workforce ("approximately 815,000 people").
+
+**3. Pricing Power & Inflation**
+The company is demonstrating **moderate** pricing power or operational efficiency, evidenced by margin expansion ("GAAP operating margin of 17.2%, an increase of 190 basis points"). Gross margins remain stable ("33.1%, flat compared to 33.1% in the first quarter of fiscal 2026").
+
+**4. Supply Chain & Inventory**
+Not applicable. As a professional services firm, there are no reports of physical inventory or lead-time constraints.
+
+**5. Capital Spending (Capex)**
+Capital investment in property and equipment is continuing at a **stable** pace, with quarterly spending of $0.24 billion ("Property Equipment Additions $0.24 [billion]"). The company projects full-year capital expenditures of approximately $900 million ("Property Equipment Additions $900M").
