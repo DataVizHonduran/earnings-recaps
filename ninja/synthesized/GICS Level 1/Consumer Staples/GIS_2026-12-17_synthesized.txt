@@ -1,0 +1,22 @@
+Ticker: GIS
+Source: GIS_2026-12-17.txt
+Generated: 2026-12-21 21:58 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: General Mills (GIS)**
+
+**1. Demand & Activity:**
+Demand is **softening** overall, with organic net sales down 2% in the second quarter ("organic net sales were down 2 percent"). Weakness is most pronounced in North America Retail, where sales lagged retail growth by 1.5 points ("lagged all-channel retail sales by approximately 1.5 points"). Conversely, demand in North America Foodservice remains **modest** but positive, growing 3% ("Organic net sales were also up 3 percent").
+
+**2. Labor & Wages:**
+Not addressed in the provided text.
+
+**3. Pricing Power & Inflation:**
+The company maintains **moderate** pricing power, utilizing "favorable net price realization" to partially offset costs. However, input cost pressures remain **robust** and persistent; management expects costs to "remain elevated over the next two quarters" ("We expect input costs to remain elevated over the next two quarters"). These pressures have led to a **moderate** decline in gross margins, down 340 basis points in the quarter ("Gross margin... was down 340 basis points, driven primarily by higher input costs").
+
+**4. Supply Chain & Inventory:**
+Inventory levels are creating a **slight** headwind, particularly in the pet segment, where retailer inventory adjustments are impacting sales ("driven by... retailer inventory changes in North America Retail and North America Pet"). Management expects these inventory headwinds to persist for the full year in the pet category ("expect retailer inventory will be a low-single-digit headwind to full-year organic net sales").
+
+**5. Capital Spending (Capex):**
+While specific dollar amounts for facilities are not listed, the company is focused on **moderate** investment in "innovation and renovation" to restore growth ("investing in its brands to restore profitable organic net sales growth"). Additionally, they are executing a "global Transformation initiative" to achieve a $750 million annual cost savings target ("on track to deliver our $750 million annual cost savings target").

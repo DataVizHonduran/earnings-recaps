@@ -1,0 +1,26 @@
+Ticker: MDT
+Source: MDT_2026-11-24.txt
+Generated: 2026-12-21 21:58 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Analysis: Medtronic (MDT)**
+
+**1. Demand & Activity: Moderate Growth**
+Overall demand is growing, with organic revenue increasing 6.5% ("increased 4.5% as reported and 6.5% organic"). Activity varies by product line:
+*   **Robust:** Cardiovascular Portfolio, specifically Electrophysiology ("high-teens increase") and Cardiac Ablation Solutions ("delivered 58% growth including 80% U.S. growth").
+*   **Stable/Flat:** Interventional Cardiology Therapies ("flat results").
+*   **Softening:** Neuromodulation ("low-single digit decrease").
+*   **Modest:** Medical Surgical and Neuroscience portfolios showed low-to-high single digit increases.
+
+**2. Labor & Wages: Not Disclosed**
+The provided text contains no specific mentions of hiring difficulties, turnover, or wage adjustments.
+
+**3. Pricing Power & Inflation: Stable**
+There are no explicit mentions of price hikes or input cost pressures. The company is focused on "productivity and efficiency" to support "margin expansion" ("maintaining a disciplined focus on productivity and efficiency").
+
+**4. Supply Chain & Inventory: Not Disclosed**
+The report does not provide data regarding lead times or inventory levels.
+
+**5. Capital Spending (Capex): Moderate Investment**
+The company is actively investing in capacity and technology through both organic means and M&A to expand its footprint ("continue to invest organically and through disciplined M&A to add new technologies"). Specific activity includes the "intent to acquire Contego Medical" and the scaling of "newer growth drivers."
