@@ -1,0 +1,22 @@
+Ticker: HPE
+Source: HPE_2026-11-23.txt
+Generated: 2026-12-22 20:17 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Hewlett Packard Enterprise (HPE)**
+
+**1. Demand & Activity**
+Demand is **robust**, characterized by record performance and significant growth in AI-related infrastructure. Activity is particularly strong in the Cloud AI segment, with server revenue increasing by 94.7% ("revenue from Server was $8.8 billion, up 94.7% from the prior-year period"). Networking demand remains **moderate** to strong, specifically in Campus Branch and Routing, though Security saw a **slight** decline ("Security was $268 million, down 1.8%"). Management expects this growth to be durable, raising full-year 2027 revenue guidance to 27%–35% ("Raising fiscal 2027 guidance to reflect durability of profitable growth").
+
+**2. Labor & Wages**
+The provided text contains no specific mentions of hiring difficulties, turnover, wage inflation, or headcount reductions.
+
+**3. Pricing Power & Inflation**
+The company is experiencing **robust** margin expansion, suggesting strong pricing power or favorable product mix, particularly within AI infrastructure. GAAP gross margins increased by 450 basis points year-over-year ("Gross margins GAAP of 38.0%, up 450 basis points from the prior-year period"). There is no specific mention of input cost relief or persistent inflationary pressures on commodities or freight.
+
+**4. Supply Chain & Inventory**
+The provided text does not contain specific data regarding current lead times or the state of inventory levels (lean vs. bloated).
+
+**5. Capital Spending (Capex)**
+While specific dollar amounts for new facilities are not disclosed, the company is investing heavily in its portfolio to "capitalize on the next phase of AI" ("a portfolio built to capitalize on the next phase of AI"). The company continues to manage net capital expenditures as part of its free cash flow calculations ("net capital expenditures (investments in property, plant equipment ( PPE ) and software assets less proceeds from the sale of PPE)").
