@@ -1,0 +1,22 @@
+Ticker: TOL
+Source: TOL_2026-12-07.txt
+Generated: 2026-12-25 19:39 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Analysis: Toll Brothers (TOL)**
+
+**1. Demand & Activity: Softening**
+Buyer demand experienced a "meaningful slowdown" in the fourth quarter, driven by rapidly increasing mortgage rates, economic uncertainty, and weakening consumer sentiment ("meaningful slowdown in buyer demand as mortgage rates rapidly increased"). This is reflected in a moderate decline in net signed contracts, which fell from 2,598 units in FY 2025 Q4 to 2,217 units in FY 2026 Q4.
+
+**2. Labor & Wages: Not Addressed**
+The provided text contains no specific mentions of hiring difficulties, turnover, or wage adjustments.
+
+**3. Pricing Power & Inflation: Softening**
+The company is experiencing pressure on margins, with adjusted home sales gross margins declining from 27.1% to 25.3% year-over-year ("Adjusted home sales gross margin... was 25.3%, compared to FY 2025's fourth quarter... of 27.1%"). Management is currently "balancing price and pace" to navigate the "already soft housing market."
+
+**4. Supply Chain & Inventory: Stable/Managed**
+Inventory levels appear to be under active management. The company is "actively managing production and inventory" and maintains a "balanced mix of owned and optioned lots" to support future growth.
+
+**5. Capital Spending (Capex): Moderate Growth**
+Toll Brothers continues to invest in capacity, having grown its community count by 9% in FY 2026 ("grew community count by 9%"). The company projects further moderate expansion, with a planned "8% to 10% community count growth in fiscal 2027." Land acquisition remains disciplined, with $622.9 million spent on approximately 2,820 lots in the fourth quarter.
