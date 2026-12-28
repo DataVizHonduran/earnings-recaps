@@ -1,0 +1,22 @@
+Ticker: PAYX
+Source: PAYX_2026-12-22.txt
+Generated: 2026-12-28 23:42 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+Based on the provided press release for the second quarter of fiscal 2027, the economic signals are as follows:
+
+**1. Demand & Activity**
+Demand is **robust**, particularly for high-value professional services. The company reports "sustained demand for advisory solutions" and achieved "double-digit revenue growth in PEO and Insurance Solutions."
+
+**2. Labor & Wages**
+No specific mentions of hiring difficulty, turnover, or wage inflation were provided in the text.
+
+**3. Pricing Power & Inflation**
+The document does not explicitly mention price increases or input cost pressures; however, the "double-digit revenue growth" in specific segments suggests strong monetization of their PEO and Insurance offerings.
+
+**4. Supply Chain & Inventory**
+Not applicable. As a provider of HR and payroll services, there are no mentions of physical supply chain constraints or inventory levels.
+
+**5. Capital Spending (Capex)**
+Investment is focused on technology and automation. The company recently "launched two industry-first agentic compliance solutions," indicating ongoing investment in AI-driven product development.
