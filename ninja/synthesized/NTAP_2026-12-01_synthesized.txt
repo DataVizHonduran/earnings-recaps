@@ -1,0 +1,22 @@
+Ticker: NTAP
+Source: NTAP_2026-12-01.txt
+Generated: 2026-12-31 20:49 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Analysis: NetApp (NTAP)**
+
+**1. Demand & Activity: Robust**
+Demand is experiencing robust growth, characterized by record-setting activity across multiple product lines. All-flash array net revenues grew 45% year-over-year ("Record all-flash array net revenues... an increase of 45% year-over-year"), and Public Cloud revenue increased 19% ("Public Cloud net revenue... an increase of 19% year-over-year"). Overall net revenues rose 35% year-over-year ("net revenues of $2.30 billion, an increase of 35% year-over-year"), with a specific focus on expanding infrastructure for AI ("designed for AI infrastructure providers operating large GPU environments").
+
+**2. Labor & Wages: Not Reported**
+The provided text contains no mentions of hiring, turnover, wage pressures, or headcount adjustments.
+
+**3. Pricing Power & Inflation: Stable/Positive**
+While specific pricing actions are not detailed, the company is demonstrating strong pricing power or volume growth, as evidenced by record-high gross profit and operating income ("Q2 was another record-setting quarter for NetApp, with all-time highs for revenue, gross profit... operating income").
+
+**4. Supply Chain & Inventory: Not Reported**
+The provided text does not contain information regarding lead times or inventory levels.
+
+**5. Capital Spending (Capex): Not Reported**
+The provided text does not specify future capital expenditure plans for facilities or capacity.
