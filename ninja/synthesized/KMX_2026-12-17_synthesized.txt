@@ -1,0 +1,22 @@
+Ticker: KMX
+Source: KMX_2026-12-17.txt
+Generated: 2027-01-01 21:13 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: CarMax Inc. (KMX)**
+
+**1. Demand & Activity**
+Demand is robust, characterized by double-digit growth in unit sales. Retail used vehicle unit sales increased 14.4% and comparable store used unit sales rose 13.5% ("double digit used unit comps, which significantly outpaced the industry"). This activity was primarily supported by "more competitive pricing and an increase in saleable inventory."
+
+**2. Labor & Wages**
+The report does not explicitly detail hiring or turnover; however, it notes "meaningful SG&A leverage" and "ongoing cost reduction efforts" ("SG&A expenses increased 1.0%... leveraging $214 per total unit"). There is a mention of "materially reduced incentive-based compensation in the prior year," suggesting a stabilization of labor-related costs.
+
+**3. Pricing Power & Inflation**
+Pricing power is softening in the retail segment as the company utilizes "pricing actions to support an improved sales trend" ("Retail gross profit per unit decreased $74"). While average retail selling prices rose 3.3% to ~$27,300, the company is sacrificing margin to drive volume. Conversely, wholesale pricing is declining, with average wholesale selling prices decreasing 5.6% to ~$7,700.
+
+**4. Supply Chain & Inventory**
+Inventory levels appear to be expanding and healthy, contributing to the sales surge ("driven primarily by... an increase in saleable inventory"). Sourcing activity is robust, with total vehicle acquisitions from consumers and dealers increasing 12.8% ("Bought 268,764 vehicles from consumers and dealers").
+
+**5. Capital Spending (Capex)**
+Investment in capacity is modest but steady. The company continues to expand its physical footprint and operational infrastructure, having opened "two new store locations, one in Austin, Texas and one in Los Angeles, California, and opened an offsite reconditioning and auction facility in Manchester, Tennessee."
