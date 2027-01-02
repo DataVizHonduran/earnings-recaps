@@ -1,0 +1,26 @@
+Ticker: CTAS
+Source: CTAS_2026-12-17.txt
+Generated: 2027-01-02 19:16 UTC
+Model: google/gemma-4-31B-it
+============================================================
+
+**Economic Signal Summary: Cintas Corp (CTAS)**
+
+**1. Demand & Activity**
+Demand remains **robust**, characterized by record revenue and strong organic growth. Management indicates a high level of customer resonance with their value proposition and has raised full-year revenue guidance.
+*   *Quote:* "Organic revenue growth of 9.3% reflects how strongly our value proposition is resonating with our customers."
+
+**2. Labor & Wages**
+The report does not provide specific data on wage inflation or turnover rates; however, it notes a continued strategic focus on acquiring and developing human capital to support growth.
+*   *Quote:* "Our ongoing investments in... talent are helping us serve customers more effectively."
+
+**3. Pricing Power & Inflation**
+Cintas demonstrates **moderate to robust** pricing power, as evidenced by expanding gross margins (up 80 basis points year-over-year) despite the broader economic environment.
+*   *Quote:* "Gross margin as a percent of revenue was 51.2%... compared to 50.4% in last year's second quarter."
+
+**4. Supply Chain & Inventory**
+There were no specific mentions of lead times, inventory bloat, or supply chain disruptions in the provided text.
+
+**5. Capital Spending (Capex)**
+The company is maintaining a **moderate** pace of investment in infrastructure and technology to drive productivity and scale capacity.
+*   *Quote:* "Our ongoing investments in technology, capacity and talent are helping us... position Cintas for continued growth."
